@@ -196,14 +196,8 @@
         "uuid": "way/206818905"
       },
       {
-        "changeset_timestamp": "2026-09-17T11:51:52Z",
-        "changeset_user": "Mateusz Konieczny - bot account",
-        "changeset_version": 11,
-        "healthcare": "Ultrasound,X-Ray,Operating,Theater,Laboratory,Imaging Equipment,Emergency Department",
-        "name": "Centre Hospitalier Youssou Mbargane Diop",
-        "osm_id": 166815845,
-        "osm_type": "way",
-        "uuid": "way/166815845"
+        "count": 1,
+        "tied_at_cutoff": "2026-09-17T11:51:52Z"
       }
     ],
     "localities": 2062,

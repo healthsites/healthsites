@@ -52,8 +52,12 @@ jobs:
         if: success() || failure()
         run: |
           tests/run.sh seed
-          tests/run.sh e2e visual -p no:cacheprovider --junitxml=reports/e2e.xml \
-            --tracing=retain-on-failure --screenshot=only-on-failure --output=reports/playwright
+          rc=0
+          tests/run.sh e2e -p no:cacheprovider --junitxml=reports/e2e.xml \
+            --tracing=retain-on-failure --screenshot=only-on-failure --output=reports/playwright || rc=1
+          # Screenshots run in the pinned Playwright image (same pixels as locally).
+          tests/run.sh visual --junitxml=reports/visual.xml || rc=1
+          exit $rc
 
       - name: Django unit/integration
         if: success() || failure()

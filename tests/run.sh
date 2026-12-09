@@ -67,6 +67,21 @@ down() { "$COMPOSE" down -v --remove-orphans; }
 
 pytest_in() { ensure_venv; (cd "$HERE" && "$VENV/bin/pytest" "$@"); }
 
+# Screenshots depend on the fonts and rasteriser of the machine taking them,
+# so the visual suite always runs in the pinned official Playwright image:
+# identical pixels on a laptop and on the CI runner. Host networking lets the
+# browser reach the stack on localhost:2100/2199 exactly as on the host.
+PLAYWRIGHT_IMAGE="${PLAYWRIGHT_IMAGE:-mcr.microsoft.com/playwright/python:v1.49.1-noble}"
+pytest_visual() {
+  docker run --rm --network host --ipc host \
+    --user "$(id -u):$(id -g)" -e HOME=/tmp \
+    -e BASE_URL -e FAKE_OSM_URL ${E2E_STACK_URL:+-e E2E_STACK_URL} \
+    -v "$HERE:/tests" -w /tests "$PLAYWRIGHT_IMAGE" \
+    sh -c 'pip install -q --disable-pip-version-check --target /tmp/pydeps -r requirements.txt \
+           && PYTHONPATH=/tmp/pydeps exec python -m pytest -p no:cacheprovider visual "$@"' \
+    visual "$@"
+}
+
 unit() {
   # Django's own test runner inside the stack container (test DBs are created
   # on the e2e-* servers); coverage data joins the server's in the same dir.
@@ -110,14 +125,15 @@ case "$cmd" in
   up) up ;;
   seed) seed ;;
   down) down ;;
-  contract|e2e|visual|meta) pytest_in "$cmd" "$@" ;;
+  visual) pytest_visual "$@" ;;
+  contract|e2e|meta) pytest_in "$cmd" "$@" ;;
   unit) unit "$@" ;;
   coverage) mkdir -p "$REPORTS"; coverage_report ;;
   coverage-reset) coverage_reset ;;
   update-snapshots)
     seed
     pytest_in contract --snapshot-update "$@"
-    pytest_in visual --update-baselines "$@" ;;
+    pytest_visual --update-baselines "$@" ;;
   dev-readonly)
     # GET-only checks against the dev instance; mutating / side-effect /
     # browser tests are skipped automatically by tests/conftest.py.
@@ -131,7 +147,8 @@ case "$cmd" in
     rc=0
     pytest_in meta contract "$@" || rc=1
     seed
-    pytest_in e2e visual "$@" || rc=1
+    pytest_in e2e "$@" || rc=1
+    pytest_visual "$@" || rc=1
     unit || rc=1
     if [ "$E2E_COVERAGE" = "1" ]; then coverage_report || rc=1; fi
     exit $rc ;;

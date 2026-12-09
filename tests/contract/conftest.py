@@ -27,8 +27,14 @@ def _canonical_order(items):
     """
     if items and all(isinstance(i, dict) for i in items):
         if all('changeset_timestamp' in i for i in items):
-            return sorted(items, key=lambda i: (i['changeset_timestamp'] or '',
-                                                str(i.get('uuid'))), reverse=True)
+            ordered = sorted(items, key=lambda i: (i['changeset_timestamp'] or '',
+                                                   str(i.get('uuid'))), reverse=True)
+            # The server takes the N newest with LIMIT: rows tied on the
+            # oldest timestamp compete for the last slots arbitrarily. Keep
+            # only how many slots they fill, not which rows won.
+            cutoff = ordered[-1]['changeset_timestamp']
+            kept = [i for i in ordered if i['changeset_timestamp'] != cutoff]
+            return kept + [{'tied_at_cutoff': cutoff, 'count': len(ordered) - len(kept)}]
         if all('geom' in i and 'count' in i for i in items):
             return sorted(items, key=lambda i: json.dumps(i, sort_keys=True))
     return items

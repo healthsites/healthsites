@@ -196,14 +196,8 @@
         "uuid": "node/4299360090"
       },
       {
-        "changeset_timestamp": "2026-06-09T19:25:44Z",
-        "changeset_user": "5R-MFT",
-        "changeset_version": 11,
-        "healthcare": "hospital",
-        "name": "Centre medico-social de la fonction publique",
-        "osm_id": 448509520,
-        "osm_type": "way",
-        "uuid": "way/448509520"
+        "count": 1,
+        "tied_at_cutoff": "2026-06-09T19:25:44Z"
       }
     ],
     "localities": 735,

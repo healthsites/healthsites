@@ -39,6 +39,10 @@ python manage.py flush --noinput
 python manage.py loaddata "${TESTS_DIR}/fixtures/seed_default.json" -v 1
 python manage.py shell < "${TESTS_DIR}/fixtures/create_actors.py"
 
+# Statistic/cluster caches live in the container filesystem and survive a
+# restart; a warm cache changes responses (e.g. country=World), so every
+# seed starts cold, the same as a fresh CI runner.
+rm -rf /home/web/cache/statistic /home/web/cache/cluster
 mkdir -p "${E2E_MAIL_DIR:-/home/web/e2e-mail}"
 rm -f "${E2E_MAIL_DIR:-/home/web/e2e-mail}"/* 2>/dev/null || true
 echo "--- seed complete"

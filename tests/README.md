@@ -104,6 +104,15 @@ behaviour on purpose.
 * Anonymous `/how-to-gather` is redirected by JavaScript to `/map`. The guide
   itself has its own signed-in visual test.
 
+* Screenshots depend on the fonts and rasteriser of the machine taking them,
+  so `tests/run.sh visual` runs inside the pinned Playwright image
+  (`mcr.microsoft.com/playwright/python:v1.49.1-noble`), locally and in CI.
+  Re-record baselines with `tests/run.sh update-snapshots`, never with
+  host-side pytest. Bump the image only when you bump `playwright` in
+  requirements.txt, and re-record baselines in the same commit.
+* The app caches statistics in the container's `/home/web/cache`, and that
+  cache survives restarts. `seed.sh` clears it so every run starts cold.
+
 ## Updating baselines on purpose
 
 ```

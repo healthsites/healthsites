@@ -197,14 +197,8 @@
         "uuid": "way/370003892"
       },
       {
-        "changeset_timestamp": "2025-07-27T10:28:09Z",
-        "changeset_user": "K1RB1L1TY",
-        "changeset_version": 2,
-        "healthcare": "clinic",
-        "name": "Medicare",
-        "osm_id": 1416289462,
-        "osm_type": "way",
-        "uuid": "way/1416289462"
+        "count": 1,
+        "tied_at_cutoff": "2025-07-27T10:28:09Z"
       }
     ],
     "localities": 132,

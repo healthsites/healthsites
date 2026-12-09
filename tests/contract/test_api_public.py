@@ -138,11 +138,17 @@ def test_statistic_last_update_is_newest_first(http):
 
 @pytest.mark.server_side_effects
 @pytest.mark.route(FAC_STAT)
-def test_statistic_world_known_bug(http, snap):
-    """KNOWN BUG (baseline): country=World -> 400 'NoneType ... polygon_geometry'."""
+def test_statistic_world_known_bug(http):
+    """KNOWN BUG (baseline): country=World -> 400.
+
+    Which error text you get depends on the statistic cache, which the server
+    fills in the background (cache/statistic/world): with it, the country
+    lookup is skipped and the missing polygon fails; without it, the lookup
+    fails. Both are the same bug, so accept either."""
     r = http.get('/api/public/facilities/statistic?country=World')
     assert r.status_code == 400
-    snap(r)
+    assert r.text in ("'NoneType' object has no attribute 'polygon_geometry'",
+                      'World is not found or not a country.'), r.text
 
 
 @pytest.mark.server_side_effects

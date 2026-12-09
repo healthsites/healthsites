@@ -1,5 +1,0 @@
-{
-  "body": "'NoneType' object has no attribute 'polygon_geometry'",
-  "media_type": "text/html",
-  "status": 400
-}
