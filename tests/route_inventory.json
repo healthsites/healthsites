@@ -1,0 +1,242 @@
+[
+ {
+  "pattern": "^$",
+  "view": "core.views.template.HomeView",
+  "name": "home"
+ },
+ {
+  "pattern": "^$",
+  "view": "frontend.views.MainView",
+  "name": "home"
+ },
+ {
+  "pattern": "^about$",
+  "view": "frontend.views.AboutView",
+  "name": "about"
+ },
+ {
+  "pattern": "^api/^^docs/",
+  "view": "rest_framework.schemas.views.SchemaView",
+  "name": "docs-index"
+ },
+ {
+  "pattern": "^api/^^docs/schema.js",
+  "view": "rest_framework.schemas.views.SchemaView",
+  "name": "schema-js"
+ },
+ {
+  "pattern": "^api/^^schema/",
+  "view": "api.api_views.v2.schema.SchemaView",
+  "name": "schema_view"
+ },
+ {
+  "pattern": "^api/public/^search/geoname",
+  "view": "api.api_views.v2.geocode.search.SearchByGeoname",
+  "name": "search-geonome"
+ },
+ {
+  "pattern": "^api/public/countries/^autocomplete",
+  "view": "api.api_views.v2.countries.search.Autocomplete",
+  "name": null
+ },
+ {
+  "pattern": "^api/public/csv-import-progress/",
+  "view": "api.api_views.v2.import_progress.ImportCSVProgress",
+  "name": "api_get_csv_import_progress"
+ },
+ {
+  "pattern": "^api/public/facilities/^",
+  "view": "api.api_views.v2.facilities.list.GetFacilities",
+  "name": "facilities"
+ },
+ {
+  "pattern": "^api/public/facilities/^(?P<osm_type>\\w+)/(?P<osm_id>-?\\d+)",
+  "view": "api.api_views.v2.facilities.detail.GetDetailFacility",
+  "name": null
+ },
+ {
+  "pattern": "^api/public/facilities/^autocomplete/",
+  "view": "api.api_views.v2.facilities.search.Autocomplete",
+  "name": null
+ },
+ {
+  "pattern": "^api/public/facilities/^cluster",
+  "view": "api.api_views.v2.facilities.cluster.GetCluster",
+  "name": "get-cluster"
+ },
+ {
+  "pattern": "^api/public/facilities/^count",
+  "view": "api.api_views.v2.facilities.list.GetFacilitiesCount",
+  "name": "get-count"
+ },
+ {
+  "pattern": "^api/public/facilities/^shapefile/(?P<country>.+)/detail",
+  "view": "api.api_views.v2.facilities.shapefile.GetShapefileDetail",
+  "name": null
+ },
+ {
+  "pattern": "^api/public/facilities/^shapefile/(?P<country>.+)/download",
+  "view": "api.api_views.v2.facilities.shapefile.GetShapefileDownload",
+  "name": null
+ },
+ {
+  "pattern": "^api/public/facilities/^statistic",
+  "view": "api.api_views.v2.facilities.list.GetFacilitiesStatistic",
+  "name": "get-statistic"
+ },
+ {
+  "pattern": "^api/public/facilities/by-uuid/(?P<uuid>[\\w\\-]+)",
+  "view": "api.api_views.v2.facilities.detail.GetDetailFacilityByUUID",
+  "name": null
+ },
+ {
+  "pattern": "^api/public/user/(?P<username>.*)/^changesets",
+  "view": "api.api_views.v2.users.changesets.GetChangesets",
+  "name": null
+ },
+ {
+  "pattern": "^api/public/user/(?P<username>.*)/^reviews",
+  "view": "api.api_views.v2.pending.list.GetPendingReviews",
+  "name": null
+ },
+ {
+  "pattern": "^api/public/user/(?P<username>.*)/^updates",
+  "view": "api.api_views.v2.pending.list.GetPendingUpdates",
+  "name": null
+ },
+ {
+  "pattern": "^api/v1/",
+  "view": "api.api_views.v1.ApiVersion2",
+  "name": null
+ },
+ {
+  "pattern": "^api/v2/",
+  "view": "api.api_views.v1.ApiVersion2",
+  "name": null
+ },
+ {
+  "pattern": "^api/v3/facilities/^",
+  "view": "api.api_views.v2.facilities.list.GetFacilities",
+  "name": "facilities-v3"
+ },
+ {
+  "pattern": "^api/v3/facilities/^(?P<osm_type>\\w+)/(?P<osm_id>-?\\d+)",
+  "view": "api.api_views.v2.facilities.detail.GetDetailFacilityV3",
+  "name": null
+ },
+ {
+  "pattern": "^api/v3/facilities/^statistic/",
+  "view": "api.api_views.v2.facilities.list.GetFacilitiesStatisticV3",
+  "name": "facilities-statistic-v3"
+ },
+ {
+  "pattern": "^api/v3/shapefile/^(?P<country>.+)",
+  "view": "api.api_views.v2.facilities.shapefile.GetShapefileDownloadV3",
+  "name": "shpefile-download-v3"
+ },
+ {
+  "pattern": "^api/v3/user/",
+  "view": "api.api_views.v2.users.user.UserProfile",
+  "name": "user-detail"
+ },
+ {
+  "pattern": "^attributions$",
+  "view": "frontend.views.AttributionsView",
+  "name": "attribution"
+ },
+ {
+  "pattern": "^campaign/(?P<url>.*/)$",
+  "view": "frontend.flatpages.views.flatpage",
+  "name": null
+ },
+ {
+  "pattern": "^contact$",
+  "view": "frontend.views.MessagesContactView",
+  "name": "envelope-contact"
+ },
+ {
+  "pattern": "^donate$",
+  "view": "frontend.views.DonateView",
+  "name": "donate"
+ },
+ {
+  "pattern": "^enrollment/(?P<pk>\\d+)/notification",
+  "view": "api.views.enrollment_notification.EnrollmentNotificationView",
+  "name": "enrollment-notification"
+ },
+ {
+  "pattern": "^enrollment/form",
+  "view": "api.views.enrollment_form.EnrollmentFormView",
+  "name": "enrollment-form"
+ },
+ {
+  "pattern": "^help$",
+  "view": "frontend.views.HelpView",
+  "name": "help"
+ },
+ {
+  "pattern": "^how-to-gather$",
+  "view": "frontend.views.GatherEnrollmentView",
+  "name": "how-to-gather"
+ },
+ {
+  "pattern": "^logout/$",
+  "view": "social_users.views.LogoutUser",
+  "name": "logout_user"
+ },
+ {
+  "pattern": "^map$",
+  "view": "frontend.views.MapView",
+  "name": "map"
+ },
+ {
+  "pattern": "^media/(?P<path>.*)$",
+  "view": "django.views.static.serve",
+  "name": null
+ },
+ {
+  "pattern": "^profile-update/$",
+  "view": "social_users.views.ProfileUpdate",
+  "name": "userprofileupdate"
+ },
+ {
+  "pattern": "^profile/$",
+  "view": "social_users.views.UserProfilePage",
+  "name": "userprofilepage"
+ },
+ {
+  "pattern": "^profile/(?P<username>.*)/$",
+  "view": "social_users.views.ProfilePage",
+  "name": "profile"
+ },
+ {
+  "pattern": "^signin/$",
+  "view": "social_users.views.UserSigninPage",
+  "name": "usersignpage"
+ },
+ {
+  "pattern": "^upload-form$",
+  "view": "frontend.views.DataLoaderView",
+  "name": "upload-form"
+ },
+ {
+  "pattern": "complete/<str:backend>/",
+  "view": "social_django.views.complete",
+  "name": "complete"
+ },
+ {
+  "pattern": "disconnect/<str:backend>/",
+  "view": "social_django.views.disconnect",
+  "name": "disconnect"
+ },
+ {
+  "pattern": "disconnect/<str:backend>/<int:association_id>/",
+  "view": "social_django.views.disconnect",
+  "name": "disconnect_individual"
+ },
+ {
+  "pattern": "login/<str:backend>/",
+  "view": "social_django.views.auth",
+  "name": "begin"
+ }
+]

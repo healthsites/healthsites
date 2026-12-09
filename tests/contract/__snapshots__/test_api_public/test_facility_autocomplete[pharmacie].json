@@ -1,0 +1,1982 @@
+{
+  "body": [
+    {
+      "id": "node/2627653101",
+      "label": "Pharmacie"
+    },
+    {
+      "id": "node/9656492951",
+      "label": "pharmacie serigne abdou aziz sy"
+    },
+    {
+      "id": "node/9657218640",
+      "label": "pharmacie ndiolofene"
+    },
+    {
+      "id": "node/9657218642",
+      "label": "pharmacie yaye diabou"
+    },
+    {
+      "id": "node/9658850200",
+      "label": "pharmacie de pété"
+    },
+    {
+      "id": "way/274965528",
+      "label": "pharmacie mouridoulha"
+    },
+    {
+      "id": "node/9658881521",
+      "label": "pharmacie yiwele"
+    },
+    {
+      "id": "node/2679150693",
+      "label": "pharmacie amadou"
+    },
+    {
+      "id": "way/289044616",
+      "label": "Pharmacie de la gendarmerie"
+    },
+    {
+      "id": "node/622365167",
+      "label": "Pharmacie Rokya"
+    },
+    {
+      "id": "node/9659561610",
+      "label": "pharmacie fanaye diéry"
+    },
+    {
+      "id": "node/9659561605",
+      "label": "pharmacie ndiayene pendao"
+    },
+    {
+      "id": "node/2837099993",
+      "label": "Pharmacie Mame Oumy Gueye"
+    },
+    {
+      "id": "node/9659561616",
+      "label": "pharmacie harouna"
+    },
+    {
+      "id": "node/9659583617",
+      "label": "pharmacie bandel sall"
+    },
+    {
+      "id": "node/9659561614",
+      "label": "pharmacie al almine ndombo sandjiry"
+    },
+    {
+      "id": "node/9659583620",
+      "label": "Pharmacie Richard-Toll"
+    },
+    {
+      "id": "node/2837102452",
+      "label": "Pharmacie Mere Marie"
+    },
+    {
+      "id": "node/9659613028",
+      "label": "Pharmacie Thillé Boubacar"
+    },
+    {
+      "id": "node/9659613032",
+      "label": "Pharmacie de bokhol"
+    },
+    {
+      "id": "node/9659613038",
+      "label": "pharmacie centrale djadime"
+    },
+    {
+      "id": "node/9659613040",
+      "label": "pharmacie darou salam"
+    },
+    {
+      "id": "node/9659613035",
+      "label": "Pharmacie Amadou Djiby sall de Gae"
+    },
+    {
+      "id": "node/2901318251",
+      "label": "pharmacie darou salam"
+    },
+    {
+      "id": "node/2919548419",
+      "label": "Pharmacie Touba"
+    },
+    {
+      "id": "node/2974391433",
+      "label": "Pharmacie de la Paix"
+    },
+    {
+      "id": "node/9919194907",
+      "label": "Pharmacie Besse"
+    },
+    {
+      "id": "node/3045955163",
+      "label": "Pharmacie Atlantique"
+    },
+    {
+      "id": "node/9989552399",
+      "label": "pharmacie elhadj oumar galoya"
+    },
+    {
+      "id": "node/3164258889",
+      "label": "Pharmacie Saint-Pierre"
+    },
+    {
+      "id": "node/660784952",
+      "label": "Pharmacie Guigon"
+    },
+    {
+      "id": "node/9989552410",
+      "label": "pharmacie de cas cas"
+    },
+    {
+      "id": "node/9989554728",
+      "label": "pharmacie thierno hamidou rabby"
+    },
+    {
+      "id": "node/3213509766",
+      "label": "Pharmacie de la Renaissance"
+    },
+    {
+      "id": "node/9989554736",
+      "label": "pharmacie du lao"
+    },
+    {
+      "id": "node/9989554737",
+      "label": "pharmacie el.h.omar foutiyou tall dodel"
+    },
+    {
+      "id": "node/3215501325",
+      "label": "Pharmacie Darabis"
+    },
+    {
+      "id": "node/3286274887",
+      "label": "Pharmacie du Centre Aéré"
+    },
+    {
+      "id": "way/335750531",
+      "label": "Pharmacie Ainoumady"
+    },
+    {
+      "id": "node/9989554783",
+      "label": "pharmacie serigne babacar sy de mbane"
+    },
+    {
+      "id": "node/10082108663",
+      "label": "PHARMACIE"
+    },
+    {
+      "id": "node/10682651247",
+      "label": "Pharmacie Kassé"
+    },
+    {
+      "id": "node/3381011268",
+      "label": "Pharmacie Sokhna Bousso"
+    },
+    {
+      "id": "node/10860572066",
+      "label": "Pharmacie El hadji Omar Foutiyou Tall"
+    },
+    {
+      "id": "node/10860572067",
+      "label": "Pharmacie Boliba"
+    },
+    {
+      "id": "node/10860572071",
+      "label": "Pharmacie Boly Ba"
+    },
+    {
+      "id": "node/10860572069",
+      "label": "Pharmacie Thierno Ahmet Ba"
+    },
+    {
+      "id": "node/10860572073",
+      "label": "Pharmacie Guelel Sall"
+    },
+    {
+      "id": "node/10860572076",
+      "label": "Pharmacie Semme"
+    },
+    {
+      "id": "node/10860572085",
+      "label": "Pharmacie yaye sokhna Kane"
+    },
+    {
+      "id": "node/10860572086",
+      "label": "Pharmacie Sokhna Awa Marone"
+    },
+    {
+      "id": "node/10860572090",
+      "label": "Pharmacie Koly Barry"
+    },
+    {
+      "id": "node/10860572091",
+      "label": "Pharmacie seydina mouhamed de dounde"
+    },
+    {
+      "id": "node/3421562905",
+      "label": "Pharmacie de Diass"
+    },
+    {
+      "id": "node/10860572096",
+      "label": "Pharmacie Pascaline"
+    },
+    {
+      "id": "node/10860572097",
+      "label": "Pharmacie Samassa"
+    },
+    {
+      "id": "way/345752738",
+      "label": "pharmacie"
+    },
+    {
+      "id": "node/3424698328",
+      "label": "Pharmacie du Royaume Sibuk"
+    },
+    {
+      "id": "node/10860572127",
+      "label": "Pharmacie Nabadji"
+    },
+    {
+      "id": "node/10860572124",
+      "label": "Pharmacie El Hadj Oumar Tall"
+    },
+    {
+      "id": "node/10860572129",
+      "label": "Pharmacie Orkadiere"
+    },
+    {
+      "id": "node/3424698419",
+      "label": "Pharmacie Arc-en-Ciel"
+    },
+    {
+      "id": "node/10860572135",
+      "label": "Pharmacie ndiouga Marame Kanel"
+    },
+    {
+      "id": "node/3454109869",
+      "label": "Pharmacie Ouest Foire"
+    },
+    {
+      "id": "way/351005376",
+      "label": "Pharmacie Sebi Ponty"
+    },
+    {
+      "id": "node/10860572190",
+      "label": "Pharmacie Mame Diarra Bousso Niang"
+    },
+    {
+      "id": "node/10860572193",
+      "label": "Pharmacie Almamy Abdoul Khadre Kane"
+    },
+    {
+      "id": "node/3484445497",
+      "label": "Pharmacie Marie Victoire"
+    },
+    {
+      "id": "node/10860572207",
+      "label": "Pharmacie Bilal Agnam Civol"
+    },
+    {
+      "id": "node/10860572203",
+      "label": "Pharmacie Sogui"
+    },
+    {
+      "id": "node/3482272582",
+      "label": "Pharmacie Océan"
+    },
+    {
+      "id": "way/351499706",
+      "label": "Pharmacie Fass"
+    },
+    {
+      "id": "node/10860572211",
+      "label": "Pharmacie Cheikh Tidiane"
+    },
+    {
+      "id": "node/10860572223",
+      "label": "Pharmacie Abdoul Karim Alpha"
+    },
+    {
+      "id": "node/10860572226",
+      "label": "Pharmacie Awa Barry"
+    },
+    {
+      "id": "node/10860572231",
+      "label": "Pharmacie Bokidiawe"
+    },
+    {
+      "id": "node/10860572242",
+      "label": "Pharmacie regional d'approvisionnement"
+    },
+    {
+      "id": "node/10860572250",
+      "label": "Pharmacie Bokiladji"
+    },
+    {
+      "id": "node/10860572252",
+      "label": "Pharmacie Cheikh Ahmad Tidiane"
+    },
+    {
+      "id": "node/10860572257",
+      "label": "Pharmacie Boubacar SY"
+    },
+    {
+      "id": "node/1125063084",
+      "label": "Pharmacie Seynabou Diagne"
+    },
+    {
+      "id": "node/11030205173",
+      "label": "Pharmacie Escale"
+    },
+    {
+      "id": "node/11030205174",
+      "label": "Pharmacie Dr Ibra BABOU"
+    },
+    {
+      "id": "node/3560917834",
+      "label": "Pharmacie Khalifa Ababacar Sy"
+    },
+    {
+      "id": "node/11452639761",
+      "label": "Pharmacie Bassoul"
+    },
+    {
+      "id": "node/11452834434",
+      "label": "Dépôt pharmacie Djirnda"
+    },
+    {
+      "id": "node/11495718898",
+      "label": "Pharmacie"
+    },
+    {
+      "id": "node/11508333719",
+      "label": "Pharmacie"
+    },
+    {
+      "id": "node/11508356353",
+      "label": "Pharmacie Niodior"
+    },
+    {
+      "id": "node/3564630531",
+      "label": "pharmacie Rassoul"
+    },
+    {
+      "id": "node/11508363864",
+      "label": "Pharmacie"
+    },
+    {
+      "id": "node/11508417174",
+      "label": "Pharmacie sant yalla"
+    },
+    {
+      "id": "node/11524355890",
+      "label": "Pharmacie de la piste"
+    },
+    {
+      "id": "node/11911718511",
+      "label": "Pharmacie du Boulevard"
+    },
+    {
+      "id": "node/11911830554",
+      "label": "Pharmacie Rahmane Thies"
+    },
+    {
+      "id": "node/11917883655",
+      "label": "Pharmacie Amadou"
+    },
+    {
+      "id": "node/3566748231",
+      "label": "Pharmacie Limamoulaye"
+    },
+    {
+      "id": "node/11921944022",
+      "label": "Pharmacie Bayak"
+    },
+    {
+      "id": "node/11921970575",
+      "label": "Pharmacie Mamadou Mgom"
+    },
+    {
+      "id": "node/11949812260",
+      "label": "PHARMACIE BOUBAKH"
+    },
+    {
+      "id": "node/11950158900",
+      "label": "Pharmacie Imam Hassan CISSE"
+    },
+    {
+      "id": "node/11950150214",
+      "label": "Pharmacie Sidy Kharachi"
+    },
+    {
+      "id": "node/11950158909",
+      "label": "Pharmacie Marche Bou Ndao"
+    },
+    {
+      "id": "node/12335060080",
+      "label": "Pharmacie Masha Allah"
+    },
+    {
+      "id": "node/3566542557",
+      "label": "Pharmacie Diameugueune"
+    },
+    {
+      "id": "node/12547796589",
+      "label": "Pharmacie Dr Abdou Mbengue"
+    },
+    {
+      "id": "node/12618219950",
+      "label": "Pharmacie"
+    },
+    {
+      "id": "node/12738472701",
+      "label": "Pharmacie khélépha diakité"
+    },
+    {
+      "id": "node/3566748232",
+      "label": "Pharmacie Soleil Levant"
+    },
+    {
+      "id": "way/353720893",
+      "label": "Pharmacie Mohamed"
+    },
+    {
+      "id": "node/13030670090",
+      "label": "Pharmacie de Sangalkam"
+    },
+    {
+      "id": "node/13086457313",
+      "label": "Pharmacie Noflaye"
+    },
+    {
+      "id": "node/13136847901",
+      "label": "pharmacie khadimou rassoul"
+    },
+    {
+      "id": "node/3566542558",
+      "label": "Pharmacie HLM"
+    },
+    {
+      "id": "node/13353662073",
+      "label": "Pharmacie Saint Michel"
+    },
+    {
+      "id": "node/13357592072",
+      "label": "Pharmacie Médina Province"
+    },
+    {
+      "id": "node/13353935444",
+      "label": "Pharmacie Papa Cheikh Diagne"
+    },
+    {
+      "id": "node/13426555162",
+      "label": "Pharmacie Mor Mbakhé"
+    },
+    {
+      "id": "way/178992061",
+      "label": "Pharmacie Machallah"
+    },
+    {
+      "id": "node/13813896101",
+      "label": "Pharmacie de l'aéroport"
+    },
+    {
+      "id": "node/13791377778",
+      "label": "pharmacie de médina gounass"
+    },
+    {
+      "id": "node/14240153602",
+      "label": "Pharmacie Alhamdoulilah Dr Diene"
+    },
+    {
+      "id": "node/3580142202",
+      "label": "Pharmacie Dioma"
+    },
+    {
+      "id": "node/3580282310",
+      "label": "Pharmacie Seydina Mouhamet PSL"
+    },
+    {
+      "id": "node/1359422275",
+      "label": "Pharmacie Almadies Ngor"
+    },
+    {
+      "id": "node/3594972718",
+      "label": "Pharmacie Nouvelle"
+    },
+    {
+      "id": "node/3596290654",
+      "label": "Pharmacie du Stade"
+    },
+    {
+      "id": "node/3631922824",
+      "label": "pharmacie yelitaaré"
+    },
+    {
+      "id": "node/3631922823",
+      "label": "pharmacie almamy"
+    },
+    {
+      "id": "node/3672589595",
+      "label": "Pharmacie Dial Diop"
+    },
+    {
+      "id": "way/191911728",
+      "label": "Pharmacie Daouda Dia"
+    },
+    {
+      "id": "node/3742560928",
+      "label": "Pharmacie Cheikh Saliou MBACKE"
+    },
+    {
+      "id": "node/3756012688",
+      "label": "pharmacie mamadou aly baro"
+    },
+    {
+      "id": "node/3774944157",
+      "label": "Pharmacie Massawa"
+    },
+    {
+      "id": "node/3900578336",
+      "label": "Pharmacie du Port"
+    },
+    {
+      "id": "node/3900581126",
+      "label": "Pharmacie Boucotte"
+    },
+    {
+      "id": "way/402167852",
+      "label": "Pharmacie de Pire"
+    },
+    {
+      "id": "node/1499800097",
+      "label": "Pharmacie HLM Grand Médine"
+    },
+    {
+      "id": "node/4039215892",
+      "label": "Pharmacie Sainte-Face"
+    },
+    {
+      "id": "node/4039215989",
+      "label": "Pharmacie Fatou Ideu Si"
+    },
+    {
+      "id": "node/4039216089",
+      "label": "Pharmacie Habi Sidiki"
+    },
+    {
+      "id": "node/4039216189",
+      "label": "Pharmacie Yacine"
+    },
+    {
+      "id": "node/4039309489",
+      "label": "Pharmacie Galass"
+    },
+    {
+      "id": "node/299621241",
+      "label": "Pharmacie Stella"
+    },
+    {
+      "id": "node/4051153490",
+      "label": "Pharmacie Coulange"
+    },
+    {
+      "id": "node/4075352076",
+      "label": "Pharmacie Les Dunes"
+    },
+    {
+      "id": "node/4075391730",
+      "label": "Pharmacie Al Kabir"
+    },
+    {
+      "id": "node/4075391732",
+      "label": "Pharmacie Couro"
+    },
+    {
+      "id": "way/423878527",
+      "label": "Pharmacie Allhou Akbar"
+    },
+    {
+      "id": "node/4075391726",
+      "label": "Pharmacie HANN PECHEURS"
+    },
+    {
+      "id": "way/423874948",
+      "label": "Pharmacie SABARA"
+    },
+    {
+      "id": "node/4075391722",
+      "label": "Pharmacie Abdourahmane"
+    },
+    {
+      "id": "way/423874949",
+      "label": "Pharmacie VICTOIRE"
+    },
+    {
+      "id": "way/423878529",
+      "label": "Pharmacie CHEIKH IBRAHIMA DIALLO"
+    },
+    {
+      "id": "node/4075431905",
+      "label": "Pharmacie La Rocade"
+    },
+    {
+      "id": "way/423878530",
+      "label": "Pharmacie Dr ABDOU MBENGUE"
+    },
+    {
+      "id": "node/4075391727",
+      "label": "Pharmacie HLM Maristes"
+    },
+    {
+      "id": "way/423878532",
+      "label": "Pharmacie NAFISSA"
+    },
+    {
+      "id": "node/1596282886",
+      "label": "Pharmacie Mota"
+    },
+    {
+      "id": "node/4075391728",
+      "label": "Pharmacie Mouhamadoul Amine"
+    },
+    {
+      "id": "way/423878531",
+      "label": "Pharmacie MAME Ndiaré"
+    },
+    {
+      "id": "node/4075391729",
+      "label": "Pharmacie Naby Rassou PSL"
+    },
+    {
+      "id": "way/423874947",
+      "label": "Pharmacie MOTA"
+    },
+    {
+      "id": "way/423882662",
+      "label": "Pharmacie Mame Anta Sy"
+    },
+    {
+      "id": "node/4076032211",
+      "label": "Pharmacie Derklé"
+    },
+    {
+      "id": "way/423882660",
+      "label": "Pharmacie DU BIEN ETRE"
+    },
+    {
+      "id": "node/4075431907",
+      "label": "Pharmacie Potou"
+    },
+    {
+      "id": "way/423878528",
+      "label": "PHARMACIE PAPE KEBA THIAM"
+    },
+    {
+      "id": "node/4075431908",
+      "label": "Pharmacie Radja"
+    },
+    {
+      "id": "way/423882658",
+      "label": "Pharmacie DIAM ATHIE"
+    },
+    {
+      "id": "node/4075391724",
+      "label": "Pharmacie de la Cité"
+    },
+    {
+      "id": "way/423878526",
+      "label": "PHARMACIE AL MAHDI"
+    },
+    {
+      "id": "node/4076032212",
+      "label": "Pharmacie El Ibrahiama Niass"
+    },
+    {
+      "id": "node/4075391723",
+      "label": "Pharmacie CAPA"
+    },
+    {
+      "id": "way/437645411",
+      "label": "Pharmacie Dr. Seynabou Niang Tall"
+    },
+    {
+      "id": "node/4076047641",
+      "label": "Pharmacie Bourguiba"
+    },
+    {
+      "id": "way/195123585",
+      "label": "pharmacie Centrale Paul Sayeh"
+    },
+    {
+      "id": "node/4076032214",
+      "label": "Pharmacie Nourou Dareyni"
+    },
+    {
+      "id": "node/4076047642",
+      "label": "Pharmacie Les Allées Khalifa Ababacar Sy"
+    },
+    {
+      "id": "node/4076417845",
+      "label": "Pharmacie Terminus Liberté 5"
+    },
+    {
+      "id": "node/4076047643",
+      "label": "Pharmacie Sacré Coeur"
+    },
+    {
+      "id": "node/4076056882",
+      "label": "Pharmacie Salam"
+    },
+    {
+      "id": "node/4076411083",
+      "label": "Pharmacie Seydina Limamoulaye Al Makhdi"
+    },
+    {
+      "id": "node/4076056956",
+      "label": "Pharmacie du Carrefour Castor"
+    },
+    {
+      "id": "node/4076050079",
+      "label": "Pharmacie La Miséricorde"
+    },
+    {
+      "id": "node/4076389789",
+      "label": "Pharmacie Cheikhoul Khadim"
+    },
+    {
+      "id": "node/4076458079",
+      "label": "Pharmacie Diadji Abdou Diodio"
+    },
+    {
+      "id": "node/1769300539",
+      "label": "Pharmacie Mermoz"
+    },
+    {
+      "id": "node/4076452835",
+      "label": "Pharmacie Anarogil"
+    },
+    {
+      "id": "node/4076442713",
+      "label": "Pharmacie Conseil"
+    },
+    {
+      "id": "node/4076458078",
+      "label": "Pharmacie Biscuiterie"
+    },
+    {
+      "id": "node/4076423954",
+      "label": "Pharmacie Liberté"
+    },
+    {
+      "id": "node/4076457154",
+      "label": "Pharmacie Manata"
+    },
+    {
+      "id": "node/4076447427",
+      "label": "Pharmacie Sud Foire"
+    },
+    {
+      "id": "node/4076458081",
+      "label": "Pharmacie Grand-Dakar"
+    },
+    {
+      "id": "way/454875146",
+      "label": "Pharmacie rayhana"
+    },
+    {
+      "id": "node/4076458082",
+      "label": "Pharmacie Kader Diop"
+    },
+    {
+      "id": "way/454875155",
+      "label": "pharmacie sant ma ciré"
+    },
+    {
+      "id": "node/4076458083",
+      "label": "Pharmacie Machallah"
+    },
+    {
+      "id": "node/4076458086",
+      "label": "Pharmacie Tijani Mouhamed El Habib"
+    },
+    {
+      "id": "node/4076458084",
+      "label": "Pharmacie Mariama Mbacke"
+    },
+    {
+      "id": "node/4076458085",
+      "label": "Pharmacie Ouagou Niaye"
+    },
+    {
+      "id": "node/4076461527",
+      "label": "Pharmacie Adja Sokhna Fall"
+    },
+    {
+      "id": "node/4076469840",
+      "label": "Pharmacie Lahad"
+    },
+    {
+      "id": "way/454875152",
+      "label": "pharmacie wassour"
+    },
+    {
+      "id": "node/4076480394",
+      "label": "Pharmacie Nassou Keita"
+    },
+    {
+      "id": "way/454875156",
+      "label": "pharmacie soukeyna"
+    },
+    {
+      "id": "node/4076473601",
+      "label": "Pharmacie Camp Leclerc"
+    },
+    {
+      "id": "way/456590631",
+      "label": "PHARMACIE DAME THIANE"
+    },
+    {
+      "id": "node/4076458087",
+      "label": "Pharmacie Bass Ak Bara"
+    },
+    {
+      "id": "way/456592010",
+      "label": "PHARMACIE KEUR SOULEYMANE"
+    },
+    {
+      "id": "node/4076504016",
+      "label": "Pharmacie de La Paix"
+    },
+    {
+      "id": "node/4076523027",
+      "label": "Pharmacie Adji Maguette"
+    },
+    {
+      "id": "node/1775045865",
+      "label": "Pharmacie Ndiambour"
+    },
+    {
+      "id": "node/4076515468",
+      "label": "Pharmacie Cheikhna Cheikh Saad Bou"
+    },
+    {
+      "id": "node/4076540409",
+      "label": "Pharmacie Résidence S Malick Dieye"
+    },
+    {
+      "id": "node/4076543517",
+      "label": "Pharmacie Ben Tally"
+    },
+    {
+      "id": "node/4076543520",
+      "label": "Pharmacie Gigasanté"
+    },
+    {
+      "id": "node/4076543521",
+      "label": "Pharmacie La Clémence"
+    },
+    {
+      "id": "node/4076543516",
+      "label": "Pharmacie Ahmet Bathily"
+    },
+    {
+      "id": "node/4076543518",
+      "label": "Pharmacie Coope"
+    },
+    {
+      "id": "node/4076543519",
+      "label": "Pharmacie Corniche HLM V"
+    },
+    {
+      "id": "node/4076543522",
+      "label": "Pharmacie Mamadou Racine Sy"
+    },
+    {
+      "id": "node/4076559156",
+      "label": "Pharmacie Sedami"
+    },
+    {
+      "id": "node/4076556633",
+      "label": "Pharmacie Selma"
+    },
+    {
+      "id": "node/4076547248",
+      "label": "Pharmacie Keur Jaraaf"
+    },
+    {
+      "id": "node/4076550414",
+      "label": "Pharmacie des Allées"
+    },
+    {
+      "id": "node/4076543524",
+      "label": "Pharmacie Sokhna Rokhaya"
+    },
+    {
+      "id": "way/492677166",
+      "label": "Pharmacie Sanou Awa"
+    },
+    {
+      "id": "node/4076562291",
+      "label": "Pharmacie Fann Hock"
+    },
+    {
+      "id": "node/4076543885",
+      "label": "Pharmacie Birago Diop"
+    },
+    {
+      "id": "node/4076555897",
+      "label": "Pharmacie Le Parcours"
+    },
+    {
+      "id": "node/4076568892",
+      "label": "Pharmacie Ndoss"
+    },
+    {
+      "id": "node/4076552222",
+      "label": "Pharmacie El Mansour"
+    },
+    {
+      "id": "node/4076562220",
+      "label": "Pharmacie Aimé Césaire"
+    },
+    {
+      "id": "node/4076569073",
+      "label": "Pharmacie Actuel"
+    },
+    {
+      "id": "node/4076571627",
+      "label": "Pharmacie Point E"
+    },
+    {
+      "id": "node/4076573501",
+      "label": "Pharmacie La Signara"
+    },
+    {
+      "id": "node/4079639361",
+      "label": "Pharmacie T.A.Barro"
+    },
+    {
+      "id": "node/4083068640",
+      "label": "Pharmacie Le Kalounaye Diamorale"
+    },
+    {
+      "id": "node/4077890543",
+      "label": "Pharmacie Diaraaf Mbor Ndoye"
+    },
+    {
+      "id": "node/4083357094",
+      "label": "Pharmacie Leopold Sedar Senghor"
+    },
+    {
+      "id": "way/542454292",
+      "label": "Pharmacie Sokhna Fatima"
+    },
+    {
+      "id": "node/4079639359",
+      "label": "Pharmacie Bel-Air"
+    },
+    {
+      "id": "way/548025175",
+      "label": "Pharmacie Nouha Diaouné"
+    },
+    {
+      "id": "node/4079639360",
+      "label": "Pharmacie Hann Yarakh"
+    },
+    {
+      "id": "node/4090295910",
+      "label": "Pharmacie Alliance"
+    },
+    {
+      "id": "node/4127878989",
+      "label": "Pharmacie Serigne Abibou Dramé"
+    },
+    {
+      "id": "node/4126380089",
+      "label": "Pharmacie Safiedine"
+    },
+    {
+      "id": "node/4126379989",
+      "label": "Pharmacie du Terminus"
+    },
+    {
+      "id": "way/584786549",
+      "label": "pharmacie Diyé Ba Bocoum"
+    },
+    {
+      "id": "node/1810631655",
+      "label": "Pharmacie Altier"
+    },
+    {
+      "id": "way/625547703",
+      "label": "pharmacie khalifa Ababacar ex al mbalwad"
+    },
+    {
+      "id": "node/1810631658",
+      "label": "Pharmacie Bakh Yaye"
+    },
+    {
+      "id": "way/195370304",
+      "label": "Bio pharmacie"
+    },
+    {
+      "id": "way/629151556",
+      "label": "Pharmacie Gouye Seddelé"
+    },
+    {
+      "id": "way/649125602",
+      "label": "Pharmacie Principale"
+    },
+    {
+      "id": "way/656481967",
+      "label": "PHARMACIE NATIONALE D'APPROVISIONNEMENT"
+    },
+    {
+      "id": "node/4233935024",
+      "label": "Pharmacie Ama Ndiaye"
+    },
+    {
+      "id": "node/4245211147",
+      "label": "Pharmacie Allah"
+    },
+    {
+      "id": "node/4251100106",
+      "label": "Pharmacie Cité Asecna"
+    },
+    {
+      "id": "node/4259611440",
+      "label": "Pharmacie Ceerno Yaal"
+    },
+    {
+      "id": "node/4271991636",
+      "label": "Pharmacie Seydou Nourou Tall"
+    },
+    {
+      "id": "node/4280172326",
+      "label": "Pharmacie Tally Icotaf"
+    },
+    {
+      "id": "node/4278560428",
+      "label": "Pharmacie Providence"
+    },
+    {
+      "id": "node/4299360090",
+      "label": "Pharmacie Madiba"
+    },
+    {
+      "id": "node/4333767990",
+      "label": "Pharmacie Résidence"
+    },
+    {
+      "id": "node/4328538989",
+      "label": "Pharmacie Serigne Fallou"
+    },
+    {
+      "id": "node/4339703863",
+      "label": "Pharmacie VDN"
+    },
+    {
+      "id": "node/4342514546",
+      "label": "Pharmacie Mouhammadoul Chafiyou"
+    },
+    {
+      "id": "node/4347300903",
+      "label": "Pharmacie Al Barakatou"
+    },
+    {
+      "id": "node/4364514606",
+      "label": "Pharmacie Maurice Fall"
+    },
+    {
+      "id": "way/775780594",
+      "label": "Pharmacie escale"
+    },
+    {
+      "id": "node/4370871439",
+      "label": "Pharmacie Residence II"
+    },
+    {
+      "id": "node/4387327161",
+      "label": "Pharmacie Populaire"
+    },
+    {
+      "id": "node/2051411873",
+      "label": "Pharmacie Boroom Daradji"
+    },
+    {
+      "id": "node/4408100051",
+      "label": "Pharmacie Claver"
+    },
+    {
+      "id": "node/4418979709",
+      "label": "Pharmacie Shelter"
+    },
+    {
+      "id": "node/4488885243",
+      "label": "Pharmacie du Front de terre"
+    },
+    {
+      "id": "node/2072962767",
+      "label": "Pharmacie l'Emmanuel"
+    },
+    {
+      "id": "node/4513765071",
+      "label": "Pharmacie Elhadj Mamadou Kandé"
+    },
+    {
+      "id": "node/4513765190",
+      "label": "Pharmacie Ndjimbe"
+    },
+    {
+      "id": "node/4513765050",
+      "label": "Pharmacie Thiaroye sur Mer"
+    },
+    {
+      "id": "node/4517227628",
+      "label": "Pharmacie Grand Mbao"
+    },
+    {
+      "id": "node/4528169042",
+      "label": "Pharmacie Diamalaye"
+    },
+    {
+      "id": "way/200072866",
+      "label": "Pharmacie du Fognie"
+    },
+    {
+      "id": "node/4545546688",
+      "label": "Pharmacie Vital"
+    },
+    {
+      "id": "node/4545547035",
+      "label": "Pharmacie Avicenne"
+    },
+    {
+      "id": "node/4545547041",
+      "label": "Pharmacie de la Poste"
+    },
+    {
+      "id": "node/4549849158",
+      "label": "Pharmacie Diogoye"
+    },
+    {
+      "id": "node/2096434514",
+      "label": "pharmacie malang lyss"
+    },
+    {
+      "id": "node/4677205910",
+      "label": "Pharmacie El Hadji Mor Gaye"
+    },
+    {
+      "id": "node/4681551015",
+      "label": "Pharmacie Mame Fatou Diop"
+    },
+    {
+      "id": "node/2108245996",
+      "label": "Pharmacie Centrale"
+    },
+    {
+      "id": "node/553101843",
+      "label": "Pharmacie Kermel"
+    },
+    {
+      "id": "node/4704035460",
+      "label": "Pharmacie Ndour"
+    },
+    {
+      "id": "node/4704145498",
+      "label": "Pharmacie Darou Salam"
+    },
+    {
+      "id": "node/4705173339",
+      "label": "Pharmacie Espace Résidence"
+    },
+    {
+      "id": "way/980175730",
+      "label": "Pharmacie LES PARAS"
+    },
+    {
+      "id": "node/4712168056",
+      "label": "Pharmacie de la Corniche"
+    },
+    {
+      "id": "node/4709977473",
+      "label": "Pharmacie Ndour"
+    },
+    {
+      "id": "node/2108333848",
+      "label": "Pharmacie Astele"
+    },
+    {
+      "id": "node/4709966834",
+      "label": "Pharmacie Senghor"
+    },
+    {
+      "id": "way/993748831",
+      "label": "Pharmacie San Jose"
+    },
+    {
+      "id": "way/993748830",
+      "label": "Pharmacie Baye Niass"
+    },
+    {
+      "id": "node/4712187261",
+      "label": "Pharmacie Mere Bity"
+    },
+    {
+      "id": "node/4714947460",
+      "label": "pharmacie gawane"
+    },
+    {
+      "id": "node/4725265613",
+      "label": "Pharmacie"
+    },
+    {
+      "id": "node/2125319404",
+      "label": "Pharmacie du Rond-Point"
+    },
+    {
+      "id": "node/4737924523",
+      "label": "Pharmacie Laty Dior"
+    },
+    {
+      "id": "node/4747525929",
+      "label": "Pharmacie Seydina Mouhamed"
+    },
+    {
+      "id": "node/4747525922",
+      "label": "Cabinet pharmacie vétérinaire"
+    },
+    {
+      "id": "node/4747601124",
+      "label": "Pharmacie Malika"
+    },
+    {
+      "id": "node/4783620622",
+      "label": "Pharmacie du centenaire"
+    },
+    {
+      "id": "node/4810716830",
+      "label": "Pharmacie Al-Amin"
+    },
+    {
+      "id": "node/4815276961",
+      "label": "Pharmacie Abdou Ndoye Vezia"
+    },
+    {
+      "id": "node/4818848411",
+      "label": "Pharmacie Nguyen"
+    },
+    {
+      "id": "way/202546203",
+      "label": "Pharmacie Santhiaba"
+    },
+    {
+      "id": "node/4820948925",
+      "label": "Pharmacie Mossane"
+    },
+    {
+      "id": "node/4820645019",
+      "label": "Pharmacie Nabinka Dioukine"
+    },
+    {
+      "id": "node/2140362571",
+      "label": "Pharmacie Principale M. Kandji"
+    },
+    {
+      "id": "node/4864033895",
+      "label": "Pharmacie SALY"
+    },
+    {
+      "id": "node/4875915521",
+      "label": "Pharmacie Salsy"
+    },
+    {
+      "id": "way/202655663",
+      "label": "Pharmacie Leity Ndiaye"
+    },
+    {
+      "id": "node/4887973530",
+      "label": "Pharmacie Oumar Sylla"
+    },
+    {
+      "id": "node/4892319788",
+      "label": "Pharmacie Medina Gounass"
+    },
+    {
+      "id": "node/4904013502",
+      "label": "Pharmacie Moderne"
+    },
+    {
+      "id": "node/4909199691",
+      "label": "Pharmacie Rahma"
+    },
+    {
+      "id": "node/4930510819",
+      "label": "Pharmacie Ablaye gadiaga"
+    },
+    {
+      "id": "node/4930522850",
+      "label": "Pharmacie de la patrie"
+    },
+    {
+      "id": "node/4930524722",
+      "label": "Pharmacie pikinoise"
+    },
+    {
+      "id": "node/4931371025",
+      "label": "Pharmacie SATOU"
+    },
+    {
+      "id": "node/4931371026",
+      "label": "Pharmacie Africaine"
+    },
+    {
+      "id": "node/2162829346",
+      "label": "Pharmacie Baraka"
+    },
+    {
+      "id": "way/202811163",
+      "label": "Pharmacie Escale"
+    },
+    {
+      "id": "node/4931399824",
+      "label": "Pharmacie Sandaga"
+    },
+    {
+      "id": "node/4936156578",
+      "label": "Pharmacie environnement"
+    },
+    {
+      "id": "node/4952935905",
+      "label": "Pharmacie Serigne Mbacké Médina"
+    },
+    {
+      "id": "node/4956827012",
+      "label": "Pharmacie Sonatel 1"
+    },
+    {
+      "id": "node/4956827013",
+      "label": "Pharmacie Scat Urbam"
+    },
+    {
+      "id": "node/4956827011",
+      "label": "Pharmacie Maodo Malick"
+    },
+    {
+      "id": "node/4956827010",
+      "label": "Pharmacie El Hadji Haidra et Awa"
+    },
+    {
+      "id": "node/4956827014",
+      "label": "Pharmacie Ahmed Achou Tidjani"
+    },
+    {
+      "id": "node/4956841239",
+      "label": "Pharmacie Arafat"
+    },
+    {
+      "id": "node/4956841238",
+      "label": "Pharmacie Cite Millionnaire"
+    },
+    {
+      "id": "node/4956841240",
+      "label": "Pharmacie Khar Yalla"
+    },
+    {
+      "id": "node/4956981353",
+      "label": "Pharmacie Woré Fall"
+    },
+    {
+      "id": "node/4956981358",
+      "label": "Pharmacie Mouna"
+    },
+    {
+      "id": "node/4956981354",
+      "label": "Pharmacie Mignel"
+    },
+    {
+      "id": "node/4956981359",
+      "label": "Pharmacie Mactar Diaw"
+    },
+    {
+      "id": "node/2173193646",
+      "label": "Pharmacie Aline Sitoe Diatta"
+    },
+    {
+      "id": "way/206509892",
+      "label": "Pharmacie S. Souhaibou Mbacke"
+    },
+    {
+      "id": "node/4956981357",
+      "label": "Pharmacie Thierno Tylere"
+    },
+    {
+      "id": "node/4956981361",
+      "label": "Pharmacie Bagdad Khar Yalla"
+    },
+    {
+      "id": "node/4956981362",
+      "label": "Pharmacie Maty"
+    },
+    {
+      "id": "node/4956981360",
+      "label": "Pharmacie Coin santé"
+    },
+    {
+      "id": "node/4956981363",
+      "label": "Pharmacie Djeddah"
+    },
+    {
+      "id": "node/5007084633",
+      "label": "Pharmacie"
+    },
+    {
+      "id": "node/5037069283",
+      "label": "Pharmacie Diogoye"
+    },
+    {
+      "id": "node/5079391425",
+      "label": "Pharmacie Serigne Moustapha Saliou Mbacké"
+    },
+    {
+      "id": "node/5112976991",
+      "label": "Pharmacie Serigne Momar Diongue"
+    },
+    {
+      "id": "node/2178597726",
+      "label": "Pharmacie Soumbedioune"
+    },
+    {
+      "id": "node/5137766007",
+      "label": "Pharmacie des Transmissions"
+    },
+    {
+      "id": "node/5141742241",
+      "label": "pharmacie LEYTI NDIAYE"
+    },
+    {
+      "id": "node/5155169126",
+      "label": "Pharmacie Teranga"
+    },
+    {
+      "id": "node/5169576849",
+      "label": "Pharmacie naby"
+    },
+    {
+      "id": "node/2187329575",
+      "label": "Pharmacie Cephas"
+    },
+    {
+      "id": "node/5169576847",
+      "label": "Pharmacie saïkou Omar tall"
+    },
+    {
+      "id": "node/5169576846",
+      "label": "Pharmacie diamaguene"
+    },
+    {
+      "id": "node/5169576848",
+      "label": "Pharmacie aïcha"
+    },
+    {
+      "id": "node/5180346070",
+      "label": "Pharmacie Tally Diallo"
+    },
+    {
+      "id": "node/5180260460",
+      "label": "Pharmacie Serigne Saliou MBACKE"
+    },
+    {
+      "id": "node/553101847",
+      "label": "Pharmacie du Guet"
+    },
+    {
+      "id": "node/5202505738",
+      "label": "Pharmacie Marie Esseteine Manga"
+    },
+    {
+      "id": "node/5213910570",
+      "label": "Pharmacie Serigne Saliou"
+    },
+    {
+      "id": "node/2228734606",
+      "label": "Pharmacie Aliou Balde"
+    },
+    {
+      "id": "node/5237951736",
+      "label": "Pharmacie Cité-Avion"
+    },
+    {
+      "id": "node/5238216587",
+      "label": "Pharmacie Ouakam"
+    },
+    {
+      "id": "node/5238216590",
+      "label": "Pharmacie Sokhna Bousso"
+    },
+    {
+      "id": "node/5238216594",
+      "label": "Pharmacie Mame Aby Thiaw"
+    },
+    {
+      "id": "node/5242454555",
+      "label": "Pharmacie Touba Mosquée"
+    },
+    {
+      "id": "node/5242550397",
+      "label": "Pharmacie Cheikh Akhmadou Bamba"
+    },
+    {
+      "id": "node/5242559929",
+      "label": "Pharmacie Matlabouchif Ay"
+    },
+    {
+      "id": "node/2228718399",
+      "label": "Pharmacie Sebikhotane"
+    },
+    {
+      "id": "node/5243078929",
+      "label": "Pharmacie Touba Dianatou mahwa"
+    },
+    {
+      "id": "node/5243078928",
+      "label": "Pharmacie Serigne Fallou"
+    },
+    {
+      "id": "node/5243078930",
+      "label": "Pharmacie Fatiha"
+    },
+    {
+      "id": "node/5243087445",
+      "label": "Pharmacie"
+    },
+    {
+      "id": "node/5243078650",
+      "label": "Pharmacie Abdou Lahat Sohinbou"
+    },
+    {
+      "id": "node/5245714453",
+      "label": "pharmacie Yoffoise"
+    },
+    {
+      "id": "node/2237762043",
+      "label": "grande pharmacie guet ndarienn"
+    },
+    {
+      "id": "node/5292517662",
+      "label": "Pharmacie Victor"
+    },
+    {
+      "id": "node/5320654298",
+      "label": "Pharmacie Koutal"
+    },
+    {
+      "id": "node/5391056641",
+      "label": "Pharmacie fraternité"
+    },
+    {
+      "id": "node/5379485932",
+      "label": "Pharmacie du Rail"
+    },
+    {
+      "id": "node/5439726421",
+      "label": "Pharmacie Maleme Hoddar"
+    },
+    {
+      "id": "node/5442828628",
+      "label": "Pharmacie du Sine"
+    },
+    {
+      "id": "node/5460405021",
+      "label": "Pharmacie Marianne"
+    },
+    {
+      "id": "node/2271246303",
+      "label": "Pharmacie Boisson"
+    },
+    {
+      "id": "node/5489446527",
+      "label": "Pharmacie Xandar"
+    },
+    {
+      "id": "node/5507790921",
+      "label": "Pharmacie Kawsara"
+    },
+    {
+      "id": "node/2271246304",
+      "label": "Pharmacie Fahd"
+    },
+    {
+      "id": "way/209559956",
+      "label": "Pharmacie MFXN"
+    },
+    {
+      "id": "node/5559081740",
+      "label": "Pharmacie Allees Canard"
+    },
+    {
+      "id": "node/5564808793",
+      "label": "Pharmacie Diallo"
+    },
+    {
+      "id": "node/5566387783",
+      "label": "Pharmacie moustarchida"
+    },
+    {
+      "id": "node/5566400562",
+      "label": "Pharmacie maimouna"
+    },
+    {
+      "id": "node/5578100685",
+      "label": "Pharmacie Ouagou Niayes"
+    },
+    {
+      "id": "node/5604847216",
+      "label": "Pharmacie Ouagou Niayes"
+    },
+    {
+      "id": "node/5728397982",
+      "label": "Pharmacie Colobane"
+    },
+    {
+      "id": "node/5765957500",
+      "label": "Pharmacie Serigne Abdou khadre Mbacke"
+    },
+    {
+      "id": "node/5777834454",
+      "label": "Pharmacie Saly Carrefour"
+    },
+    {
+      "id": "node/5786966529",
+      "label": "Pharmacie coope"
+    },
+    {
+      "id": "node/5807215572",
+      "label": "Pharmacie Adji Awa"
+    },
+    {
+      "id": "node/2280851237",
+      "label": "Pharmacie du Stade"
+    },
+    {
+      "id": "node/6031855835",
+      "label": "pharmacie binta diagne"
+    },
+    {
+      "id": "node/6152681082",
+      "label": "Pharmacie Marie Sarr"
+    },
+    {
+      "id": "node/6167233386",
+      "label": "Pharmacie Baye Issa"
+    },
+    {
+      "id": "node/6229666692",
+      "label": "Pharmacie Khadim Rassoul"
+    },
+    {
+      "id": "node/6229666693",
+      "label": "pharmacie Aminata"
+    },
+    {
+      "id": "node/2281099648",
+      "label": "Pharmacie Néma"
+    },
+    {
+      "id": "node/6263772894",
+      "label": "Pharmacie Khady Ba"
+    },
+    {
+      "id": "node/6434340586",
+      "label": "Pharmacie Keur Damel"
+    },
+    {
+      "id": "node/6574355616",
+      "label": "Pharmacie Mame Fatou Ba"
+    },
+    {
+      "id": "node/6627075686",
+      "label": "Pharmacie Seynabou Ousmane Sy"
+    },
+    {
+      "id": "node/6627077185",
+      "label": "Pharmacie Mame Rawane Ngom"
+    },
+    {
+      "id": "node/6630796288",
+      "label": "pharmacie guy seddele"
+    },
+    {
+      "id": "node/6630798186",
+      "label": "pharmacie hamidou rabi"
+    },
+    {
+      "id": "node/6630799587",
+      "label": "pharmacie la pikinoise"
+    },
+    {
+      "id": "node/6630799586",
+      "label": "pharmacie du fleuve"
+    },
+    {
+      "id": "node/2282970431",
+      "label": "Pharmacie de Golmy"
+    },
+    {
+      "id": "node/6630801286",
+      "label": "pharmacie mame awa"
+    },
+    {
+      "id": "node/6630799588",
+      "label": "pharmacie régionale d'approvisionnement"
+    },
+    {
+      "id": "node/6630801287",
+      "label": "pharmacie rokhaya gaye"
+    },
+    {
+      "id": "node/6630801291",
+      "label": "pharmacie mame madia"
+    },
+    {
+      "id": "node/6630803885",
+      "label": "pharmacie alhamdoulilah"
+    },
+    {
+      "id": "node/6630803985",
+      "label": "pharmacie papa latsouck faye"
+    },
+    {
+      "id": "node/6630804085",
+      "label": "pharmacie thierno amadou omar dème"
+    },
+    {
+      "id": "node/6630804285",
+      "label": "pharmacie château d'eau"
+    },
+    {
+      "id": "node/554251098",
+      "label": "Pharmacie Mandela"
+    },
+    {
+      "id": "node/6630804986",
+      "label": "Pharmacie Bouchra"
+    },
+    {
+      "id": "node/6630806786",
+      "label": "Pharmacie Mame Yacine Bop"
+    },
+    {
+      "id": "node/2342084709",
+      "label": "Pharmacie de Petit Mbao"
+    },
+    {
+      "id": "way/238468287",
+      "label": "Pharmacie du Cayor"
+    },
+    {
+      "id": "node/6630806986",
+      "label": "pharmacie boulevard sud"
+    },
+    {
+      "id": "node/6630806987",
+      "label": "pharmacie gandiol"
+    },
+    {
+      "id": "node/6630806989",
+      "label": "Pharmacie Khalifa Ababacar Sy"
+    },
+    {
+      "id": "node/6630810685",
+      "label": "pharmacie cheikh oumane mbacke"
+    },
+    {
+      "id": "node/6630813385",
+      "label": "Pharmacie Razakh"
+    },
+    {
+      "id": "node/2342084710",
+      "label": "Pharmacie du Cap des Biches"
+    },
+    {
+      "id": "node/6630814287",
+      "label": "Pharmacie Mouhammad Rassoul"
+    },
+    {
+      "id": "node/6630814286",
+      "label": "pharmacie khadim rassoul"
+    },
+    {
+      "id": "node/6799829078",
+      "label": "Pharmacie Sangalkam"
+    },
+    {
+      "id": "node/6905625263",
+      "label": "Pharmacie Mach-allah"
+    },
+    {
+      "id": "node/6957557389",
+      "label": "Pharmacie Mame Abdou Aziz SY Dabakh"
+    },
+    {
+      "id": "node/6970486439",
+      "label": "PHARMACIE M L NIASSE"
+    },
+    {
+      "id": "node/6973650595",
+      "label": "Pharmacie medina"
+    },
+    {
+      "id": "node/6973666075",
+      "label": "Pharmacie du boulevard"
+    },
+    {
+      "id": "node/2432262144",
+      "label": "Pharmacie Nouvelle"
+    },
+    {
+      "id": "node/7041626324",
+      "label": "Pharmacie du Stade Lat-Dior"
+    },
+    {
+      "id": "node/7041626335",
+      "label": "Pharmacie de la Mairie"
+    },
+    {
+      "id": "node/7047157426",
+      "label": "Pharmacie de la Tranga"
+    },
+    {
+      "id": "node/7052620855",
+      "label": "Pharmacie du Lycée"
+    },
+    {
+      "id": "node/7052487334",
+      "label": "Pharmacie Aynina Fall"
+    },
+    {
+      "id": "node/2448227960",
+      "label": "Pharmacie de Patte d'Oie"
+    },
+    {
+      "id": "node/7237222911",
+      "label": "Pharmacie Principale"
+    },
+    {
+      "id": "node/7237222912",
+      "label": "Pharmacie Karafa"
+    },
+    {
+      "id": "node/7327081239",
+      "label": "pharmacie serigne babacar sy de mbane"
+    },
+    {
+      "id": "node/8100475320",
+      "label": "pharmacie Maria"
+    },
+    {
+      "id": "node/2530740590",
+      "label": "Pharmacie de Toubab Dialaw"
+    },
+    {
+      "id": "node/8165186615",
+      "label": "Pharmacie orientale"
+    },
+    {
+      "id": "node/8192205439",
+      "label": "Pharmacie Mouhamed Lamine"
+    },
+    {
+      "id": "node/8192218791",
+      "label": "Pharmacie Nabil Moustapha"
+    },
+    {
+      "id": "node/8286963838",
+      "label": "Pharmacie Dembancane"
+    },
+    {
+      "id": "node/8313359294",
+      "label": "Pharmacie Fann Hock"
+    },
+    {
+      "id": "node/8690411617",
+      "label": "pharmacie ndiol fouta"
+    },
+    {
+      "id": "node/8777848814",
+      "label": "Pharmacie Sidy Bouya"
+    },
+    {
+      "id": "node/8814841115",
+      "label": "Pharmacie Demba Koita"
+    },
+    {
+      "id": "node/8951603496",
+      "label": "Pharmacie Principale"
+    },
+    {
+      "id": "node/9085116944",
+      "label": "Pharmacie Khadim Khouma"
+    },
+    {
+      "id": "node/9085128743",
+      "label": "pharmacie abdoul aziz sy"
+    },
+    {
+      "id": "node/9085096182",
+      "label": "pharmacie nasrou lahi"
+    },
+    {
+      "id": "node/9085142462",
+      "label": "Pharmacie Mame Fawade Welé"
+    },
+    {
+      "id": "node/9085136821",
+      "label": "Pharmacie Escale"
+    },
+    {
+      "id": "node/9233436017",
+      "label": "PHARMACIE NIOMRE"
+    },
+    {
+      "id": "node/9283168410",
+      "label": "Pharmacie Mouhamed"
+    },
+    {
+      "id": "node/9537288388",
+      "label": "Pharmacie Serigne Saliou Mbacké"
+    },
+    {
+      "id": "node/2568648324",
+      "label": "Pharmacie Daya"
+    },
+    {
+      "id": "node/9656268965",
+      "label": "pharmacie kantakaré"
+    },
+    {
+      "id": "node/9656268966",
+      "label": "pharmacie ross béthio"
+    },
+    {
+      "id": "node/9656268988",
+      "label": "pharmacie diama"
+    },
+    {
+      "id": "node/2615338148",
+      "label": "Pharmacie"
+    },
+    {
+      "id": "node/9656492924",
+      "label": "pharmacie rosso"
+    },
+    {
+      "id": "node/9656268993",
+      "label": "pharmacie mbathio"
+    }
+  ],
+  "media_type": "application/json",
+  "status": 200
+}

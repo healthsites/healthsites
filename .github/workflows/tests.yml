@@ -1,0 +1,82 @@
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  suite:
+    name: contract + e2e + visual + unit
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      BASE_URL: http://localhost:2100
+      FAKE_OSM_URL: http://localhost:2199
+      E2E_IMAGE: healthsites-dev:latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: docker/setup-buildx-action@v3
+
+      - name: Build app image (dev target)
+        uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: deployment/docker/Dockerfile
+          target: dev
+          tags: healthsites-dev:latest
+          load: true
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+
+      - uses: astral-sh/setup-uv@v5
+
+      - name: Install test tooling
+        run: |
+          uv venv --python 3.12 tests/.venv
+          uv pip install --python tests/.venv/bin/python -r tests/requirements.txt
+          tests/.venv/bin/playwright install --with-deps chromium
+
+      - name: Start isolated stack
+        run: tests/run.sh up
+
+      - name: Meta (route coverage) + API contract
+        run: tests/run.sh contract meta -p no:cacheprovider --junitxml=reports/contract.xml
+
+      - name: Browser e2e + visual
+        if: success() || failure()
+        run: |
+          tests/run.sh seed
+          tests/run.sh e2e visual -p no:cacheprovider --junitxml=reports/e2e.xml \
+            --tracing=retain-on-failure --screenshot=only-on-failure --output=reports/playwright
+
+      - name: Django unit/integration
+        if: success() || failure()
+        run: tests/run.sh unit
+
+      - name: Server coverage (unit + contract + e2e combined)
+        if: success() || failure()
+        run: tests/run.sh coverage
+
+      - name: Stack logs on failure
+        if: failure()
+        run: mkdir -p tests/reports && tests/stack/compose.sh logs --tail 300 e2e-app > tests/reports/e2e-app.log 2>&1 || true
+
+      - name: Upload reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: test-reports
+          path: |
+            tests/reports/
+            tests/visual/__diff__/
+          if-no-files-found: ignore
+
+      - name: Tear down
+        if: always()
+        run: tests/run.sh down

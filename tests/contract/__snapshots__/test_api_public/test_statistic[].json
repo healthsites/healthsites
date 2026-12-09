@@ -1,0 +1,220 @@
+{
+  "body": {
+    "completeness": {
+      "basic": 448,
+      "complete": 0
+    },
+    "last_update": [
+      {
+        "changeset_timestamp": "2026-10-24T11:16:21Z",
+        "changeset_user": "Dane Yaaba",
+        "changeset_version": 4,
+        "healthcare": "doctor",
+        "name": "Clinique Ayoub - Orthophoniste",
+        "osm_id": 6229220487,
+        "osm_type": "node",
+        "uuid": "node/6229220487"
+      },
+      {
+        "changeset_timestamp": "2026-10-10T18:47:36Z",
+        "changeset_user": "lxndrl",
+        "changeset_version": 8,
+        "healthcare": "dentist",
+        "name": "Furiosi",
+        "osm_id": 11257857747,
+        "osm_type": "node",
+        "uuid": "node/11257857747"
+      },
+      {
+        "changeset_timestamp": "2026-10-01T17:04:27Z",
+        "changeset_user": "Fadiloulah Dieng",
+        "changeset_version": 1,
+        "healthcare": "",
+        "name": "Pharmacie Alhamdoulilah Dr Diene",
+        "osm_id": 14240153602,
+        "osm_type": "node",
+        "uuid": "node/14240153602"
+      },
+      {
+        "changeset_timestamp": "2026-09-28T17:05:27Z",
+        "changeset_user": "Darcman0",
+        "changeset_version": 6,
+        "healthcare": "hospital",
+        "name": "Hopital Elisabeth Diouf de Diamniadio",
+        "osm_id": 492559663,
+        "osm_type": "way",
+        "uuid": "way/492559663"
+      },
+      {
+        "changeset_timestamp": "2026-09-26T16:05:26Z",
+        "changeset_user": "ABDULLAHI22",
+        "changeset_version": 4,
+        "healthcare": "",
+        "name": "Maternité de Pire Goureye",
+        "osm_id": 402171646,
+        "osm_type": "way",
+        "uuid": "way/402171646"
+      },
+      {
+        "changeset_timestamp": "2026-09-23T13:48:15Z",
+        "changeset_user": "mouhamedba49",
+        "changeset_version": 1,
+        "healthcare": "clinic",
+        "name": "Poste de santé Serigne Bassirou",
+        "osm_id": 1561716318,
+        "osm_type": "way",
+        "uuid": "way/1561716318"
+      },
+      {
+        "changeset_timestamp": "2026-09-23T13:34:29Z",
+        "changeset_user": "mouhamedba49",
+        "changeset_version": 3,
+        "healthcare": "hospital",
+        "name": "Poste de Santé de Bellakho",
+        "osm_id": 807159736,
+        "osm_type": "way",
+        "uuid": "way/807159736"
+      },
+      {
+        "changeset_timestamp": "2026-09-18T21:39:40Z",
+        "changeset_user": "Juan MAS",
+        "changeset_version": 2,
+        "healthcare": "doctor",
+        "name": "Urgence pédiatrique",
+        "osm_id": 13723720997,
+        "osm_type": "node",
+        "uuid": "node/13723720997"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:52:46Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 11,
+        "healthcare": "Ultrasound,X-Ray,Operating,Theater,Laboratory",
+        "name": "Plateau médical Fama",
+        "osm_id": 645478408,
+        "osm_type": "way",
+        "uuid": "way/645478408"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:52:45Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 14,
+        "healthcare": "X-Ray,Laboratory",
+        "name": "Centre de santé de Tambacounda",
+        "osm_id": 422397104,
+        "osm_type": "way",
+        "uuid": "way/422397104"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:52:34Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 10,
+        "healthcare": "Emergency Department",
+        "name": "Poste de santé de Bagadadji",
+        "osm_id": 410295660,
+        "osm_type": "way",
+        "uuid": "way/410295660"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:52:11Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 15,
+        "healthcare": "Ultrasound,Laboratory,Imaging Equipment,Emergency Department",
+        "name": "Centre de santé El Massamba Sall",
+        "osm_id": 334327210,
+        "osm_type": "way",
+        "uuid": "way/334327210"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:52:00Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 8,
+        "healthcare": "hospital",
+        "name": "Poste de santé de Bambilor",
+        "osm_id": 807143034,
+        "osm_type": "way",
+        "uuid": "way/807143034"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:59Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 9,
+        "healthcare": "Ultrasound,MRI,Operating,Theater,Laboratory,Imaging Equipment,Intensive Care Unit,Emergency Department",
+        "name": "Polyclinique Louis Pasteur ''La Référence''",
+        "osm_id": 806024481,
+        "osm_type": "way",
+        "uuid": "way/806024481"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:58Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 9,
+        "healthcare": "laboratory",
+        "name": "Centre Médico-Social Chifa",
+        "osm_id": 423931302,
+        "osm_type": "way",
+        "uuid": "way/423931302"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:56Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 14,
+        "healthcare": "",
+        "name": "Hôpital Aristide Le Dantec",
+        "osm_id": 391469181,
+        "osm_type": "way",
+        "uuid": "way/391469181"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:55Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 11,
+        "healthcare": "Ultrasound,MRI,X-Ray,Dialysis,Operating,Theater,Laboratory,Imaging Equipment,Intensive Care Unit,Emergency Department",
+        "name": "Hopital Principal de Dakar",
+        "osm_id": 340592171,
+        "osm_type": "way",
+        "uuid": "way/340592171"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:54Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 12,
+        "healthcare": "Ultrasound,Laboratory,Imaging Equipment,Intensive Care Unit,Emergency Department",
+        "name": "Centre de Santé Abdou Aziz Sy Dabakh",
+        "osm_id": 338080500,
+        "osm_type": "way",
+        "uuid": "way/338080500"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:53Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 13,
+        "healthcare": "Ultrasound,X-Ray,Operating,Theater,Laboratory,Imaging Equipment,Emergency Department",
+        "name": "centre de santé Polyclinique de Rufisque",
+        "osm_id": 206818905,
+        "osm_type": "way",
+        "uuid": "way/206818905"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:52Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 11,
+        "healthcare": "Ultrasound,X-Ray,Operating,Theater,Laboratory,Imaging Equipment,Emergency Department",
+        "name": "Centre Hospitalier Youssou Mbargane Diop",
+        "osm_id": 166815845,
+        "osm_type": "way",
+        "uuid": "way/166815845"
+      }
+    ],
+    "localities": 2062,
+    "numbers": {
+      "clinic": 349,
+      "dentist": 46,
+      "doctors": 665,
+      "hospital": 279,
+      "pharmacy": 708
+    }
+  },
+  "media_type": "application/json",
+  "status": 200
+}

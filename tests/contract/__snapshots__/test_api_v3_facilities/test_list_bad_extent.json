@@ -1,0 +1,5 @@
+{
+  "body": "extend should be in format minLng,minLat,maxLng,maxLat",
+  "media_type": "text/html",
+  "status": 400
+}

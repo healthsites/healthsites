@@ -1,0 +1,95 @@
+# Isolated, deterministic stack for the end-to-end / contract test suites.
+#
+# ALWAYS start it through tests/stack/compose.sh (forces project name
+# healthsites_test). Never put this file in deployment/: deployment/.env sets
+# COMPOSE_PROJECT_NAME=healthsites, which would make compose treat these
+# services as the dev stack and REPLACE the dev db/osm-db/django containers.
+#
+#   tests/stack/compose.sh up -d   -> app http://localhost:2100, fake OSM http://localhost:2199
+name: healthsites_test
+
+x-db: &db
+  image: kartoza/postgis:13.0
+  tmpfs:
+    - /var/lib/postgresql
+  environment: &dbenv
+    ALLOW_IP_RANGE: 0.0.0.0/0
+    POSTGRES_DBNAME: gis
+  healthcheck:
+    test: ["CMD-SHELL", "pg_isready -h localhost -d gis || exit 1"]
+    interval: 3s
+    timeout: 3s
+    retries: 60
+
+services:
+  e2e-db:
+    <<: *db
+    environment:
+      <<: *dbenv
+      POSTGRES_USER: docker
+      POSTGRES_PASS: docker
+
+  e2e-osm-db:
+    <<: *db
+    environment:
+      <<: *dbenv
+      POSTGRES_USER: osm_docker
+      POSTGRES_PASS: osm_docker
+
+  e2e-app:
+    build:
+      context: ../../
+      dockerfile: deployment/docker/Dockerfile
+      target: dev
+    image: ${E2E_IMAGE:-healthsites-dev:latest}
+    command: ["sh", "/home/web/tests/stack/start.sh"]
+    entrypoint: []
+    working_dir: /home/web/django_project
+    volumes:
+      - ../../django_project:/home/web/django_project
+      - ../:/home/web/tests:ro
+      - e2e-mail:/home/web/e2e-mail
+      - e2e-coverage:/home/web/coverage-data
+    environment:
+      DJANGO_SETTINGS_MODULE: core.settings.e2e
+      # 1 = run the server under coverage (see tests/stack/coveragerc).
+      E2E_COVERAGE: ${E2E_COVERAGE:-1}
+      E2E_TESTS_DIR: /home/web/tests
+      E2E_MAIL_DIR: /home/web/e2e-mail
+      FAKE_OSM_PORT: "2199"
+      # Same URL works from the browser (host) and from django (in-container),
+      # because the fake OSM runs inside this container on 2199 and 2199 is
+      # published 1:1.
+      FAKE_OSM_URL: http://localhost:2199
+      # oauthlib refuses OAuth2 over plain http; the fake OSM is http (test only).
+      OAUTHLIB_INSECURE_TRANSPORT: "1"
+      DATABASE_NAME: gis
+      DATABASE_HOST: e2e-db
+      DATABASE_USERNAME: docker
+      DATABASE_PASSWORD: docker
+      DATABASE_PORT: "5432"
+      DATABASE_OSM_NAME: gis
+      DATABASE_OSM_HOST: e2e-osm-db
+      DATABASE_OSM_USERNAME: osm_docker
+      DATABASE_OSM_PASSWORD: osm_docker
+      DATABASE_OSM_PORT: "5432"
+      USE_OSM_DEV: "True"
+      RABBITMQ_HOST: localhost
+    ports:
+      - "${E2E_HTTP_PORT:-2100}:8080"
+      - "2199:2199"
+    depends_on:
+      e2e-db:
+        condition: service_healthy
+      e2e-osm-db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request;urllib.request.urlopen('http://localhost:8080/about')\""]
+      interval: 5s
+      timeout: 10s
+      retries: 60
+      start_period: 30s
+
+volumes:
+  e2e-mail:
+  e2e-coverage:

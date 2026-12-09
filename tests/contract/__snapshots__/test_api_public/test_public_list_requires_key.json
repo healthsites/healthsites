@@ -1,0 +1,7 @@
+{
+  "body": {
+    "detail": "API key is needed"
+  },
+  "media_type": "application/json",
+  "status": 403
+}

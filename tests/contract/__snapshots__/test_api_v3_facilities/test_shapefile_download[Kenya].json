@@ -1,0 +1,18 @@
+{
+  "media_type": "application/zip",
+  "status": 200,
+  "zip_members": [
+    "Kenya-node.cpg",
+    "Kenya-node.dbf",
+    "Kenya-node.prj",
+    "Kenya-node.shp",
+    "Kenya-node.shx",
+    "Kenya-way.cpg",
+    "Kenya-way.dbf",
+    "Kenya-way.prj",
+    "Kenya-way.shp",
+    "Kenya-way.shx",
+    "LICENSE.txt",
+    "README.md"
+  ]
+}

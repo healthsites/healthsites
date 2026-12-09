@@ -1,0 +1,36 @@
+{
+  "body": {
+    "attributes": {
+      "amenity": "hospital",
+      "beds": "82",
+      "changeset_id": 189157321.0,
+      "changeset_timestamp": "2026-09-17T11:51:52Z",
+      "changeset_user": "Mateusz Konieczny - bot account",
+      "changeset_version": 11.0,
+      "contact_number": "3.38366327E8",
+      "electricity": "grid",
+      "emergency": "yes",
+      "healthcare": "Ultrasound,X-Ray,Operating,Theater,Laboratory,Imaging Equipment,Emergency Department",
+      "name": "Centre Hospitalier Youssou Mbargane Diop",
+      "operational_status": "operational",
+      "operator": "Cheikh Mbaye SECK",
+      "operator_type": "public",
+      "source": "#senegal #covid-19 #emergency-health-data #healthsites",
+      "uuid": "f3f4f696e53347dbbf084f5a673ea764",
+      "water_source": "Water works",
+      "wheelchair": "yes"
+    },
+    "centroid": {
+      "coordinates": [
+        -17.259712606421477,
+        14.726213628545535
+      ],
+      "type": "Point"
+    },
+    "completeness": 43.75,
+    "osm_id": 166815845,
+    "osm_type": "way"
+  },
+  "media_type": "application/json",
+  "status": 200
+}

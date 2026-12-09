@@ -1,0 +1,18 @@
+{
+  "media_type": "application/zip",
+  "status": 200,
+  "zip_members": [
+    "LICENSE.txt",
+    "README.md",
+    "World-node.cpg",
+    "World-node.dbf",
+    "World-node.prj",
+    "World-node.shp",
+    "World-node.shx",
+    "World-way.cpg",
+    "World-way.dbf",
+    "World-way.prj",
+    "World-way.shp",
+    "World-way.shx"
+  ]
+}

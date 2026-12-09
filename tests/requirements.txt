@@ -1,0 +1,12 @@
+# Black-box suites (contract, e2e, visual). They talk to the app over HTTP only
+# and never import Django, so they survive framework/component swaps.
+pytest==8.3.4
+pytest-playwright==0.6.2
+playwright==1.49.1
+pytest-xdist==3.6.1
+pytest-rerunfailures==15.0
+requests==2.32.3
+jsonschema==4.23.0
+syrupy==4.8.0
+pixelmatch==0.3.0
+Pillow==11.0.0

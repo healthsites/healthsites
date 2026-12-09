@@ -1,0 +1,38 @@
+# Server-side coverage for the isolated test stack.
+#
+# The black-box suites (contract, e2e, visual) exercise the app over HTTP, so
+# coverage is measured inside the Django server process (start.sh runs
+# runserver under `coverage run` when E2E_COVERAGE=1). The Django unit tests
+# write to the same data dir; `tests/run.sh coverage` combines everything into
+# one report: "which server code does the whole suite execute?".
+[run]
+branch = True
+parallel = True
+# Flush data when the container is stopped (docker sends SIGTERM).
+sigterm = True
+source = /home/web/django_project
+data_file = /home/web/coverage-data/.coverage
+omit =
+    */migrations/*
+    */tests/*
+    */test_*.py
+    */settings/*
+    */manage.py
+    */initialize.py
+    */celerybeat-schedule*
+
+[report]
+skip_empty = True
+precision = 1
+sort = Cover
+exclude_also =
+    if __name__ == .__main__.:
+    raise NotImplementedError
+    pragma: no cover
+
+[html]
+directory = /home/web/coverage-data/html
+title = healthsites server coverage (unit + contract + e2e)
+
+[xml]
+output = /home/web/coverage-data/coverage.xml

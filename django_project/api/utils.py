@@ -361,7 +361,11 @@ def validate_duplication(osm_data):
     lon = osm_data['lon']
     lat = osm_data['lat']
 
-    op_api = overpass.API()
+    overpass_url = getattr(settings, 'OVERPASS_API_URL', None)
+    op_api = (
+        overpass.API(endpoint=overpass_url) if overpass_url
+        else overpass.API()
+    )
     name = osm_data['tag']['name']
     query = (
         u'('

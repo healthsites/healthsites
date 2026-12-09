@@ -1,0 +1,414 @@
+{
+  "body": {
+    "_meta": {
+      "title": "Healthsites API Version 2 Schema"
+    },
+    "facilities": {
+      "create": {
+        "action": "post",
+        "description": "Create new facility.",
+        "encoding": "application/json",
+        "fields": [
+          {
+            "description": "Latitude position of the healthsite.",
+            "key": "lat",
+            "name": "latitude",
+            "required": true,
+            "type": "float"
+          },
+          {
+            "description": "Longitude position of the healthsite.",
+            "key": "lon",
+            "name": "longitude",
+            "required": true,
+            "type": "float"
+          },
+          {
+            "description": "OSM tags.",
+            "key": "tag",
+            "name": "tag",
+            "required": true,
+            "tags": [
+              {
+                "description": "For describing useful and important facilities for visitors and residents",
+                "key": "amenity",
+                "name": "amenity",
+                "options": [
+                  "clinic",
+                  "doctors",
+                  "hospital",
+                  "dentist",
+                  "pharmacy"
+                ],
+                "required": true,
+                "type": "string"
+              },
+              {
+                "description": "A key to tag all places that provide healthcare (are part of the healthcare sector)",
+                "key": "healthcare",
+                "name": "healthcare",
+                "options": [
+                  "doctor",
+                  "pharmacy",
+                  "hospital",
+                  "clinic",
+                  "dentist",
+                  "physiotherapist",
+                  "alternative",
+                  "laboratory",
+                  "optometrist",
+                  "rehabilitation",
+                  "blood_donation",
+                  "birthing_center"
+                ],
+                "required": true,
+                "type": "list"
+              },
+              {
+                "description": "Name for buildings and facilities",
+                "key": "name",
+                "name": "name",
+                "required": true,
+                "type": "string"
+              },
+              {
+                "description": "The operator tag is used to name a company, corporation, person or any other entity who is directly in charge of the current operation of a map object",
+                "key": "operator",
+                "name": "operator",
+                "required": false,
+                "type": "string"
+              },
+              {
+                "description": "A key to detail the special services provided by a healthcare facility. To be used in conjuction with the 'healthcare=*' tag. For example 'healthcare=laboratory', and 'healthcare:speciality=blood_check'",
+                "key": "speciality",
+                "name": "speciality",
+                "options": [
+                  "allergology",
+                  "anatomy",
+                  "anaesthetics",
+                  "biochemistry",
+                  "biological_haematology",
+                  "biology",
+                  "cardiology",
+                  "cardiac_surgery",
+                  "child_psychiatry",
+                  "community",
+                  "dental_oral_maxillo_facial_surgery",
+                  "dermatology",
+                  "dermatovenereology",
+                  "diagnostic_radiology",
+                  "emergency",
+                  "endocrinology",
+                  "gastroenterological_surgery",
+                  "gastroenterology",
+                  "general",
+                  "geriatrics",
+                  "gynaecology",
+                  "haematology",
+                  "hepatology",
+                  "immunology",
+                  "infectious_diseases",
+                  "intensive",
+                  "internal",
+                  "maxillofacial_surgery",
+                  "microbiology",
+                  "nephrology",
+                  "neurology",
+                  "neurophysiology",
+                  "neuropsychiatry",
+                  "neurosurgery",
+                  "nuclear",
+                  "occupational",
+                  "oncology",
+                  "ophthalmology",
+                  "orthodontics",
+                  "orthopaedics",
+                  "otolaryngology",
+                  "paediatric_surgery",
+                  "paediatrics",
+                  "palliative",
+                  "pathology",
+                  "pharmacology",
+                  "physiatry",
+                  "plastic_surgery",
+                  "podiatry",
+                  "proctology",
+                  "psychiatry",
+                  "pulmonology",
+                  "radiology",
+                  "radiotherapy",
+                  "rheumatology",
+                  "stomatology",
+                  "surgery",
+                  "surgical_oncology",
+                  "thoracic_surgery",
+                  "transplant",
+                  "trauma",
+                  "tropical",
+                  "urology",
+                  "vascular_surgery",
+                  "vaccination",
+                  "venereology"
+                ],
+                "options_dependent": {
+                  "depend_on": "healthcare",
+                  "options": {
+                    "alternative": [
+                      "acupuncture",
+                      "anthroposophical",
+                      "applied_kinesiology",
+                      "aromatherapy",
+                      "ayurveda",
+                      "chiropractic",
+                      "herbalism",
+                      "homeopathy",
+                      "hydrotherapy",
+                      "hypnosis",
+                      "naturopathy",
+                      "osteopathy",
+                      "reflexology",
+                      "reiki",
+                      "shiatsu",
+                      "traditional_chinese_medicine",
+                      "tuina",
+                      "unani"
+                    ],
+                    "clinic": [
+                      "abortion",
+                      "fertility"
+                    ],
+                    "laboratory": [
+                      "biology",
+                      "blood_check",
+                      "clinical_pathology",
+                      "diagnostic_radiology",
+                      "medical _physics",
+                      "medical_engineering",
+                      "radiology"
+                    ],
+                    "psychotherapist": [
+                      "behavior",
+                      "body",
+                      "depth",
+                      "humanistic",
+                      "other",
+                      "systemic"
+                    ]
+                  }
+                },
+                "required": false,
+                "type": "list"
+              },
+              {
+                "description": "This tag is used to give more information about the type of operator for a feature",
+                "key": "operator_type",
+                "name": "operator_type",
+                "options": [
+                  "public",
+                  "private",
+                  "community",
+                  "religious",
+                  "government",
+                  "ngo",
+                  "combination"
+                ],
+                "required": false,
+                "type": "string"
+              },
+              {
+                "description": "Contact number of facility",
+                "key": "contact_number",
+                "name": "contact_number",
+                "required": false,
+                "type": "string"
+              },
+              {
+                "description": "Used to document an observation of the current functional status of a mapped feature",
+                "key": "operational_status",
+                "name": "operational_status",
+                "options": [
+                  "operational",
+                  "non_operational",
+                  "unknown"
+                ],
+                "required": false,
+                "type": "string"
+              },
+              {
+                "description": "Time of facility open",
+                "key": "opening_hours",
+                "name": "opening_hours",
+                "required": false,
+                "type": "string"
+              },
+              {
+                "description": "Indicates the number of beds in a hotel or hospital",
+                "key": "beds",
+                "name": "beds",
+                "required": false,
+                "type": "integer"
+              },
+              {
+                "description": "Indicates the number of doctors in a hospitall",
+                "key": "staff_doctors",
+                "name": "staff_doctors",
+                "required": false,
+                "type": "integer"
+              },
+              {
+                "description": "Indicates the number of nurses in a hospitall",
+                "key": "staff_nurses",
+                "name": "staff_nurses",
+                "required": false,
+                "type": "integer"
+              },
+              {
+                "description": "Indicates what types of speciality medical equipment is available at the healthsite",
+                "key": "health_amenity_type",
+                "name": "health_amenity_type",
+                "options": [
+                  "ultrasound",
+                  "mri",
+                  "x_ray",
+                  "dialysis",
+                  "operating_theater",
+                  "laboratory",
+                  "imaging_equipment",
+                  "intensive_care_unit",
+                  "emergency_department"
+                ],
+                "required": false,
+                "type": "list"
+              },
+              {
+                "description": "Whether a pharmacy dispenses prescription drugs or not. Used to add information to something that is already tagged as amenity=pharmacy",
+                "key": "dispensing",
+                "name": "dispensing",
+                "required": false,
+                "type": "boolean"
+              },
+              {
+                "description": "Used to mark places or ways that are suitable to be used with a wheelchair and a person with a disability who uses another mobility device (like a walker)",
+                "key": "wheelchair",
+                "name": "wheelchair",
+                "required": false,
+                "type": "boolean"
+              },
+              {
+                "description": "This key describes various emergency services",
+                "key": "emergency",
+                "name": "emergency",
+                "required": false,
+                "type": "boolean"
+              },
+              {
+                "description": "This key describes the type of health insurance accepted at the healthsite",
+                "key": "insurance",
+                "name": "insurance",
+                "options": [
+                  "no",
+                  "public",
+                  "private",
+                  "unknown"
+                ],
+                "required": false,
+                "type": "list"
+              },
+              {
+                "description": "Used to indicate the source of the water for features that provide or use water",
+                "key": "water_source",
+                "name": "water_source",
+                "options": [
+                  "well",
+                  "water_works",
+                  "manual_pump",
+                  "powered_pump",
+                  "groundwater",
+                  "rain"
+                ],
+                "required": false,
+                "type": "string"
+              },
+              {
+                "description": "Used to indicate the source of the power generated",
+                "key": "electricity",
+                "name": "electricity",
+                "options": [
+                  "grid",
+                  "generator",
+                  "solar",
+                  "other",
+                  "none"
+                ],
+                "required": false,
+                "type": "string"
+              },
+              {
+                "description": "Used to capture the health area a health facility falls within",
+                "key": "is_in_health_area",
+                "name": "is_in_health_area",
+                "required": false,
+                "type": "string"
+              },
+              {
+                "description": "Used to capture the health zone a health facility falls within",
+                "key": "is_in_health_zone",
+                "name": "is_in_health_zone",
+                "required": false,
+                "type": "string"
+              },
+              {
+                "description": "Specifying a url related to a feature, in this case the url if available",
+                "key": "url",
+                "name": "url",
+                "required": false,
+                "type": "string"
+              },
+              {
+                "description": "Housenumber",
+                "key": "addr_housenumber",
+                "name": "addr_housenumber",
+                "required": false,
+                "type": "string"
+              },
+              {
+                "description": "Street name",
+                "key": "addr_street",
+                "name": "addr_street",
+                "required": false,
+                "type": "string"
+              },
+              {
+                "description": "Postcode",
+                "key": "addr_postcode",
+                "name": "addr_postcode",
+                "required": false,
+                "type": "string"
+              },
+              {
+                "description": "City name",
+                "key": "addr_city",
+                "name": "addr_city",
+                "required": false,
+                "type": "string"
+              }
+            ],
+            "type": "object"
+          },
+          {
+            "description": "Username of an OSM account.",
+            "key": "osm_user",
+            "name": "osm_user",
+            "required": false,
+            "type": "string"
+          }
+        ],
+        "type": "link",
+        "url": "/api/v3/facilities"
+      }
+    },
+    "type": "document"
+  },
+  "media_type": "application/json",
+  "status": 200
+}

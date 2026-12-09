@@ -1,0 +1,6 @@
+.venv/
+reports/
+visual/__diff__/
+__pycache__/
+.pytest_cache/
+.omc/

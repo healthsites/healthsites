@@ -1,0 +1,31 @@
+{
+  "body": {
+    "attributes": {
+      "amenity": "hospital",
+      "changeset_id": 169731938.0,
+      "changeset_timestamp": "2025-07-30T17:13:55Z",
+      "changeset_user": "Jean-Marc Liotier",
+      "changeset_version": 13.0,
+      "emergency": "yes",
+      "healthcare": "Ultrasound,X-Ray,Dialysis,Operating,Theater,Laboratory,Imaging Equipment,Intensive Care Unit,Emergency Department",
+      "name": "Centre hospitalier régional Amadou Sakhir Mbaye Louga",
+      "operational_status": "operational",
+      "operator": "MSAS",
+      "operator_type": "public",
+      "source": "#senegal #covid-19 #emergency-health-data #healthsites",
+      "uuid": "a05e83a987494fd7b32a59b3a746f9b9"
+    },
+    "centroid": {
+      "coordinates": [
+        -16.236513338637348,
+        15.616599547749342
+      ],
+      "type": "Point"
+    },
+    "completeness": 28.125,
+    "osm_id": 316471185,
+    "osm_type": "way"
+  },
+  "media_type": "application/json",
+  "status": 200
+}

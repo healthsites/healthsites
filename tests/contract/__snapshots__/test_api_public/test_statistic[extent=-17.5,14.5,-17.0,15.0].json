@@ -1,0 +1,220 @@
+{
+  "body": {
+    "completeness": {
+      "basic": 19,
+      "complete": 0
+    },
+    "last_update": [
+      {
+        "changeset_timestamp": "2026-10-24T11:16:21Z",
+        "changeset_user": "Dane Yaaba",
+        "changeset_version": 4,
+        "healthcare": "doctor",
+        "name": "Clinique Ayoub - Orthophoniste",
+        "osm_id": 6229220487,
+        "osm_type": "node",
+        "uuid": "node/6229220487"
+      },
+      {
+        "changeset_timestamp": "2026-10-10T18:47:36Z",
+        "changeset_user": "lxndrl",
+        "changeset_version": 8,
+        "healthcare": "dentist",
+        "name": "Furiosi",
+        "osm_id": 11257857747,
+        "osm_type": "node",
+        "uuid": "node/11257857747"
+      },
+      {
+        "changeset_timestamp": "2026-09-28T17:05:27Z",
+        "changeset_user": "Darcman0",
+        "changeset_version": 6,
+        "healthcare": "hospital",
+        "name": "Hopital Elisabeth Diouf de Diamniadio",
+        "osm_id": 492559663,
+        "osm_type": "way",
+        "uuid": "way/492559663"
+      },
+      {
+        "changeset_timestamp": "2026-09-18T21:39:40Z",
+        "changeset_user": "Juan MAS",
+        "changeset_version": 2,
+        "healthcare": "doctor",
+        "name": "Urgence pédiatrique",
+        "osm_id": 13723720997,
+        "osm_type": "node",
+        "uuid": "node/13723720997"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:52:00Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 8,
+        "healthcare": "hospital",
+        "name": "Poste de santé de Bambilor",
+        "osm_id": 807143034,
+        "osm_type": "way",
+        "uuid": "way/807143034"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:59Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 9,
+        "healthcare": "Ultrasound,MRI,Operating,Theater,Laboratory,Imaging Equipment,Intensive Care Unit,Emergency Department",
+        "name": "Polyclinique Louis Pasteur ''La Référence''",
+        "osm_id": 806024481,
+        "osm_type": "way",
+        "uuid": "way/806024481"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:58Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 9,
+        "healthcare": "laboratory",
+        "name": "Centre Médico-Social Chifa",
+        "osm_id": 423931302,
+        "osm_type": "way",
+        "uuid": "way/423931302"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:56Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 14,
+        "healthcare": "",
+        "name": "Hôpital Aristide Le Dantec",
+        "osm_id": 391469181,
+        "osm_type": "way",
+        "uuid": "way/391469181"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:55Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 11,
+        "healthcare": "Ultrasound,MRI,X-Ray,Dialysis,Operating,Theater,Laboratory,Imaging Equipment,Intensive Care Unit,Emergency Department",
+        "name": "Hopital Principal de Dakar",
+        "osm_id": 340592171,
+        "osm_type": "way",
+        "uuid": "way/340592171"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:54Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 12,
+        "healthcare": "Ultrasound,Laboratory,Imaging Equipment,Intensive Care Unit,Emergency Department",
+        "name": "Centre de Santé Abdou Aziz Sy Dabakh",
+        "osm_id": 338080500,
+        "osm_type": "way",
+        "uuid": "way/338080500"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:53Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 13,
+        "healthcare": "Ultrasound,X-Ray,Operating,Theater,Laboratory,Imaging Equipment,Emergency Department",
+        "name": "centre de santé Polyclinique de Rufisque",
+        "osm_id": 206818905,
+        "osm_type": "way",
+        "uuid": "way/206818905"
+      },
+      {
+        "changeset_timestamp": "2026-09-17T11:51:52Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 11,
+        "healthcare": "Ultrasound,X-Ray,Operating,Theater,Laboratory,Imaging Equipment,Emergency Department",
+        "name": "Centre Hospitalier Youssou Mbargane Diop",
+        "osm_id": 166815845,
+        "osm_type": "way",
+        "uuid": "way/166815845"
+      },
+      {
+        "changeset_timestamp": "2026-08-31T17:38:43Z",
+        "changeset_user": "BigKev97",
+        "changeset_version": 5,
+        "healthcare": "clinic",
+        "name": "El Hadji Djibril Doucouré",
+        "osm_id": 5137766015,
+        "osm_type": "node",
+        "uuid": "node/5137766015"
+      },
+      {
+        "changeset_timestamp": "2026-07-11T10:01:55Z",
+        "changeset_user": "Etiennendong",
+        "changeset_version": 1,
+        "healthcare": "hospital",
+        "name": "<i>No Name</i>",
+        "osm_id": 14004364925,
+        "osm_type": "node",
+        "uuid": "node/14004364925"
+      },
+      {
+        "changeset_timestamp": "2026-07-10T14:26:29Z",
+        "changeset_user": "Nayadiouf",
+        "changeset_version": 1,
+        "healthcare": "hospital",
+        "name": "Hopital jaxaay",
+        "osm_id": 1537211484,
+        "osm_type": "way",
+        "uuid": "way/1537211484"
+      },
+      {
+        "changeset_timestamp": "2026-07-10T14:26:29Z",
+        "changeset_user": "Nayadiouf",
+        "changeset_version": 1,
+        "healthcare": "hospital",
+        "name": "<i>No Name</i>",
+        "osm_id": 14002736068,
+        "osm_type": "node",
+        "uuid": "node/14002736068"
+      },
+      {
+        "changeset_timestamp": "2026-06-20T16:11:02Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 2,
+        "healthcare": "",
+        "name": "Pharmacie de l'aéroport",
+        "osm_id": 13813896101,
+        "osm_type": "node",
+        "uuid": "node/13813896101"
+      },
+      {
+        "changeset_timestamp": "2026-06-19T12:38:15Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 1,
+        "healthcare": "",
+        "name": "<i>No Name</i>",
+        "osm_id": 13951994796,
+        "osm_type": "node",
+        "uuid": "node/13951994796"
+      },
+      {
+        "changeset_timestamp": "2026-06-19T12:36:34Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 5,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Madiba",
+        "osm_id": 4299360090,
+        "osm_type": "node",
+        "uuid": "node/4299360090"
+      },
+      {
+        "changeset_timestamp": "2026-06-09T19:25:44Z",
+        "changeset_user": "5R-MFT",
+        "changeset_version": 11,
+        "healthcare": "hospital",
+        "name": "Centre medico-social de la fonction publique",
+        "osm_id": 448509520,
+        "osm_type": "way",
+        "uuid": "way/448509520"
+      }
+    ],
+    "localities": 735,
+    "numbers": {
+      "clinic": 97,
+      "dentist": 38,
+      "doctors": 132,
+      "hospital": 62,
+      "pharmacy": 403
+    }
+  },
+  "media_type": "application/json",
+  "status": 200
+}
