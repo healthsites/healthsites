@@ -1,0 +1,2270 @@
+{
+  "body": [
+    {
+      "attributes": {
+        "amenity": "dentist",
+        "changeset_id": 129721313.0,
+        "changeset_timestamp": "2022-12-04T23:39:59Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "dentist",
+        "name": "Taysiroul haissir",
+        "uuid": "717c6462512140c68017e83acf5eb0b0"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.337225376485208,
+          14.793386579754497
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4847285688,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 144329345.0,
+        "changeset_timestamp": "2023-11-22T14:43:49Z",
+        "changeset_user": "VLD528",
+        "changeset_version": 4.0,
+        "healthcare": "clinic",
+        "name": "Centre d'imagerie diagnostique et interventionnelle de Soumbédioune (CIDIS)",
+        "uuid": "096c36f10f624fd6a5a570c9b3b6fb5d"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.462777568845155,
+          14.678851393287772
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 5564768400,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 71224078.0,
+        "changeset_timestamp": "2019-06-13T16:06:45Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 5.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Khadim Rassoul",
+        "uuid": "5573743d6500414898f13230beabbaed"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.39623238226514,
+          14.7564350434331
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 6229666692,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 70940288.0,
+        "changeset_timestamp": "2019-06-04T23:07:30Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Alhadia",
+        "uuid": "d395f6cc73c243a38f9408db32940227"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.426044967834656,
+          14.760958588937797
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4818848418,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_city": "Commune de Fann-Point E-Amitié",
+        "addr_housenumber": "Fann Point E",
+        "amenity": "pharmacy",
+        "changeset_id": 124230837.0,
+        "changeset_timestamp": "2022-07-29T13:03:05Z",
+        "changeset_user": "Penda sarr",
+        "changeset_version": 1.0,
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Besse",
+        "opening_hours": "Mo-Sa 08:00-00:00",
+        "uuid": "0f9beed3da0f4a6e9f293af19a7223ca"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.462674471436117,
+          14.70193372970408
+        ],
+        "type": "Point"
+      },
+      "completeness": 25.0,
+      "osm_id": 9919194907,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 84838920.0,
+        "changeset_timestamp": "2020-05-07T14:46:34Z",
+        "changeset_user": "Flow07",
+        "changeset_version": 4.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Guigon",
+        "uuid": "55413e13231f431ea4a72968a9672567"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.437197509102162,
+          14.669182867977128
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 660784952,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 84838920.0,
+        "changeset_timestamp": "2020-05-07T14:46:34Z",
+        "changeset_user": "Flow07",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie de la Poste",
+        "uuid": "c45adbaa43454014993b58777d6d442b"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.446434869313578,
+          14.677680189957329
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4545547041,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 129721127.0,
+        "changeset_timestamp": "2022-12-04T23:27:13Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Ndeye Ngatou BA",
+        "uuid": "aeb9fa6bf96447ba9dc97bd5201a27d7"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.36092981775508,
+          14.773040347991127
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 5137766019,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "dentist",
+        "changeset_id": 176703889.0,
+        "changeset_timestamp": "2026-01-01T13:44:15Z",
+        "changeset_user": "FvGordon",
+        "changeset_version": 2.0,
+        "name": "Cabinet dentaire Aime",
+        "uuid": "5fc58cbb7c224655a64875270ef60fe0"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.45102127909206,
+          14.742010793899851
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4956870879,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "doctors",
+        "changeset_id": 129721127.0,
+        "changeset_timestamp": "2022-12-04T23:27:13Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "doctor",
+        "name": "cabinet médical gynécologie",
+        "source": "bing",
+        "uuid": "5b25e2f50ed848829054ffcd26e0336f"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.39346300145662,
+          14.76051032475606
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 505328662,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 183407005.0,
+        "changeset_timestamp": "2026-05-30T15:55:32Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 5.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Point E",
+        "uuid": "8f7ed2c1d74c48faa8c496e0da966966"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.458021174070325,
+          14.695010948235023
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4076571627,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 50490477.0,
+        "changeset_timestamp": "2017-07-22T22:55:51Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 3.0,
+        "name": "Centre de santé de Grand Médine",
+        "uuid": "66959ea86bb9478c906b60d53837e72b"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.30569718297417,
+          14.775098356677319
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4928982349,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 86418482.0,
+        "changeset_timestamp": "2020-06-09T16:43:13Z",
+        "changeset_user": "Jcasas1",
+        "changeset_version": 2.0,
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "Centre Medico Sportif Fabrique D'Espoir",
+        "uuid": "c9220c293b6c40a19efa0a6d03d2ca8a"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.366736485787815,
+          14.786044757942282
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 806008678,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 129721127.0,
+        "changeset_timestamp": "2022-12-04T23:27:13Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Clinique serigne saliou",
+        "uuid": "663ff555ab494beba36d30a99b55271d"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.387532469685226,
+          14.762877625669347
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4930516190,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 70940288.0,
+        "changeset_timestamp": "2019-06-04T23:07:30Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 2.0,
+        "dispensing": "CHEIKH MASSAMBA MBACKE",
+        "healthcare": "pharmacy",
+        "uuid": "9482599083894a37ab5ba13a007461c4"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.434438521853565,
+          14.753464245491301
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4334062045,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 92710187.0,
+        "changeset_timestamp": "2020-10-19T12:46:15Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 3.0,
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Cité Asecna",
+        "uuid": "0d39e25323444466a08767616f72130b"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.49019175664057,
+          14.729232917787982
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 4251100106,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_city": "Rufisque",
+        "addr_street": "Rue Ousmane Socé Diop",
+        "amenity": "pharmacy",
+        "changeset_id": 60230421.0,
+        "changeset_timestamp": "2018-06-27T22:28:04Z",
+        "changeset_user": "سامبا",
+        "changeset_version": 3.0,
+        "dispensing": "no",
+        "name": "Pharmacie Centrale",
+        "uuid": "2625bfec7dbe4796a4a2e04b92e68703"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.27346750798654,
+          14.713979865668932
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 2108245996,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 169586228.0,
+        "changeset_timestamp": "2025-07-28T00:59:04Z",
+        "changeset_user": "Ibrahima loucar",
+        "changeset_version": 1.0,
+        "name": "Pharmacie de Sangalkam",
+        "uuid": "2802aeaaa4a742479e75c9d760e00494"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.225608265789305,
+          14.777706553487803
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 13030670090,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_city": "Toubab Dialaw",
+        "addr_postcode": "20100",
+        "amenity": "pharmacy",
+        "changeset_id": 103189389.0,
+        "changeset_timestamp": "2021-04-19T10:30:36Z",
+        "changeset_user": "Domisailor",
+        "changeset_version": 3.0,
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie de Toubab Dialaw",
+        "uuid": "057c80baeb3d484fafcf8b0f3db68443"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.148095442725776,
+          14.605480487677454
+        ],
+        "type": "Point"
+      },
+      "completeness": 21.875,
+      "osm_id": 2530740590,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_city": "Commune de Keur Massar Sud",
+        "amenity": "pharmacy",
+        "changeset_id": 147232805.0,
+        "changeset_timestamp": "2024-02-08T20:47:35Z",
+        "changeset_user": "CardoO",
+        "changeset_version": 3.0,
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Baye Niass",
+        "uuid": "7e7394b9b9da4ccd88c551ad5caa317d"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.293930080621838,
+          14.770911458459329
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 993748830,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 71224527.0,
+        "changeset_timestamp": "2019-06-13T16:20:37Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Tamsir oumar Sall",
+        "uuid": "52e3f5e9a6314fae9dacc527dcc07110"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.44888020574541,
+          14.684850824303254
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4758410664,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 36764824.0,
+        "changeset_timestamp": "2016-01-23T20:38:07Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 3.0,
+        "name": "Pharmacie Dioma",
+        "uuid": "080ce537ece84da7bc40c19bc1a34a1e"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.3132933665442,
+          14.774576918480875
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 3580142202,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_city": "Ouakam",
+        "addr_housenumber": "Cité Assemblée",
+        "amenity": "pharmacy",
+        "changeset_id": 92710187.0,
+        "changeset_timestamp": "2020-10-19T12:46:15Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 3.0,
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Rokya",
+        "uuid": "436de3fe92634701aec972fb9af85cfc"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.494158743774534,
+          14.730452149423598
+        ],
+        "type": "Point"
+      },
+      "completeness": 21.875,
+      "osm_id": 622365167,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 85718050.0,
+        "changeset_timestamp": "2020-05-25T12:52:15Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 2.0,
+        "name": "Pharmacie Adja Sokhna Fall",
+        "uuid": "da4086e789c64a6caff0eca4d09a9aaf"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.471886434480922,
+          14.72907382926573
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4076461527,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 148555691.0,
+        "changeset_timestamp": "2024-03-12T15:36:53Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Clinique paramédical Le Doyen (Blue star)",
+        "uuid": "ae5e967a277f4aafae3155d3c2195f66"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.280112177908308,
+          14.804109297027281
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 6167233121,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 129721127.0,
+        "changeset_timestamp": "2022-12-04T23:27:13Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie de la patrie",
+        "uuid": "403db93430c7472d992b3e17a3b20dfb"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.38602138018112,
+          14.761948994616773
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4930522850,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 92710187.0,
+        "changeset_timestamp": "2020-10-19T12:46:15Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 3.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Sokhna Bousso",
+        "uuid": "fa7ef9375f8949c18c290ca38734494d"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.488193259466925,
+          14.726682975204511
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 5238216590,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 71224078.0,
+        "changeset_timestamp": "2019-06-13T16:06:45Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "PLUSSS",
+        "source": "survey",
+        "uuid": "f1a727544936427fac607f1ff3785c8c"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.431940630888818,
+          14.731283550399382
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 6149721286,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 71224078.0,
+        "changeset_timestamp": "2019-06-13T16:06:45Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 2.0,
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Touba",
+        "source": "bing:survey",
+        "uuid": "da1183ac2c7c4f9c95cc7e6484205f6e"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.434064437514934,
+          14.736964049999102
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 2919548419,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 91875895.0,
+        "changeset_timestamp": "2020-10-02T16:52:32Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "uuid": "bef51d1654b946488c5d01ebeeddedcc"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.491544861790434,
+          14.72065612017579
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 854270546,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 31672761.0,
+        "changeset_timestamp": "2015-06-02T18:29:45Z",
+        "changeset_user": "Dieye",
+        "changeset_version": 1.0,
+        "dispensing": "yes",
+        "name": "Pharmacie Soleil Levant",
+        "uuid": "71b85a99756c4467b50381a89991ce82"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.38658891884498,
+          14.782184333801155
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 3566748232,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 169731938.0,
+        "changeset_timestamp": "2025-07-30T17:13:55Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 3.0,
+        "electricity": "grid",
+        "emergency": "yes",
+        "healthcare": "Ultrasound,X-Ray,Operating,Theater,Laboratory,Imaging Equipment,Intensive Care Unit,Emergency Department",
+        "name": "Centre hospitalier national pour enfant Albert Royer",
+        "operational_status": "operational",
+        "operator": "Gouvernement",
+        "operator_type": "public",
+        "source": "#senegal #covid-19 #emergency-health-data #healthsites",
+        "uuid": "1de6e7ffb8d04addb11e842ed3198c95",
+        "water_source": "Water works",
+        "wheelchair": "yes"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.464946810228753,
+          14.692297505149428
+        ],
+        "type": "Point"
+      },
+      "completeness": 37.5,
+      "osm_id": 925374782,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 163776992.0,
+        "changeset_timestamp": "2025-03-18T14:06:55Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Mabousso Thiam",
+        "uuid": "6f040c70d7ff4edbbc08662a845d5225"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.455235616188673,
+          14.729483285235773
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4957380866,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 130038430.0,
+        "changeset_timestamp": "2022-12-13T14:16:53Z",
+        "changeset_user": "DouceLuvango",
+        "changeset_version": 4.0,
+        "healthcare": "pharmacy",
+        "name": "SE (sénégal équip )",
+        "source": "bing;survey",
+        "uuid": "0351278ffd4249f0a543c659c624b200"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.457814403516103,
+          14.690391389167893
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 334997229,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "dentist",
+        "changeset_id": 129704747.0,
+        "changeset_timestamp": "2022-12-04T13:27:35Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "dentist",
+        "uuid": "933657f60e3c433eb00e9fadb04de298"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.083385557664656,
+          14.64135142904172
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 3421564361,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 173123931.0,
+        "changeset_timestamp": "2025-10-11T07:13:28Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 1.0,
+        "uuid": "0bc8fa79342a4466988fb75831fb2547"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.067032883668276,
+          14.671608758393603
+        ],
+        "type": "Point"
+      },
+      "completeness": 6.25,
+      "osm_id": 13208109386,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 161018729.0,
+        "changeset_timestamp": "2025-01-05T12:36:30Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 1.0,
+        "healthcare": "pharmacy",
+        "name": "Vital",
+        "uuid": "e6bfa3daa18547da8337f3039c8702c8"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.431268737530445,
+          14.667128882604459
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 12475521858,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 181370039.0,
+        "changeset_timestamp": "2026-04-15T14:20:09Z",
+        "changeset_user": "KingVik",
+        "changeset_version": 2.0,
+        "name": "Naby Touré Frères",
+        "uuid": "cec1f3e6110545249c1ddf7c1fa265b0"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.41318981057549,
+          14.767458335753673
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4818852829,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 132163468.0,
+        "changeset_timestamp": "2023-02-06T15:41:58Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 3.0,
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Elhadj Mamadou Kandé",
+        "uuid": "5fab450a3a104306a6658a7ba2223a63"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.300816316937187,
+          14.73485264858968
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 4513765071,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 71224527.0,
+        "changeset_timestamp": "2019-06-13T16:20:37Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 4.0,
+        "dispensing": "no",
+        "healthcare": "pharmacy",
+        "name": "Touba Mbacké",
+        "uuid": "caa26fb965204b2a906e0368e07dd3c5"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.44460635713625,
+          14.697941345403507
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 2630106177,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 37598148.0,
+        "changeset_timestamp": "2016-03-03T22:36:49Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 1.0,
+        "name": "Clinique Ya-Sin",
+        "uuid": "a3ed8045bbb44ce6b3f1c95d2738dbe1"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.43943581252563,
+          14.757080785253578
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4039215390,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 167416173.0,
+        "changeset_timestamp": "2025-06-09T19:56:50Z",
+        "changeset_user": "PharmaWP",
+        "changeset_version": 3.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Bel-Air",
+        "uuid": "11492d7ed2ef4639ba0b178b57dfcbe1"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.432494842326662,
+          14.692664685898677
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4079639359,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "doctors",
+        "changeset_id": 68404087.0,
+        "changeset_timestamp": "2019-03-22T09:57:07Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 2.0,
+        "name": "Poste de santé Grand-Yoff 1",
+        "uuid": "f3f092c95d4e4810b38a371d731b0cc7"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.44252982444405,
+          14.74161273731815
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4637455622,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 136701837.0,
+        "changeset_timestamp": "2023-05-29T13:50:42Z",
+        "changeset_user": "Alioune Badara Gueye",
+        "changeset_version": 3.0,
+        "healthcare": "pharmacy",
+        "uuid": "565ae033609f4eb2ae8664a173fd830c"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.361790220115836,
+          14.740296862338937
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 6072007585,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 50109741.0,
+        "changeset_timestamp": "2017-07-07T14:04:13Z",
+        "changeset_user": "Jacques Cartier",
+        "changeset_version": 1.0,
+        "name": "Centre de santé OHG",
+        "uuid": "fc4815b7dd9d457b9599081dea5899f4"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.472282982320053,
+          14.736178917128825
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4956870872,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 50109006.0,
+        "changeset_timestamp": "2017-07-07T13:31:22Z",
+        "changeset_user": "Jacques Cartier",
+        "changeset_version": 1.0,
+        "name": "Pharmacie Maodo Malick",
+        "uuid": "fe2500ff799b4032bedcfdcb74da4bb4"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.461872239483398,
+          14.739571995352492
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4956827011,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "doctors",
+        "changeset_id": 50110028.0,
+        "changeset_timestamp": "2017-07-07T14:17:07Z",
+        "changeset_user": "michelle diatta",
+        "changeset_version": 1.0,
+        "name": "Cabinet Medical",
+        "uuid": "8767e759e4754f02b76580a192aba790"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.446635112980374,
+          14.742250432511582
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4956886103,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 168293404.0,
+        "changeset_timestamp": "2025-06-30T06:37:06Z",
+        "changeset_user": "Rstng",
+        "changeset_version": 4.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Manata",
+        "uuid": "c8d83d925d2744d8b4fcff7729fb564b"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.47044550150636,
+          14.730189879673276
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4076457154,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_street": "DF45",
+        "amenity": "pharmacy",
+        "changeset_id": 71224078.0,
+        "changeset_timestamp": "2019-06-13T16:06:45Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 3.0,
+        "healthcare": "pharmacy",
+        "name": "Nefertiti",
+        "uuid": "89569d5849594f3a8eff56a59a50f3c5"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.41871247893846,
+          14.743885322725589
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 4842139545,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 163776992.0,
+        "changeset_timestamp": "2025-03-18T14:06:55Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 3.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Adji Maguette",
+        "uuid": "05b46c9d99494f4288d4bedd3d9049da"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.458948044923233,
+          14.731353120195706
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4076523027,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 76809841.0,
+        "changeset_timestamp": "2019-11-08T12:47:20Z",
+        "changeset_user": "El Hadji Mansour TALL",
+        "changeset_version": 1.0,
+        "dispensing": "yes",
+        "name": "Pharmacie Mame Abdou Aziz SY Dabakh",
+        "operator": "Docteur SARR",
+        "uuid": "fe1198192f064932a316b4fec3336c0e",
+        "wheelchair": "yes"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.440441221811284,
+          14.750842469997679
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 6957557389,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 96455759.0,
+        "changeset_timestamp": "2020-12-26T15:22:17Z",
+        "changeset_user": "mueschel",
+        "changeset_version": 4.0,
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Mandela",
+        "uuid": "d0e9903adf344873a71169de74d8d688"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.43517361476188,
+          14.662663591326833
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 554251098,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 46506102.0,
+        "changeset_timestamp": "2017-03-01T21:58:02Z",
+        "changeset_user": "AlassaneC",
+        "changeset_version": 1.0,
+        "uuid": "74c879b4f4c04c21b9fa9408e0fed898"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.450168923358348,
+          14.761244160378908
+        ],
+        "type": "Point"
+      },
+      "completeness": 6.25,
+      "osm_id": 4712396806,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 129721313.0,
+        "changeset_timestamp": "2022-12-04T23:39:59Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie environnement",
+        "uuid": "f08f8a5892f24d20b083a2829ebe75e9"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.342170447900486,
+          14.790356437938243
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4936156578,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_housenumber": "1er étageà gouche BP 17640",
+        "amenity": "doctors",
+        "changeset_id": 71224527.0,
+        "changeset_timestamp": "2019-06-13T16:20:37Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 3.0,
+        "healthcare": "doctor",
+        "name": "Cabinet de Gynecologie - Obstetrique Dr. Sanoussi Sango",
+        "opening_hours": "Mo-Fr 08:00-16:00; Sa 09:00-12:00",
+        "uuid": "26c2b83ad98149d696b7c469b1fdbe01"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.44472755945614,
+          14.697915445322707
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 2642072251,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "dentist",
+        "changeset_id": 129721313.0,
+        "changeset_timestamp": "2022-12-04T23:39:59Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 3.0,
+        "healthcare": "dentist",
+        "name": "Tier enfance",
+        "uuid": "158a8cf872664b2ea4c39bfca873246e"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.37042123345165,
+          14.764463649387864
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 5180260462,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 85718050.0,
+        "changeset_timestamp": "2020-05-25T12:52:15Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 3.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Radja",
+        "uuid": "0455222a4f2f468ea2e3afff2ff47922"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.426791543950316,
+          14.734029461879004
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4075431908,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 129721127.0,
+        "changeset_timestamp": "2022-12-04T23:27:13Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Marianne",
+        "uuid": "784b5a2f073f480d80174e74970529b6"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.39250570429516,
+          14.775597079916139
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 5460405021,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "doctors",
+        "beds": "15",
+        "changeset_id": 189157321.0,
+        "changeset_timestamp": "2026-09-17T11:51:58Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 9.0,
+        "electricity": "grid",
+        "emergency": "no",
+        "healthcare": "laboratory",
+        "name": "Centre Médico-Social Chifa",
+        "operational_status": "operational",
+        "operator": "ASSOCIATION",
+        "operator_type": "private",
+        "source": "#senegal #covid-19 #emergency-health-data #healthsites",
+        "uuid": "29f24862393c427183d1ea4c4ce90e28",
+        "water_source": "water works",
+        "wheelchair": "no"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.452189376204913,
+          14.756366808691581
+        ],
+        "type": "Point"
+      },
+      "completeness": 40.625,
+      "osm_id": 423931302,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 70940288.0,
+        "changeset_timestamp": "2019-06-04T23:07:30Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 3.0,
+        "healthcare": "pharmacy",
+        "name": "Seydina Issa Laye",
+        "uuid": "c818b68681934626a2de33d0f23cf4c0"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.430273135071502,
+          14.766158973123737
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4241764939,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 71224078.0,
+        "changeset_timestamp": "2019-06-13T16:06:45Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 4.0,
+        "healthcare": "clinic",
+        "name": "Centre de santé Technopole",
+        "uuid": "5211ab3dfd5b405eb3ecf947214d9cd6"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.40473213499729,
+          14.752697636627062
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4485775392,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 129721127.0,
+        "changeset_timestamp": "2022-12-04T23:27:13Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 4.0,
+        "healthcare": "clinic",
+        "name": "Case de santé Mousdalifa Usaid/sc",
+        "uuid": "fd0ee0c865b343dfa4622af1cb1d3e77"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.385361053849095,
+          14.762732618744451
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4529421671,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_city": "Commune de Jaxaay - Parcelles",
+        "addr_street": "Route jaxaay 2",
+        "amenity": "hospital",
+        "changeset_id": 144705568.0,
+        "changeset_timestamp": "2023-12-02T22:11:41Z",
+        "changeset_user": "Kameikaa",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "District sanitaire Cite Gendarmerie",
+        "speciality": "general;vaccination",
+        "uuid": "2616c7b4d0fe4902b506bc1b605708c7"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.280540662117794,
+          14.763133468689883
+        ],
+        "type": "Point"
+      },
+      "completeness": 21.875,
+      "osm_id": 1228320063,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 110866474.0,
+        "changeset_timestamp": "2021-09-07T15:21:48Z",
+        "changeset_user": "OulitaN",
+        "changeset_version": 2.0,
+        "healthcare": "hospital",
+        "name": "Pharmacie LES PARAS",
+        "uuid": "784e423dfa86494392569d096893eb8b"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.370330141738254,
+          14.755206743700176
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 980175730,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 85718050.0,
+        "changeset_timestamp": "2020-05-25T12:52:15Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 3.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Machallah",
+        "uuid": "7b52a565a150452fb800feadab30af65"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.44721874489835,
+          14.705076691937052
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4076458083,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 85718050.0,
+        "changeset_timestamp": "2020-05-25T12:52:15Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 3.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Grand-Dakar",
+        "uuid": "cacacb721de6470ea91633b404806233"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.451767100836435,
+          14.705350193437624
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4076458081,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_housenumber": "Bloc B/ Appartement A1",
+        "amenity": "dentist",
+        "changeset_id": 190317526.0,
+        "changeset_timestamp": "2026-10-10T18:47:36Z",
+        "changeset_user": "lxndrl",
+        "changeset_version": 8.0,
+        "healthcare": "dentist",
+        "name": "Furiosi",
+        "uuid": "5e1a41f7d921415992984a18237de60a"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.485014925602542,
+          14.717389456241847
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 11257857747,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 129721127.0,
+        "changeset_timestamp": "2022-12-04T23:27:13Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "pharmacie Maria",
+        "source": "survey",
+        "uuid": "ead7924a947b4994b04635659dc0a49c"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.41384644887009,
+          14.769933344122762
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 8100475320,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 96455759.0,
+        "changeset_timestamp": "2020-12-26T15:22:17Z",
+        "changeset_user": "mueschel",
+        "changeset_version": 3.0,
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Pharmacy de la République",
+        "uuid": "8eb42860abda4431b100be77e5ae3d31"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.435207980564883,
+          14.664980265544955
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 554250997,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 132011916.0,
+        "changeset_timestamp": "2023-02-02T17:10:06Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Fann Hock",
+        "uuid": "ab05e101e27a4ef5a9a358c8a4c34777"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.46188984148006,
+          14.679769882237508
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 8313359294,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 70940288.0,
+        "changeset_timestamp": "2019-06-04T23:07:30Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 4.0,
+        "dispensing": "no",
+        "healthcare": "pharmacy",
+        "uuid": "10293dfe4e2c4369958236e7fb669e62"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.44985855272223,
+          14.753076015679365
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 420821457,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 85441879.0,
+        "changeset_timestamp": "2020-05-19T12:25:51Z",
+        "changeset_user": "EMStokes",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "Clinique Suma Assistance",
+        "operator_type": "private",
+        "source": "survey",
+        "uuid": "14c96107d6c04234a06f38a0660859b8"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.469879388136007,
+          14.710483466512807
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 806027345,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 146354591.0,
+        "changeset_timestamp": "2024-01-17T09:24:58Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 1.0,
+        "name": "Pharmacie de la piste",
+        "uuid": "090b61cfae544c69b661925793f5326c"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.474502510280388,
+          14.71352112410824
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 11524355890,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "dentist",
+        "changeset_id": 107998833.0,
+        "changeset_timestamp": "2021-07-14T19:32:16Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "dentist",
+        "uuid": "9c63203dbb9b470fa03f27f4cfa84316"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.46555005095786,
+          14.714287146239286
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 1800646751,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "dentist",
+        "changeset_id": 71224611.0,
+        "changeset_timestamp": "2019-06-13T16:23:01Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 2.0,
+        "healthcare": "dentist",
+        "name": "Cabinet dentaire Dr fall",
+        "uuid": "c838d7adb2044d8782ac8d24ce3d3490"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.36102771838415,
+          14.747389377347275
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 5169531984,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 163774672.0,
+        "changeset_timestamp": "2025-03-18T13:12:51Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Clinique médicale",
+        "uuid": "9be9e42d1ffb47cb81b154123050d1cd"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.465693632959216,
+          14.740221592848457
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4956870865,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_city": "Diamniadio",
+        "addr_street": "N2",
+        "amenity": "hospital",
+        "changeset_id": 120820408.0,
+        "changeset_timestamp": "2022-05-11T05:37:26Z",
+        "changeset_user": "b-jazz-bot",
+        "changeset_version": 9.0,
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Hôpital des Enfants de Diamniadio",
+        "speciality": "paediatrics;general;ophthalmology;dermatology;dentistry",
+        "uuid": "6bc78f900655478ca866903a4b64245e",
+        "wheelchair": "yes"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.16407684114345,
+          14.727095475624864
+        ],
+        "type": "Point"
+      },
+      "completeness": 28.125,
+      "osm_id": 213114764,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "addr_street": "Avenue Lamine Gueye",
+        "amenity": "dentist",
+        "changeset_id": 84838920.0,
+        "changeset_timestamp": "2020-05-07T14:46:34Z",
+        "changeset_user": "Flow07",
+        "changeset_version": 2.0,
+        "healthcare": "dentist",
+        "uuid": "9e565e2cb91f4b789c9de32091afa111"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.43776303610929,
+          14.683698396435915
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 6737846085,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_housenumber": "81",
+        "addr_street": "Voie de Dégagement Nord",
+        "amenity": "clinic",
+        "changeset_id": 142264550.0,
+        "changeset_timestamp": "2023-10-07T11:10:37Z",
+        "changeset_user": "b-jazz-bot",
+        "changeset_version": 4.0,
+        "healthcare": "clinic",
+        "name": "Medic'Kane",
+        "opening_hours": "24/7",
+        "uuid": "7817174235ab40f190f83653edf298a4"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.471787779480564,
+          14.71934596008063
+        ],
+        "type": "Point"
+      },
+      "completeness": 21.875,
+      "osm_id": 4181082089,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 70940288.0,
+        "changeset_timestamp": "2019-06-04T23:07:30Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Habi Sidiki",
+        "uuid": "f1322524fbca43e0b36c959a2c544743"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.438056235082286,
+          14.757128729739748
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4039216089,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "doctors",
+        "changeset_id": 129721127.0,
+        "changeset_timestamp": "2022-12-04T23:27:13Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 4.0,
+        "healthcare": "doctor",
+        "name": "Serigne Saliou Mbacke",
+        "uuid": "e9d8ac204a0147039bc353c067297dd6"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.35959944208338,
+          14.77297102965187
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 5137766014,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "doctors",
+        "changeset_id": 70940288.0,
+        "changeset_timestamp": "2019-06-04T23:07:30Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 2.0,
+        "healthcare": "doctor",
+        "name": "Cabinet Médical Traditionel",
+        "uuid": "4245a1fac00147b493d1e8edc77ba4c9"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.43599805875803,
+          14.757442380556483
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4387368610,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 163774672.0,
+        "changeset_timestamp": "2025-03-18T13:12:51Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie VICTOIRE",
+        "uuid": "02b48a4b442c442db35c96922da68a57"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.471112156175252,
+          14.748797159894792
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 423874949,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "addr_city": "Rufisque",
+        "addr_street": "Rue Saver",
+        "amenity": "hospital",
+        "changeset_id": 189157321.0,
+        "changeset_timestamp": "2026-09-17T11:51:59Z",
+        "changeset_user": "Mateusz Konieczny - bot account",
+        "changeset_version": 9.0,
+        "electricity": "grid",
+        "emergency": "yes",
+        "healthcare": "Ultrasound,MRI,Operating,Theater,Laboratory,Imaging Equipment,Intensive Care Unit,Emergency Department",
+        "name": "Polyclinique Louis Pasteur ''La Référence''",
+        "operational_status": "operational",
+        "operator": "Docteur Serigne Falilou Samb",
+        "operator_type": "private",
+        "source": "#senegal #covid-19 #emergency-health-data #healthsites",
+        "speciality": "general;gynaecology;dermatology",
+        "uuid": "7c6860546f034b3b97418719dbe9b952",
+        "water_source": "Water works",
+        "wheelchair": "yes"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.27040677867308,
+          14.71164913651549
+        ],
+        "type": "Point"
+      },
+      "completeness": 46.875,
+      "osm_id": 806024481,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "addr_street": "Route de la Corniche Ouest",
+        "amenity": "pharmacy",
+        "changeset_id": 132011916.0,
+        "changeset_timestamp": "2023-02-02T17:10:06Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 4.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Fann Hock",
+        "uuid": "3ed0de57d58145249ac383ae5169ca07"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.46174567274545,
+          14.679778599416835
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 4076562291,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 98640112.0,
+        "changeset_timestamp": "2021-02-03T11:09:48Z",
+        "changeset_user": "cheikh196",
+        "changeset_version": 2.0,
+        "healthcare": "hospital",
+        "name": "Hopital COUD",
+        "uuid": "62e75744f44b447db68fdc6079cbea4a"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.463150605980065,
+          14.68984882126332
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 814138705,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 15135859.0,
+        "changeset_timestamp": "2013-02-23T14:21:32Z",
+        "changeset_user": "moudiouf1",
+        "changeset_version": 1.0,
+        "dispensing": "Pharmacie Santhiaba",
+        "uuid": "4ce8054a62e945499ee492c26f80fdab"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.270051463348153,
+          14.716756371095158
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 2168876686,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "doctors",
+        "changeset_id": 169731938.0,
+        "changeset_timestamp": "2025-07-30T17:13:55Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 5.0,
+        "electricity": "grid",
+        "healthcare": "doctor",
+        "name": "Poste de santé de Guinaw Rail Nord",
+        "operational_status": "operational",
+        "operator": "Mme Ndiaye Fatou Ba",
+        "source": "#senegal #covid-19 #emergency-health-data #healthsites",
+        "uuid": "ea5a43b65bf0435598ed5036920ef580"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.383703532496526,
+          14.750501577995607
+        ],
+        "type": "Point"
+      },
+      "completeness": 25.0,
+      "osm_id": 8132683978,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "doctors",
+        "changeset_id": 107841158.0,
+        "changeset_timestamp": "2021-07-12T12:58:10Z",
+        "changeset_user": "Jens Kubieziel",
+        "changeset_version": 3.0,
+        "healthcare": "doctor",
+        "name": "Poste de Santé de Mermoz",
+        "uuid": "50c67bda230b4b38931e8fcf4a49e597"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.46967803879647,
+          14.701548029368096
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 255552379,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "addr_city": "Pikine",
+        "addr_postcode": "17000",
+        "addr_street": "Avenue Thierno NDIAYE",
+        "amenity": "doctors",
+        "changeset_id": 129721313.0,
+        "changeset_timestamp": "2022-12-04T23:39:59Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 3.0,
+        "healthcare": "doctor",
+        "name": "Cheikh Sidaty Fall \"Pacotille\"",
+        "speciality": "general",
+        "uuid": "53e9e7ec6cb94516b330008c664f7a93"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.35407241513076,
+          14.766638585623326
+        ],
+        "type": "Point"
+      },
+      "completeness": 25.0,
+      "osm_id": 5284799801,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_city": "Fass",
+        "amenity": "pharmacy",
+        "changeset_id": 71224527.0,
+        "changeset_timestamp": "2019-06-13T16:20:37Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 3.0,
+        "healthcare": "pharmacy",
+        "name": "Sham Fass",
+        "uuid": "e3db70e19be54080b861deff84e5537f"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.45424814417578,
+          14.685927898861024
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 5179079311,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 85718050.0,
+        "changeset_timestamp": "2020-05-25T12:52:15Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 3.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacie Keur Jaraaf",
+        "uuid": "209ca95d53704ec5912ed0631015df92"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.459801741761453,
+          14.700272687952179
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4076547248,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "doctors",
+        "changeset_id": 68404087.0,
+        "changeset_timestamp": "2019-03-22T09:57:08Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 2.0,
+        "name": "Poste de santé",
+        "uuid": "1ea2bc1adc704b9b84b761218cb6aa14"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.451346161659046,
+          14.740966241126387
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4956886104,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_street": "Avenue Birago Diop (PE-27)",
+        "amenity": "doctors",
+        "changeset_id": 167416173.0,
+        "changeset_timestamp": "2025-06-09T19:56:50Z",
+        "changeset_user": "PharmaWP",
+        "changeset_version": 2.0,
+        "healthcare": "doctor",
+        "name": "Centre médical 12/8",
+        "opening_hours": "24/7",
+        "uuid": "5d8fe71db8ae49dd8aa506a13c42f2f7"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.457732082229853,
+          14.69738906180342
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 12484552202,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 107841158.0,
+        "changeset_timestamp": "2021-07-12T12:58:10Z",
+        "changeset_user": "Jens Kubieziel",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Centre d'imagerie médicale de Mermoz",
+        "uuid": "9328eb83b3514e1eb39046d45d75ede8"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.472565620095054,
+          14.702749624158997
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 7181950987,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 156918208.0,
+        "changeset_timestamp": "2024-09-21T15:53:27Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 4.0,
+        "healthcare": "clinic",
+        "name": "Clinique Bellevue",
+        "opening_hours": "Mo-Fr 08:00-17:30; Sa 08:00-12:00",
+        "uuid": "3209366e8f8944279955a92eb563b4fc"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.433938430979257,
+          14.650604921944824
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 814544151,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 66654749.0,
+        "changeset_timestamp": "2019-01-26T12:55:40Z",
+        "changeset_user": "Babacar Diop",
+        "changeset_version": 1.0,
+        "name": "Birane Ly",
+        "uuid": "fe6d4672e7a9488db987e07f87bd964e"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.314120828025494,
+          14.769775429066982
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 6237896585,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 163774672.0,
+        "changeset_timestamp": "2025-03-18T13:12:51Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 4.0,
+        "healthcare": "clinic",
+        "name": "Infirmerie Camp Sekou Mballo",
+        "uuid": "dba93e9cc7e242a5b4ed5a947983578d"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.458403123645216,
+          14.732436761615139
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 207720063,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 71224660.0,
+        "changeset_timestamp": "2019-06-13T16:24:13Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 2.0,
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "pharmacie sant ma ciré",
+        "uuid": "b7466f8579454b239b8df14be95a5bb5"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.320382208024682,
+          14.738399951078149
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 454875155,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 62941433.0,
+        "changeset_timestamp": "2018-09-26T10:11:58Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 2.0,
+        "dispensing": "yes",
+        "name": "Pharmacie Serigne Momar Diongue",
+        "uuid": "965cdc1c781944e6b1cc5cef8ae2eaf3"
+      },
+      "centroid": {
+        "coordinates": [
+          -17.251122779049467,
+          14.810336464351991
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 5112976991,
+      "osm_type": "node"
+    }
+  ],
+  "media_type": "application/json",
+  "status": 200
+}

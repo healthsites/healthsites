@@ -1,0 +1,13 @@
+{
+  "body": {
+    "completeness": {
+      "basic": 0,
+      "complete": 0
+    },
+    "facilities": 0,
+    "last_update": [],
+    "numbers": {}
+  },
+  "media_type": "application/json",
+  "status": 200
+}

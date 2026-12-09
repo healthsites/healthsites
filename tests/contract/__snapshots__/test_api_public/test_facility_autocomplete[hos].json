@@ -1,0 +1,126 @@
+{
+  "body": [
+    {
+      "id": "way/316471185",
+      "label": "Centre hospitalier régional Amadou Sakhir Mbaye Louga"
+    },
+    {
+      "id": "way/125548270",
+      "label": "Bwiam General Hospital"
+    },
+    {
+      "id": "way/383513345",
+      "label": "Centre Hospitalier National Mathlaboul Fawzaini de Touba"
+    },
+    {
+      "id": "way/166815845",
+      "label": "Centre Hospitalier Youssou Mbargane Diop"
+    },
+    {
+      "id": "way/249740590",
+      "label": "Edward Francis Small Teaching Hospital"
+    },
+    {
+      "id": "node/5836379388",
+      "label": "fagikunda major hospital"
+    },
+    {
+      "id": "node/6945375788",
+      "label": "Bundung Maternal & Child Health Hospital"
+    },
+    {
+      "id": "way/255706212",
+      "label": "Psychiatric Hospital"
+    },
+    {
+      "id": "way/369699606",
+      "label": "Centre Hospitalier National de Pikine"
+    },
+    {
+      "id": "way/370203144",
+      "label": "Serekunda General Hospital"
+    },
+    {
+      "id": "node/2182202259",
+      "label": "Karang Poste Hospital"
+    },
+    {
+      "id": "node/8132683983",
+      "label": "Centre Hospitalier Régional de Kolda"
+    },
+    {
+      "id": "way/169804526",
+      "label": "Centre Hospitalier Régional \"Heinrich Lübke\""
+    },
+    {
+      "id": "way/925374782",
+      "label": "Centre hospitalier national pour enfant Albert Royer"
+    },
+    {
+      "id": "way/370438583",
+      "label": "Farafenni Hospital"
+    },
+    {
+      "id": "way/196706353",
+      "label": "Centre Hospitalier de Bignona"
+    },
+    {
+      "id": "node/10997434543",
+      "label": "Ahmadiyya Hospital"
+    },
+    {
+      "id": "node/8132683962",
+      "label": "centre hospitalier national mathlaboul fawzaini de touba"
+    },
+    {
+      "id": "way/784172640",
+      "label": "Bundung Maternal & Child Health Hospital"
+    },
+    {
+      "id": "way/255951399",
+      "label": "Brikama Hospital"
+    },
+    {
+      "id": "way/243107254",
+      "label": "Bansang Hospital"
+    },
+    {
+      "id": "way/1550811415",
+      "label": "Centre Hospitalier National Seydi El Hadji Malick Sy De Tivaouane"
+    },
+    {
+      "id": "way/806779326",
+      "label": "Centre Hospitalier National Psychiatrique de Thiaroye"
+    },
+    {
+      "id": "way/784168408",
+      "label": "fagikunda major hospital"
+    },
+    {
+      "id": "node/4138900114",
+      "label": "Inpatient/Hospitalization"
+    },
+    {
+      "id": "way/462536655",
+      "label": "Ourossogui Hospital"
+    },
+    {
+      "id": "node/10860572109",
+      "label": "Centre Hospitalier Regional de Ourossogui"
+    },
+    {
+      "id": "way/1299963427",
+      "label": "Salikenne Hospital"
+    },
+    {
+      "id": "node/7025887086",
+      "label": "Brikama Hospital"
+    },
+    {
+      "id": "way/333235613",
+      "label": "Centre hospitalier de Hann"
+    }
+  ],
+  "media_type": "application/json",
+  "status": 200
+}

@@ -1,0 +1,2271 @@
+{
+  "body": [
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 134217011.0,
+        "changeset_timestamp": "2023-03-28T11:48:32Z",
+        "changeset_user": "gistutor",
+        "changeset_version": 3.0,
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "Janjanbureh Health Clinic",
+        "uuid": "9746753f7ea543dfa4348136fefb62ef"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.764750295751705,
+          13.542199262429419
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 255596695,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 134537928.0,
+        "changeset_timestamp": "2023-04-05T12:53:08Z",
+        "changeset_user": "Lamin Bah",
+        "changeset_version": 1.0,
+        "healthcare": "clinic",
+        "name": "RCH",
+        "opening_hours": "first tuesday of every month",
+        "speciality": "nurse;community;community_health_nurse;lab",
+        "uuid": "858e3d1979b4448fa8f4cb1ca8a76a33"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.639003765226022,
+          13.574653918831046
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 10787211671,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 173847907.0,
+        "changeset_timestamp": "2025-10-27T16:51:01Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "emergency": "no",
+        "healthcare": "hospital",
+        "name": "Dankunku Clinic",
+        "uuid": "80f6986904bc41d492e96cd0b21ac4a4"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.323905453202139,
+          13.57246670473005
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 370003892,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 81985083.0,
+        "changeset_timestamp": "2020-03-09T22:57:57Z",
+        "changeset_user": "Libithina",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Manding Drug Store",
+        "opening_hours": "Mo-Su 08:30-00:00",
+        "uuid": "0edcce57fb8f413bbcbd0f92a892c6f2"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.653225867704748,
+          13.280127755273014
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 6576673185,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_street": "Basse",
+        "amenity": "hospital",
+        "changeset_id": 166756229.0,
+        "changeset_timestamp": "2025-05-26T01:49:57Z",
+        "changeset_user": "Ebrima Camara",
+        "changeset_version": 1.0,
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Basse District clinice",
+        "operator": "Dr . Muhammed Danjo",
+        "operator_type": "private_non_profit",
+        "uuid": "d6db08035773418b94c93e879a0a5a5f"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.209949120930503,
+          13.304072338068778
+        ],
+        "type": "Point"
+      },
+      "completeness": 25.0,
+      "osm_id": 12863623525,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 149494712.0,
+        "changeset_timestamp": "2024-04-02T18:39:39Z",
+        "changeset_user": "Joachim_0",
+        "changeset_version": 4.0,
+        "healthcare": "hospital",
+        "name": "Bijilo Medical Center",
+        "uuid": "6090a1e14f124397a8e4edc94611cb60"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.72684601614666,
+          13.421863221084644
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 477742482,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 136622575.0,
+        "changeset_timestamp": "2023-05-27T12:26:08Z",
+        "changeset_user": "user_12507004",
+        "changeset_version": 2.0,
+        "healthcare": "hospital",
+        "name": "Sukuta health center",
+        "uuid": "5e1d31019c714f10872e59d2cc00a3c6"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.70547622133651,
+          13.416864591589643
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 8415821817,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_city": "Sanyang",
+        "amenity": "hospital",
+        "changeset_id": 133168895.0,
+        "changeset_timestamp": "2023-03-01T11:59:05Z",
+        "changeset_user": "OmarSanneh",
+        "changeset_version": 1.0,
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Sanyang Village Health Center",
+        "operator": "Ministry of Health (GoTG)",
+        "operator_type": "public",
+        "uuid": "326699d145e2420ba846efdb870f003e"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.759039544972694,
+          13.26933082137108
+        ],
+        "type": "Point"
+      },
+      "completeness": 25.0,
+      "osm_id": 1150424292,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 180786133.0,
+        "changeset_timestamp": "2026-04-02T20:25:14Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 5.0,
+        "healthcare": "hospital",
+        "name": "Dongoro Ba Community Health Clinic",
+        "source": "local knowledge;aerial imagery",
+        "speciality": "general;community",
+        "uuid": "697b2e6a95a542e2828285a3fe5a152f"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.293489689743744,
+          13.38377566212604
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 678374463,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 157525633.0,
+        "changeset_timestamp": "2024-10-06T06:40:35Z",
+        "changeset_user": "Claudius Henrichs",
+        "changeset_version": 12.0,
+        "contact_number": "+220 4228 223",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Edward Francis Small Teaching Hospital",
+        "uuid": "11d25892680747a8beb2c8d9f1ceb2d8",
+        "wheelchair": "yes"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.57725738416217,
+          13.4574903657154
+        ],
+        "type": "Point"
+      },
+      "completeness": 21.875,
+      "osm_id": 249740590,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 136622564.0,
+        "changeset_timestamp": "2023-05-27T12:25:42Z",
+        "changeset_user": "user_12507004",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Fatou Gaye",
+        "uuid": "1c5fb343568a4b3689bfb4d8de01ab7b"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.674207531547722,
+          13.38105383229015
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 7720650590,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 81051243.0,
+        "changeset_timestamp": "2020-02-15T18:35:11Z",
+        "changeset_user": "Libithina",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Malack Chemist",
+        "uuid": "69bc6bf5bcf341038dd0d3824cd4d759"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.685899029189272,
+          13.460459540547333
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 3741545793,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 181541304.0,
+        "changeset_timestamp": "2026-04-19T14:28:19Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 2.0,
+        "healthcare": "hospital",
+        "name": "Direct-Aid",
+        "uuid": "d94d76a2ec044b3d92604d66fe6254b6"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.747241611542226,
+          13.397380327609978
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 1489573884,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 72548933.0,
+        "changeset_timestamp": "2019-07-23T10:06:28Z",
+        "changeset_user": "Viki_travel_weak",
+        "changeset_version": 3.0,
+        "healthcare": "clinic",
+        "name": "Ngayen Sanjal Clinic",
+        "uuid": "cb6a107bd8044601b9e85a463497163d"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.441806606647397,
+          13.594118881297641
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 327976701,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 76597903.0,
+        "changeset_timestamp": "2019-11-04T14:30:04Z",
+        "changeset_user": "Drzy Drake",
+        "changeset_version": 1.0,
+        "name": "Bundung Maternal & Child Health Hospital",
+        "uuid": "649371a67c30460da663146cf94f4d4e"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.681760213040263,
+          13.42081406054595
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 6945375788,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_city": "Kanifing",
+        "addr_street": "Old Jeshwang ward",
+        "amenity": "hospital",
+        "changeset_id": 153413444.0,
+        "changeset_timestamp": "2024-07-01T13:40:36Z",
+        "changeset_user": "Paul Abdul",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "Old Jeshwang health Center",
+        "speciality": "general",
+        "uuid": "ac50b0fc7676468fa11f6c5ddc54968c"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.66608756284836,
+          13.45951079292712
+        ],
+        "type": "Point"
+      },
+      "completeness": 21.875,
+      "osm_id": 12025753816,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 136622564.0,
+        "changeset_timestamp": "2023-05-27T12:25:42Z",
+        "changeset_user": "user_12507004",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Lamin Heath center",
+        "uuid": "c78a3a2147724a0091cc7a6a93b67b5f"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.63996737326488,
+          13.390243667110553
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4528583201,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 62489809.0,
+        "changeset_timestamp": "2018-09-11T13:45:29Z",
+        "changeset_user": "Akshay Deverakonda",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "Wassadu clinic",
+        "uuid": "c4b24ed7c01849e88030c11d698310c5"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.864073443297196,
+          13.215700914859644
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 624734295,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 31926486.0,
+        "changeset_timestamp": "2015-06-12T16:59:55Z",
+        "changeset_user": "Katie Bo",
+        "changeset_version": 2.0,
+        "name": "Kwinella Health Center",
+        "uuid": "04f2929a551b4d208c022a4639a4f866"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.79962999084449,
+          13.403427153793322
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 353255670,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 184326833.0,
+        "changeset_timestamp": "2026-06-19T17:57:44Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 1.0,
+        "healthcare": "clinic",
+        "name": "Clinica Dr. Rachid Sid Ahmed",
+        "uuid": "01b5e6573cbb42108af0d44248048b9f"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.727333207327888,
+          13.406568429369344
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 13952634544,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 31928268.0,
+        "changeset_timestamp": "2015-06-12T18:07:40Z",
+        "changeset_user": "Deirdre Wholly",
+        "changeset_version": 1.0,
+        "uuid": "9f749983a9384a2281799718f7ad997a"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.077483792387294,
+          13.573892031066183
+        ],
+        "type": "Point"
+      },
+      "completeness": 6.25,
+      "osm_id": 353262891,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 82562924.0,
+        "changeset_timestamp": "2020-03-24T09:41:02Z",
+        "changeset_user": "BrandonK",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "Lamtoro Clinic",
+        "uuid": "d6e5a64ba4ec49f6a860e994cf0320ac"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.719697172852765,
+          13.442104749292602
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 784162066,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 38554420.0,
+        "changeset_timestamp": "2016-04-14T12:27:20Z",
+        "changeset_user": "kmchicca",
+        "changeset_version": 2.0,
+        "name": "Clinic",
+        "uuid": "ca847f906f6746839b8b98d7c6c0cc5e"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.414780353015505,
+          13.536663228134321
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 410271253,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "addr_street": "Ice land",
+        "amenity": "clinic",
+        "changeset_id": 109860971.0,
+        "changeset_timestamp": "2021-08-18T09:19:52Z",
+        "changeset_user": "mueschel",
+        "changeset_version": 2.0,
+        "emergency": "yes",
+        "name": "Sambuyan Community Clinic",
+        "opening_hours": "Mo-Fr 08:00 -18:00",
+        "operational_status": "operational",
+        "operator": "Faburama Jambang",
+        "operator_type": "public",
+        "staff_nurses": "3",
+        "uuid": "d7bae7250fcd4c3cafbcf36b642ab071",
+        "wheelchair": "yes"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.774849964961447,
+          13.207108973415018
+        ],
+        "type": "Point"
+      },
+      "completeness": 34.375,
+      "osm_id": 9001340428,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 31926912.0,
+        "changeset_timestamp": "2015-06-12T17:15:21Z",
+        "changeset_user": "cmsandquist",
+        "changeset_version": 1.0,
+        "uuid": "7e9b05f3557b4e3d9f0d80e80caea0f4"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.574584859772179,
+          13.43471889033509
+        ],
+        "type": "Point"
+      },
+      "completeness": 6.25,
+      "osm_id": 353258779,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 139628469.0,
+        "changeset_timestamp": "2023-08-08T19:41:25Z",
+        "changeset_user": "Ebrima Nasso",
+        "changeset_version": 1.0,
+        "uuid": "25109514d2484c90a1afe2cbd0c56b42"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.39367235694789,
+          13.466570869970184
+        ],
+        "type": "Point"
+      },
+      "completeness": 6.25,
+      "osm_id": 11099939906,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 58650960.0,
+        "changeset_timestamp": "2018-05-03T15:13:41Z",
+        "changeset_user": "ige31",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "Kartong Community Clinic",
+        "operator": "Community",
+        "speciality": "general",
+        "uuid": "18fe46fdb7c443af9860c71ab9f95495"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.76207896201015,
+          13.097098086824246
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 5594772406,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 114721319.0,
+        "changeset_timestamp": "2021-12-09T00:07:00Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "uuid": "733abdbfca874030a72b56eaf7098c43"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.605200136460468,
+          13.573907175077323
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 5426422922,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 169549805.0,
+        "changeset_timestamp": "2025-07-27T10:28:09Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Medicare",
+        "uuid": "a90732d40b764042bbd8c7431a5558a5"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.730693257902175,
+          13.406438900875177
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 1416289462,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 139382795.0,
+        "changeset_timestamp": "2023-08-03T09:12:19Z",
+        "changeset_user": "OzzyWood",
+        "changeset_version": 1.0,
+        "name": "Illiassa Minor Health Clinic",
+        "uuid": "4445d29142c343c1aed5e771bf70f62a"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.750285851252102,
+          13.56470552177342
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 11085308005,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 181849929.0,
+        "changeset_timestamp": "2026-04-26T15:07:40Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 1.0,
+        "healthcare": "pharmacy",
+        "name": "Gamcare Pharmacy",
+        "uuid": "20abc42c64be4828b9f2e0150f0cfcc9"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.73138124746555,
+          13.409068080533757
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 13763944299,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 84647893.0,
+        "changeset_timestamp": "2020-05-04T20:59:04Z",
+        "changeset_user": "Libithina",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Dembo Fula Clinic",
+        "uuid": "45e1a2a22e5942e6807d066c8cee9118"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.08541437287778,
+          13.494130232328558
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 5360996823,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 157172096.0,
+        "changeset_timestamp": "2024-09-27T13:41:37Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "hospital",
+        "name": "Song Kunda Health Center",
+        "uuid": "b07f5b2d78524cae867a62fc7fc75fab"
+      },
+      "centroid": {
+        "coordinates": [
+          -13.849126909258661,
+          13.378248269007209
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 406596106,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 84647893.0,
+        "changeset_timestamp": "2020-05-04T20:59:04Z",
+        "changeset_user": "Libithina",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Kerewan Health Center",
+        "uuid": "d4d42c8446a4408b8c44151abf632226"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.087937241913977,
+          13.493753884876071
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 5307044028,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 137650099.0,
+        "changeset_timestamp": "2023-06-22T14:24:00Z",
+        "changeset_user": "Musa Bittaye",
+        "changeset_version": 1.0,
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Ahmadiyya Hospital",
+        "uuid": "a381d72c90c14c91a37a94c609634816"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.67336732957361,
+          13.420794698349624
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 10997434543,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 112265099.0,
+        "changeset_timestamp": "2021-10-08T13:28:30Z",
+        "changeset_user": "Hanatullah Anike",
+        "changeset_version": 3.0,
+        "healthcare": "hospital",
+        "name": "Basse health centre",
+        "uuid": "89efb9358eaa4086bedb8649693ba73f"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.210380956582014,
+          13.307832292194377
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 6027550386,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 70784000.0,
+        "changeset_timestamp": "2019-05-30T19:20:30Z",
+        "changeset_user": "Reboot01",
+        "changeset_version": 3.0,
+        "healthcare": "hospital",
+        "name": "Lamtoro Clinic",
+        "uuid": "ec6a60647c464267a88c702174a47327"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.719749680431647,
+          13.442265194785676
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 1143756708,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 149927875.0,
+        "changeset_timestamp": "2024-04-12T20:22:52Z",
+        "changeset_user": "Karima Ahmed Elgahymi",
+        "changeset_version": 2.0,
+        "healthcare": "hospital",
+        "name": "Baja Kunda Health Center",
+        "uuid": "371651bcd24a45328df56a7d710abd2e"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.052865109386438,
+          13.482993317072337
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 731911809,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 144903810.0,
+        "changeset_timestamp": "2023-12-08T13:23:30Z",
+        "changeset_user": "EbrahimJamwally Bah",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Nioro Jattaba Community Clinic",
+        "operator": "Community",
+        "operator_type": "community",
+        "uuid": "c3e13e2fa646433bab2a920bd0e0d41e"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.829990897793405,
+          13.292179946169355
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 940312956,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 88362438.0,
+        "changeset_timestamp": "2020-07-22T17:52:14Z",
+        "changeset_user": "Ulfman",
+        "changeset_version": 1.0,
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Health Center Buniadu",
+        "opening_hours": "24/7",
+        "operator": "Project Aid The Gambia / Riverboat Doctors International e.V.",
+        "operator_type": "private_non_profit",
+        "speciality": "general",
+        "uuid": "cfc9b0105af046dda53f7e179db2cfd9"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.47481377226431,
+          13.482837879038486
+        ],
+        "type": "Point"
+      },
+      "completeness": 28.125,
+      "osm_id": 828908614,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 179497121.0,
+        "changeset_timestamp": "2026-03-07T15:17:38Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 2.0,
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "EMJ Pharmacy Retail",
+        "uuid": "6afbf38bd7584f7ca4c54ef94a7becd1"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.649033103770154,
+          13.271253403187659
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 644780591,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 81985083.0,
+        "changeset_timestamp": "2020-03-09T22:57:57Z",
+        "changeset_user": "Libithina",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Ma Jawara Drug Store",
+        "opening_hours": "Mo-Su 09:00-21:00",
+        "uuid": "4c515c2e3c4b4cc2a7d5970a4f86c3c2"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.59173077778678,
+          13.281009280029764
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 6576674985,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 80082945.0,
+        "changeset_timestamp": "2020-01-25T20:06:00Z",
+        "changeset_user": "Josef73",
+        "changeset_version": 2.0,
+        "dispensing": "yes",
+        "healthcare": "pharmacy",
+        "name": "Kartong folonko clinic",
+        "opening_hours": "Fr-Sa 08:00-22:00",
+        "operator": "sakar touray",
+        "uuid": "a864735f30604dc7b45344ded2400bec"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.76110942727007,
+          13.093128333662236
+        ],
+        "type": "Point"
+      },
+      "completeness": 21.875,
+      "osm_id": 5596863989,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 81053006.0,
+        "changeset_timestamp": "2020-02-15T20:00:33Z",
+        "changeset_user": "Libithina",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "uuid": "94bdf2e2af134746b5d48af5832dd432"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.731299943004757,
+          13.40583048661395
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 3686979508,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 82565497.0,
+        "changeset_timestamp": "2020-03-24T10:31:45Z",
+        "changeset_user": "BrandonK",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "Bundung Maternal & Child Health Hospital",
+        "uuid": "0762b9fe805945649d908c79cd924488"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.681563905885852,
+          13.42074694499736
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 784172640,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 182397379.0,
+        "changeset_timestamp": "2026-05-08T19:03:18Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 6.0,
+        "emergency": "yes",
+        "healthcare": "clinic",
+        "name": "Jahaly Health Centre",
+        "opening_hours": "24/7",
+        "operator": "Project Aid The Gambia / Projekthilfe Gambia e.V.",
+        "operator_type": "private_non_profit",
+        "source": "local knowledge",
+        "speciality": "general;dentistry;gynaecology",
+        "uuid": "99d76e2767024f2d82e4460b66ed6cf3"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.96821336039811,
+          13.544465863871975
+        ],
+        "type": "Point"
+      },
+      "completeness": 31.25,
+      "osm_id": 255585110,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 179175743.0,
+        "changeset_timestamp": "2026-02-28T15:43:23Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "Tanka Tanka",
+        "uuid": "85af259a3fee43ccb1b90ff7450027c2"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.72195669696499,
+          13.391363995202225
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 1484077335,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 114721319.0,
+        "changeset_timestamp": "2021-12-09T00:07:00Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 3.0,
+        "healthcare": "hospital",
+        "name": "Bansang Hospital",
+        "uuid": "8d0ccfc199f4436ab5245502571452dd"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.666028536016656,
+          13.444933070272118
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 243107254,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 84647893.0,
+        "changeset_timestamp": "2020-05-04T20:59:04Z",
+        "changeset_user": "Libithina",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Pharmacy",
+        "uuid": "f9f632ac3ef84d13acabe577f922b2bf"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.088459015386547,
+          13.494067032778645
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 5732570023,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "changeset_id": 154993842.0,
+        "changeset_timestamp": "2024-08-08T19:04:12Z",
+        "changeset_user": "MSDP",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Pakaliba Health Center",
+        "operator": "Ministry of Health",
+        "uuid": "e40e519a9f8c4db5b6895446f1306b1a"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.245841988796428,
+          13.517303992954359
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 1301265633,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 126660984.0,
+        "changeset_timestamp": "2022-09-26T15:11:30Z",
+        "changeset_user": "Bman",
+        "changeset_version": 3.0,
+        "healthcare": "hospital",
+        "name": "Village Clinic",
+        "uuid": "ef0bc751ab984b32ad0060d2fdc5d682"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.577560475469681,
+          13.439617938306384
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4197014592,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 114721319.0,
+        "changeset_timestamp": "2021-12-09T00:07:00Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Babu Salam Drugstore",
+        "opening_hours": "Mo-Su 07:00-00:00",
+        "uuid": "a069c39000b44666a55fd2652a885ff6"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.5991706144126,
+          13.57343904578508
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 6518229985,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 188723584.0,
+        "changeset_timestamp": "2026-09-08T14:07:01Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 1.0,
+        "healthcare": "pharmacy",
+        "name": "Prophetic Medicine Pharmacy",
+        "uuid": "63b8ba43838c49998b912c40c2d3ee09"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.64787595036617,
+          13.269164225922054
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 14162740315,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 183839426.0,
+        "changeset_timestamp": "2026-06-08T17:08:25Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Stop Step pharmacy",
+        "uuid": "086339237a05435d8b437bedf297bf08"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.730495817757713,
+          13.40653985348762
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 1416289463,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 36024570.0,
+        "changeset_timestamp": "2015-12-18T09:55:18Z",
+        "changeset_user": "cmsandquist",
+        "changeset_version": 2.0,
+        "name": "Somita Clinic",
+        "uuid": "b7461acee3c6422e9797c9b0cf66b152"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.30331990087684,
+          13.203594576398046
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 385775093,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 83000580.0,
+        "changeset_timestamp": "2020-04-02T21:29:43Z",
+        "changeset_user": "Libithina",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "uuid": "37f696f9369040fc81cf8f17832b9537"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.258017877933359,
+          13.695259277067867
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 370209342,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 82564354.0,
+        "changeset_timestamp": "2020-03-24T10:10:12Z",
+        "changeset_user": "BrandonK",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "fagikunda major hospital",
+        "uuid": "eff48afa39864382880ce3a2b853cbdf"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.667882840779583,
+          13.412889013004921
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 784168408,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 153413516.0,
+        "changeset_timestamp": "2024-07-01T13:42:34Z",
+        "changeset_user": "Omar Bah",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "Youna Clinic",
+        "operator": "Community",
+        "operator_type": "community",
+        "speciality": "general",
+        "uuid": "f37630bc327b444d841f6e7597ff181b"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.729167167742247,
+          13.348878639673131
+        ],
+        "type": "Point"
+      },
+      "completeness": 21.875,
+      "osm_id": 12025767906,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 186127415.0,
+        "changeset_timestamp": "2026-07-21T16:45:23Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 1.0,
+        "healthcare": "pharmacy",
+        "name": "City Pharmacy",
+        "uuid": "1f5419089287461f9763819249cbad79"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.724433739382107,
+          13.405265546340047
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 14031517870,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 116424320.0,
+        "changeset_timestamp": "2022-01-21T10:39:06Z",
+        "changeset_user": "Jakub Trojan",
+        "changeset_version": 3.0,
+        "healthcare": "hospital",
+        "uuid": "94dc9d6f61e04f2c993b5656804b7ffb"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.057523924995639,
+          13.66037179431538
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 784166546,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 84846457.0,
+        "changeset_timestamp": "2020-05-07T17:51:58Z",
+        "changeset_user": "Libithina",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "uuid": "3390d2356f41465b82d5bc52f59ef4a7"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.761643880017278,
+          13.09849368145415
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 255657240,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 138669968.0,
+        "changeset_timestamp": "2023-07-18T13:27:36Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 3.0,
+        "healthcare": "hospital",
+        "name": "Sare Soffie Health Post",
+        "operator": "1 Midwife, 1 Nurse and 1 Nurse assistant",
+        "uuid": "9ef3989debe046b59d889d92a8b2933b"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.521317174494467,
+          13.417938332676949
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 488031046,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 85102415.0,
+        "changeset_timestamp": "2020-05-12T19:06:15Z",
+        "changeset_user": "Libithina",
+        "changeset_version": 4.0,
+        "healthcare": "hospital",
+        "name": "Kartong Community Clinic",
+        "uuid": "41fc5dd7094e44c5baf5d0ea2ad121b6"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.762135599664585,
+          13.09700962242013
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 784167686,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "addr_city": "Soma",
+        "addr_street": "Pipeline",
+        "amenity": "hospital",
+        "changeset_id": 129391920.0,
+        "changeset_timestamp": "2022-11-26T07:42:34Z",
+        "changeset_user": "jarrasoma",
+        "changeset_version": 3.0,
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Soma Major Health Center",
+        "operator": "Government",
+        "operator_type": "government",
+        "speciality": "general",
+        "uuid": "46381f6959524c2f80f6af999c7604cf"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.540511285117617,
+          13.450069251935206
+        ],
+        "type": "Point"
+      },
+      "completeness": 31.25,
+      "osm_id": 371247166,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 31928268.0,
+        "changeset_timestamp": "2015-06-12T18:07:40Z",
+        "changeset_user": "Deirdre Wholly",
+        "changeset_version": 1.0,
+        "name": "Njawara Clinic",
+        "uuid": "bf49b7eefaa7484f819515f5fcd7c2f1"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.07737957713963,
+          13.573823919830884
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 353262890,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 127846841.0,
+        "changeset_timestamp": "2022-10-20T16:19:48Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Pharamacy #2",
+        "uuid": "da62c49a1a58441d8c1282afe8dbda9c"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.308937301933923,
+          13.243899577195492
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 6436269786,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 82564082.0,
+        "changeset_timestamp": "2020-03-24T10:04:46Z",
+        "changeset_user": "BrandonK",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "Village Clinic",
+        "uuid": "4fe4b309ec8449fb89739836a501136b"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.577571141085715,
+          13.439620669204867
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 784167157,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 81018354.0,
+        "changeset_timestamp": "2020-02-14T16:39:53Z",
+        "changeset_user": "ËdzëronK",
+        "changeset_version": 2.0,
+        "name": "Jailan Bakadaji Health Center",
+        "uuid": "3b1d634167eb41499869afa85f299057"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.013379982037327,
+          13.719438716319935
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 497865724,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 138665668.0,
+        "changeset_timestamp": "2023-07-18T11:54:04Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "uuid": "3fdb8cfafc404e58887d434e53d1ec6f"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.008833365990057,
+          13.331588449806816
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 8390261117,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 103331563.0,
+        "changeset_timestamp": "2021-04-21T10:24:39Z",
+        "changeset_user": "mspray8",
+        "changeset_version": 3.0,
+        "healthcare": "pharmacy",
+        "uuid": "87fa9c6086b54eb498e69d4cd3d722f4"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.67008099719921,
+          13.427013895333042
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 370427364,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 109860971.0,
+        "changeset_timestamp": "2021-08-18T09:19:52Z",
+        "changeset_user": "mueschel",
+        "changeset_version": 2.0,
+        "emergency": "no",
+        "name": "Kassagne Health Post",
+        "opening_hours": "24/7",
+        "operational_status": "operational",
+        "operator": "Momodou Sumareh",
+        "operator_type": "government",
+        "staff_nurses": "2",
+        "uuid": "291a4230cdcd463c81c125fa85b02ec6",
+        "wheelchair": "no"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.228466721778545,
+          13.232484849996695
+        ],
+        "type": "Point"
+      },
+      "completeness": 31.25,
+      "osm_id": 9001340426,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 116267333.0,
+        "changeset_timestamp": "2022-01-17T18:48:06Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Sheikh Zayed Regional Eye Care Centre",
+        "speciality": "ophthalmology",
+        "uuid": "cce8d6a45f654b929b5da0ea11c93da3"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.675368508956268,
+          13.460802444206166
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 7231778551,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "pharmacy",
+        "changeset_id": 81051842.0,
+        "changeset_timestamp": "2020-02-15T19:09:33Z",
+        "changeset_user": "Libithina",
+        "changeset_version": 2.0,
+        "healthcare": "pharmacy",
+        "name": "Stop Step Pharmacy Westfield",
+        "uuid": "5245ea1226fc4653aa0635d9c1a85777"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.675431457049115,
+          13.444102927056463
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 6988066185,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 138845655.0,
+        "changeset_timestamp": "2023-07-22T09:49:48Z",
+        "changeset_user": "Nesim",
+        "changeset_version": 9.0,
+        "healthcare": "hospital",
+        "name": "Bwiam General Hospital",
+        "uuid": "60ffa959ab114ed7b4466d26163c3354"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.07671276048315,
+          13.2317858779431
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 125548270,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 69180180.0,
+        "changeset_timestamp": "2019-04-13T15:25:36Z",
+        "changeset_user": "Catjacket",
+        "changeset_version": 1.0,
+        "healthcare": "clinic",
+        "name": "Sutukoba Community Clinic",
+        "uuid": "1b6eb436fdd74bb28503ca82fcb75daf"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.015815777709719,
+          13.498902552719443
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 6402440670,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 33930615.0,
+        "changeset_timestamp": "2015-09-10T11:38:07Z",
+        "changeset_user": "cmsandquist",
+        "changeset_version": 1.0,
+        "name": "Ballangharr Clinic",
+        "uuid": "490711d619af4a42a89743f02d3fd253"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.397733205055303,
+          13.66475826757813
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 370001116,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "addr_street": "Mbula",
+        "amenity": "hospital",
+        "changeset_id": 109860971.0,
+        "changeset_timestamp": "2021-08-18T09:19:52Z",
+        "changeset_user": "mueschel",
+        "changeset_version": 2.0,
+        "emergency": "yes",
+        "name": "Medics for Health Kafuta Health Center",
+        "opening_hours": "24/7",
+        "operational_status": "operational",
+        "operator": "Sarjo Camara",
+        "operator_type": "public",
+        "staff_nurses": "7",
+        "uuid": "733f08c9336a4b6c92cdbb2acf5da810",
+        "wheelchair": "yes"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.457575735285673,
+          13.196442079617356
+        ],
+        "type": "Point"
+      },
+      "completeness": 34.375,
+      "osm_id": 9001340427,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 69109649.0,
+        "changeset_timestamp": "2019-04-11T10:29:52Z",
+        "changeset_user": "cenemeth",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "Sare Musa Health Clinic",
+        "uuid": "6c3e86f599954a3cb1758fe2c8d6f2b6"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.536104486779,
+          13.383323617881837
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 683088414,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 153695908.0,
+        "changeset_timestamp": "2024-07-08T10:06:17Z",
+        "changeset_user": "Kawsu ceesay",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "Salam Clinic",
+        "operator": "health workers",
+        "operator_type": "private",
+        "uuid": "e1f0282ef23841889622affb0aeb1afd"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.728493346546145,
+          13.366266897806582
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 12041324368,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 43560819.0,
+        "changeset_timestamp": "2016-11-11T15:01:40Z",
+        "changeset_user": "Maggie Judd",
+        "changeset_version": 1.0,
+        "name": "Njoben Wollof Health Post",
+        "operator": "Tamba Sabally",
+        "uuid": "40bf2b0c3cc647e794ca745f023f27bb"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.973465649642321,
+          13.779247877212384
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4494495240,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 82564131.0,
+        "changeset_timestamp": "2020-03-24T10:05:36Z",
+        "changeset_user": "BrandonK",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "Njoben Wollof Health Post",
+        "uuid": "5ea9c8372c0f416bba85d8bf7eabe3b2"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.97340592858221,
+          13.779271346541266
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 784167461,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 136622564.0,
+        "changeset_timestamp": "2023-05-27T12:25:42Z",
+        "changeset_user": "user_12507004",
+        "changeset_version": 3.0,
+        "healthcare": "clinic",
+        "name": "sharab",
+        "uuid": "8de86e0689a047b5a0729bec60139d1c"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.671230530997576,
+          13.464428455519027
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 5836381290,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 184368586.0,
+        "changeset_timestamp": "2026-06-20T21:09:41Z",
+        "changeset_user": "b-jazz-bot",
+        "changeset_version": 8.0,
+        "healthcare": "hospital",
+        "name": "MRC Unit The Gambia at LSHTM",
+        "uuid": "e6bbb5bd68974f73aa7de8f6ef6982cb"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.68844651952451,
+          13.473756121171867
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 370186566,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 127846841.0,
+        "changeset_timestamp": "2022-10-20T16:19:48Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Lupitane",
+        "uuid": "d44eb903ce7a40c5a85d906c30f11943"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.307949327006867,
+          13.243706877241522
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 6434314785,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 81056978.0,
+        "changeset_timestamp": "2020-02-15T22:36:13Z",
+        "changeset_user": "ËdzëronK",
+        "changeset_version": 2.0,
+        "name": "fagikunda major hospital",
+        "uuid": "280b6ef7786f4acebefc782e18bfc0e9"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.66802571031917,
+          13.41296021727237
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 5836379388,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "addr_street": "South Bank Road",
+        "changeset_id": 111357757.0,
+        "changeset_timestamp": "2021-09-17T23:50:18Z",
+        "changeset_user": "Hanatullah Anike",
+        "changeset_version": 2.0,
+        "healthcare": "laboratory",
+        "name": "Medical Research Council",
+        "uuid": "fdf5b40fd09d41489e90f565fab68be7"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.202021013994795,
+          13.301359954201843
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 6299161489,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 112262078.0,
+        "changeset_timestamp": "2021-10-08T12:05:24Z",
+        "changeset_user": "jallowmaha",
+        "changeset_version": 4.0,
+        "healthcare": "hospital",
+        "name": "Psychiatric Hospital",
+        "uuid": "fed1d46d83844c18b0f7c9be5bc80eb4"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.58565601838059,
+          13.45637532920601
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 255706212,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 81051594.0,
+        "changeset_timestamp": "2020-02-15T18:54:28Z",
+        "changeset_user": "Libithina",
+        "changeset_version": 2.0,
+        "healthcare": "hospital",
+        "name": "Serekunda General Hospital",
+        "uuid": "e77afd2a3bc54604b7dc3b9a5bc8e5cf"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.67460983630412,
+          13.459408379816386
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 370203144,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 112108353.0,
+        "changeset_timestamp": "2021-10-05T07:38:13Z",
+        "changeset_user": "Hanatullah Anike",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "Chinese Mango Clinic",
+        "uuid": "d53034613f8e4a27a8234d0be9a0d06b"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.209656341052664,
+          13.302624280476522
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 6299152595,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 134069163.0,
+        "changeset_timestamp": "2023-03-24T13:51:00Z",
+        "changeset_user": "Lamin Bah",
+        "changeset_version": 1.0,
+        "healthcare": "clinic",
+        "name": "RCH site",
+        "opening_hours": "first tuesday of every month",
+        "operator": "immunization, antenatal services",
+        "operator_type": "government",
+        "speciality": "nurses_and_public_health_officers",
+        "uuid": "56ae69ec43f249c39aaf554f36278019"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.673302848288188,
+          13.579870899185266
+        ],
+        "type": "Point"
+      },
+      "completeness": 25.0,
+      "osm_id": 10759160780,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 81067726.0,
+        "changeset_timestamp": "2020-02-16T11:01:05Z",
+        "changeset_user": "ËdzëronK",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "mbowen clinic",
+        "uuid": "ec49aba4ea5b4bc59b8be964fab7e735"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.674123064286125,
+          13.461758894521179
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 772877949,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 134538940.0,
+        "changeset_timestamp": "2023-04-05T13:17:35Z",
+        "changeset_user": "Lamin Bah",
+        "changeset_version": 1.0,
+        "healthcare": "clinic",
+        "name": "Kubandar clinic",
+        "uuid": "07e34b441a244442a2ea8ad2ba9e5503"
+      },
+      "centroid": {
+        "coordinates": [
+          -15.635237273215978,
+          13.538310657222922
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 10787244198,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 157172096.0,
+        "changeset_timestamp": "2024-09-27T13:41:37Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "uuid": "8e9fafec29b34f3588e7ffa005e7a931"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.081065584972228,
+          13.399792439349417
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 327988167,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "doctors",
+        "changeset_id": 110427892.0,
+        "changeset_timestamp": "2021-08-29T21:33:56Z",
+        "changeset_user": "lluchtloper97",
+        "changeset_version": 2.0,
+        "healthcare": "doctor",
+        "uuid": "298645506a5c40baa9c48cd0a1b46aa0"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.784573939505265,
+          13.351080752228972
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 936252174,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 81053006.0,
+        "changeset_timestamp": "2020-02-15T20:00:33Z",
+        "changeset_user": "Libithina",
+        "changeset_version": 2.0,
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Africmed",
+        "uuid": "a5ad1185135e4786823a965871958ddb"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.72742272605379,
+          13.405581795546794
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 3530428244,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 176865439.0,
+        "changeset_timestamp": "2026-01-05T14:52:37Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "uuid": "d708439b74b54efe892cbd7678546f78"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.796385756423206,
+          13.323333867742491
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 3686979501,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "changeset_id": 111357556.0,
+        "changeset_timestamp": "2021-09-17T23:31:47Z",
+        "changeset_user": "Hanatullah Anike",
+        "changeset_version": 1.0,
+        "healthcare": "laboratory",
+        "uuid": "e5c436dbe4c64b389ae31eb4e2999c78"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.208507267110804,
+          13.316222257777936
+        ],
+        "type": "Point"
+      },
+      "completeness": 6.25,
+      "osm_id": 984506277,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 176865439.0,
+        "changeset_timestamp": "2026-01-05T14:52:37Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 3.0,
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Gunjur Mino Health Center",
+        "opening_hours": "24/7",
+        "operational_status": "operational",
+        "operator": "Haddy Fadera",
+        "operator_type": "public",
+        "staff_doctors": "1",
+        "staff_nurses": "35",
+        "uuid": "d099f14d0e9c4377859591e115517c7c",
+        "wheelchair": "yes"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.756130744423075,
+          13.179261189768425
+        ],
+        "type": "Point"
+      },
+      "completeness": 37.5,
+      "osm_id": 9001340425,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "hospital",
+        "changeset_id": 153413357.0,
+        "changeset_timestamp": "2024-07-01T13:37:55Z",
+        "changeset_user": "Omar Bah",
+        "changeset_version": 1.0,
+        "healthcare": "hospital",
+        "name": "Labakoreh Clinic",
+        "operator": "Private",
+        "operator_type": "community",
+        "speciality": "general",
+        "uuid": "715c494de7d949ca95c9f2b3b7a6d147"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.722726261886635,
+          13.354680090135645
+        ],
+        "type": "Point"
+      },
+      "completeness": 21.875,
+      "osm_id": 12025761232,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "amenity": "clinic",
+        "changeset_id": 138665668.0,
+        "changeset_timestamp": "2023-07-18T11:54:04Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0,
+        "healthcare": "clinic",
+        "name": "MRCG Keneba Programmer Office",
+        "uuid": "4ab462e8878a44d2aeeb82e75d827404"
+      },
+      "centroid": {
+        "coordinates": [
+          -16.008854907481236,
+          13.331399689347336
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 8390371817,
+      "osm_type": "node"
+    }
+  ],
+  "media_type": "application/json",
+  "status": 200
+}

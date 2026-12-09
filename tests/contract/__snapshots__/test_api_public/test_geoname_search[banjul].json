@@ -1,0 +1,14 @@
+{
+  "body": {
+    "northeast": {
+      "lat": "13.4232000",
+      "lng": "-16.6050000"
+    },
+    "southwest": {
+      "lat": "13.4787000",
+      "lng": "-16.5560000"
+    }
+  },
+  "media_type": "application/json",
+  "status": 200
+}

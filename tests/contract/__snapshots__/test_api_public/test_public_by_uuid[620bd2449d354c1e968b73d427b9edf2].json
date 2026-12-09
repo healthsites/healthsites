@@ -1,0 +1,27 @@
+{
+  "body": {
+    "attributes": {
+      "amenity": "pharmacy",
+      "changeset_id": 183408579.0,
+      "changeset_timestamp": "2026-05-30T16:36:22Z",
+      "changeset_user": "user_1556219",
+      "changeset_version": 15.0,
+      "healthcare": "pharmacy",
+      "name": "Pharmacie Stella",
+      "opening_hours": "Mo-Sa 08:30-20:30",
+      "uuid": "620bd2449d354c1e968b73d427b9edf2"
+    },
+    "centroid": {
+      "coordinates": [
+        -17.474993270711195,
+        14.703805660139835
+      ],
+      "type": "Point"
+    },
+    "completeness": 15.625,
+    "osm_id": 299621241,
+    "osm_type": "node"
+  },
+  "media_type": "application/json",
+  "status": 200
+}

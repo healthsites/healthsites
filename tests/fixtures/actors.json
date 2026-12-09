@@ -1,0 +1,16 @@
+{
+  "_comment": "Deterministic test-only actors. Loaded into the ISOLATED test stack only (never the dev DB). Secrets here are throwaway fixtures.",
+  "users": {
+    "admin":    {"username": "e2e_admin",    "password": "e2e-admin-pass",    "email": "e2e_admin@example.test",    "is_superuser": true,  "is_staff": true},
+    "staff":    {"username": "e2e_staff",    "password": "e2e-staff-pass",    "email": "e2e_staff@example.test",    "is_superuser": false, "is_staff": true},
+    "user":     {"username": "e2e_user",     "password": "e2e-user-pass",     "email": "e2e_user@example.test",     "is_superuser": false, "is_staff": false},
+    "osm_user": {"username": "e2e_osm_user", "password": null,                "email": "e2e_osm_user@example.test", "is_superuser": false, "is_staff": false}
+  },
+  "api_keys": {
+    "read":     {"user": "user",  "key": "e2e000000000000000000000000000000000read", "is_active": true,  "allow_write": false, "max_request_per_day": 100000},
+    "write":    {"user": "osm_user", "key": "e2e00000000000000000000000000000000write", "is_active": true,  "allow_write": true,  "max_request_per_day": 100000},
+    "inactive": {"user": "staff", "key": "e2e00000000000000000000000000000inactive", "is_active": false, "allow_write": false, "max_request_per_day": 100000},
+    "limited":  {"user": "staff", "key": "e2e000000000000000000000000000000limited", "is_active": true,  "allow_write": false, "max_request_per_day": 2}
+  },
+  "osm_profile": {"id": 424242, "display_name": "e2e_osm_user", "account_created": "2020-01-01T00:00:00Z"}
+}

@@ -1,0 +1,18 @@
+{
+  "media_type": "application/zip",
+  "status": 200,
+  "zip_members": [
+    "LICENSE.txt",
+    "README.md",
+    "Senegal-node.cpg",
+    "Senegal-node.dbf",
+    "Senegal-node.prj",
+    "Senegal-node.shp",
+    "Senegal-node.shx",
+    "Senegal-way.cpg",
+    "Senegal-way.dbf",
+    "Senegal-way.prj",
+    "Senegal-way.shp",
+    "Senegal-way.shx"
+  ]
+}

@@ -1,0 +1,2602 @@
+{
+  "body": [
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "3",
+        "#capacity +staff": "1",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "infirmerie camp militaire",
+        "#loc+amenity": "doctors",
+        "#meta +id": "dfd38ce2dab443a792221e82301e2c36",
+        "#meta +operator": "Ministère des forces armées",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor",
+        "#meta+insurance": "public",
+        "#meta+water_source": "powered pump",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -14.961264448468768,
+          16.667808117118625
+        ],
+        "type": "Point"
+      },
+      "completeness": 50.0,
+      "osm_id": 9989554771,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "10",
+        "#capacity +staff": "1",
+        "#contact +phone": "772438665",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "case de sante sambawté",
+        "#loc+amenity": "doctors",
+        "#meta +id": "4ef4e151acb74c6bb237010b3631b1bd",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "solar",
+        "#meta+emergency": "yes",
+        "#meta+healthcare": "doctor, pharmacy, birthing center",
+        "#meta+insurance": "None",
+        "#meta+water_source": "water works",
+        "#meta+wheelchair": "limited",
+        "#status+operational_status": "operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -13.854710569572859,
+          16.11476385930277
+        ],
+        "type": "Point"
+      },
+      "completeness": 53.125,
+      "osm_id": 9658850198,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Hopital Regional de Ziginchor",
+        "#loc+amenity": "hospital",
+        "#meta +id": "e5bc6cd79729437fbabcc14e81cbe6aa",
+        "#meta+healthcare": "hospital",
+        "changeset_id": 127989587.0,
+        "changeset_timestamp": "2022-10-24T10:18:24Z",
+        "changeset_user": "basamba",
+        "changeset_version": 6.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.282430350313668,
+          12.558058280400614
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 207157394,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Janjanbureh Health Clinic",
+        "#loc+amenity": "hospital",
+        "#meta +id": "9746753f7ea543dfa4348136fefb62ef",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "hospital",
+        "changeset_id": 134217011.0,
+        "changeset_timestamp": "2023-03-28T11:48:32Z",
+        "changeset_user": "gistutor",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -14.764750295751705,
+          13.542199262429419
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 255596695,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "0",
+        "#capacity +staff": "0",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "case de sante dounguel dadé",
+        "#loc+amenity": "doctors",
+        "#meta +id": "8b60e2af380741d2bd897ce156943cfa",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "no",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor",
+        "#meta+insurance": "public",
+        "#meta+water_source": "well",
+        "#meta+wheelchair": "no",
+        "#status+operational_status": "non_operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -14.217318406381622,
+          16.297708451434346
+        ],
+        "type": "Point"
+      },
+      "completeness": 53.125,
+      "osm_id": 9989552371,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "7",
+        "#capacity +staff": "1",
+        "#contact +phone": "774252715",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "poste de sante de thioubolel",
+        "#loc+amenity": "doctors",
+        "#meta +id": "b92513368e014adf884b7d98b49493f1",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "yes",
+        "#meta+healthcare": "doctor, pharmacy, birthing center",
+        "#meta+insurance": "private",
+        "#meta+water_source": "water works",
+        "#meta+wheelchair": "no",
+        "#status+operational_status": "operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -13.988605102523337,
+          16.271209232189335
+        ],
+        "type": "Point"
+      },
+      "completeness": 53.125,
+      "osm_id": 9658850196,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "12",
+        "#capacity +staff": "1",
+        "#contact +phone": "773076106",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "poste de sante de thiangaye",
+        "#loc+amenity": "doctors",
+        "#meta +id": "d665aa4c874340c792942b546381e450",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "yes",
+        "#meta+healthcare": "doctor;pharmacy",
+        "#meta+insurance": "None",
+        "#meta+water_source": "water works",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "changeset_id": 139453359.0,
+        "changeset_timestamp": "2023-08-04T18:31:49Z",
+        "changeset_user": "user_5359",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -15.171194242591326,
+          16.526360148304292
+        ],
+        "type": "Point"
+      },
+      "completeness": 56.25,
+      "osm_id": 9659613020,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "2",
+        "#capacity +staff": "1",
+        "#contact +phone": "783561383",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "posté de sante de pathé galo",
+        "#loc+amenity": "doctors",
+        "#meta +id": "c618c84720ab4dde9a93419b5fc653af",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "yes",
+        "#meta+healthcare": "doctor;pharmacy",
+        "#meta+insurance": "public",
+        "#meta+water_source": "water works",
+        "#meta+wheelchair": "limited",
+        "#status+operational_status": "operational",
+        "changeset_id": 139453359.0,
+        "changeset_timestamp": "2023-08-04T18:31:49Z",
+        "changeset_user": "user_5359",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -14.454508831833493,
+          16.620176946506746
+        ],
+        "type": "Point"
+      },
+      "completeness": 53.125,
+      "osm_id": 9659561584,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Cabinet dentaire Aime",
+        "#loc+amenity": "dentist",
+        "#meta +id": "5fc58cbb7c224655a64875270ef60fe0",
+        "changeset_id": 176703889.0,
+        "changeset_timestamp": "2026-01-01T13:44:15Z",
+        "changeset_user": "FvGordon",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.45102127909206,
+          14.742010793899851
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4956870879,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#geo+bounds+url": "Microsoft Bing orbital imagery",
+        "#loc +name": "Région Médical",
+        "#loc+amenity": "doctors",
+        "#meta +id": "fb165f96c0164b70a104bc3d44f2ca43",
+        "#meta+healthcare": "doctor",
+        "changeset_id": 71224965.0,
+        "changeset_timestamp": "2019-06-13T16:31:50Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.077860182642667,
+          14.139069066492084
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 3580037206,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pharmacie Point E",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "8f7ed2c1d74c48faa8c496e0da966966",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 183407005.0,
+        "changeset_timestamp": "2026-05-30T15:55:32Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 5.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.458021174070325,
+          14.695010948235023
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4076571627,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Centre de santé de Grand Médine",
+        "#loc+amenity": "clinic",
+        "#meta +id": "66959ea86bb9478c906b60d53837e72b",
+        "changeset_id": 50490477.0,
+        "changeset_timestamp": "2017-07-22T22:55:51Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.30569718297417,
+          14.775098356677319
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4928982349,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "1",
+        "#capacity +staff": "2",
+        "#contact +phone": "774252374",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "posté de sante pikine",
+        "#loc+amenity": "doctors",
+        "#meta +id": "ec654afe4bb444028b1fda5a4571ff90",
+        "#meta +operator": "Ministère de la Santé et de l'Action Sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor",
+        "#meta+insurance": "public",
+        "#meta+water_source": "well",
+        "#meta+wheelchair": "limited",
+        "#status+operational_status": "operational",
+        "changeset_id": 162026708.0,
+        "changeset_timestamp": "2025-02-01T21:29:40Z",
+        "changeset_user": "Flynn_",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.49532237894212,
+          15.99908965601378
+        ],
+        "type": "Point"
+      },
+      "completeness": 56.25,
+      "osm_id": 9657218643,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "18",
+        "#capacity +staff": "1",
+        "#contact +phone": "773676708",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "poste de sante ronkh",
+        "#loc+amenity": "doctors",
+        "#meta +id": "9482246b6fb54d618c22afbe8971cbd9",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor, pharmacy, birthing center",
+        "#meta+insurance": "public",
+        "#meta+water_source": "water works",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -15.986154869668638,
+          16.481736991284293
+        ],
+        "type": "Point"
+      },
+      "completeness": 56.25,
+      "osm_id": 9989554779,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pharmacie Principale",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "b7a0eca1d98a4858bd0d516f81299915",
+        "#meta+dispensing": "yes",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 108631445.0,
+        "changeset_timestamp": "2021-07-26T14:45:44Z",
+        "changeset_user": "makhama",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.940722715804355,
+          14.781952155083275
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 8951603496,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "9482599083894a37ab5ba13a007461c4",
+        "#meta+dispensing": "CHEIKH MASSAMBA MBACKE",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 70940288.0,
+        "changeset_timestamp": "2019-06-04T23:07:30Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.434438521853565,
+          14.753464245491301
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4334062045,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "Mo-Sa 8:00 18:00; PH off",
+        "#capacity +beds": "1",
+        "#capacity +staff": "0",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "case de sante yawaldé",
+        "#loc+amenity": "doctors",
+        "#meta +id": "536072c157e14f969d02b82e2cafecd2",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "no",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor",
+        "#meta+insurance": "public",
+        "#meta+water_source": "well",
+        "#meta+wheelchair": "no",
+        "#status+operational_status": "operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -14.30859146460898,
+          15.770286917248626
+        ],
+        "type": "Point"
+      },
+      "completeness": 53.125,
+      "osm_id": 9989552415,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Centre de santé",
+        "#loc+amenity": "doctors",
+        "#meta +id": "5ca8bec1260846dd9639410db4cd8250",
+        "changeset_id": 68404386.0,
+        "changeset_timestamp": "2019-03-22T10:01:38Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.27487924748803,
+          14.244314757309667
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 5444801921,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "6",
+        "#geo+bounds+url": "#senegal #Public Health #Sunu Wer Gye Yaram #WNAH #Healthsites",
+        "#loc +name": "Poste de sante Moderne",
+        "#loc+amenity": "clinic",
+        "#meta +id": "c17ffaeedaa9406bb8a4f4339385b3f7",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+healthcare": "clinic",
+        "#meta+insurance": "no",
+        "#meta+water_source": "water_works",
+        "#meta+wheelchair": "no",
+        "#status+operational_status": "operational",
+        "addr_city": "municipal moderne",
+        "changeset_id": 151316753.0,
+        "changeset_timestamp": "2024-05-14T14:43:30Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -13.335868416199446,
+          15.607950491354615
+        ],
+        "type": "Point"
+      },
+      "completeness": 43.75,
+      "osm_id": 10860572072,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Tamsir oumar Sall",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "52e3f5e9a6314fae9dacc527dcc07110",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 71224527.0,
+        "changeset_timestamp": "2019-06-13T16:20:37Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.44888020574541,
+          14.684850824303254
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4758410664,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "51428a4562d34ca185be54a1650de652",
+        "changeset_id": 31604847.0,
+        "changeset_timestamp": "2015-05-31T11:41:38Z",
+        "changeset_user": "Papa Amadou MBAYE",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.816129748443586,
+          14.952898555736141
+        ],
+        "type": "Point"
+      },
+      "completeness": 6.25,
+      "osm_id": 3560917836,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pharmacie Adja Sokhna Fall",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "da4086e789c64a6caff0eca4d09a9aaf",
+        "changeset_id": 85718050.0,
+        "changeset_timestamp": "2020-05-25T12:52:15Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.471886434480922,
+          14.72907382926573
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4076461527,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "8",
+        "#geo+bounds+url": "#senegal #Public Health #Sunu Wer Gye Yaram #WNAH #Healthsites",
+        "#loc +name": "Poste de Sante de Dondou",
+        "#loc+amenity": "clinic",
+        "#meta +id": "82b695b6780446eaa917e5d648e65759",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+healthcare": "clinic",
+        "#meta+insurance": "yes",
+        "#meta+water_source": "pump",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "addr_city": "Dondou",
+        "changeset_id": 146302534.0,
+        "changeset_timestamp": "2024-01-16T00:19:05Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -13.380879655336372,
+          16.01485459095963
+        ],
+        "type": "Point"
+      },
+      "completeness": 43.75,
+      "osm_id": 10860572259,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#geo+bounds+url": "survey",
+        "#loc +name": "PLUSSS",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "f1a727544936427fac607f1ff3785c8c",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 71224078.0,
+        "changeset_timestamp": "2019-06-13T16:06:45Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.431940630888818,
+          14.731283550399382
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 6149721286,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "hospital",
+        "#meta +id": "bef51d1654b946488c5d01ebeeddedcc",
+        "#meta+healthcare": "hospital",
+        "changeset_id": 91875895.0,
+        "changeset_timestamp": "2020-10-02T16:52:32Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.491544861790434,
+          14.72065612017579
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 854270546,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#geo+bounds+url": "field survey Opencities Africa Saint Louis",
+        "#loc +name": "District sanitaire de Saint-Louis Qrt Hydrobase",
+        "#loc+amenity": "hospital",
+        "#meta +id": "af3b262da86743cda22edad42914aabe",
+        "#meta+healthcare": "hospital",
+        "changeset_id": 162026708.0,
+        "changeset_timestamp": "2025-02-01T21:29:40Z",
+        "changeset_user": "Flynn_",
+        "changeset_version": 4.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.509488759140034,
+          16.003830162715605
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 628809925,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#geo+bounds+url": "local knowledge;gps",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "34a557e2f08d4e25b641f2e964365f76",
+        "#meta+dispensing": "yes",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 114223143.0,
+        "changeset_timestamp": "2021-11-25T13:14:08Z",
+        "changeset_user": "Diawservirlan",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -15.115472439941215,
+          15.39536304719283
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 8827349507,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "dentist",
+        "#meta +id": "933657f60e3c433eb00e9fadb04de298",
+        "#meta+healthcare": "dentist",
+        "changeset_id": 129704747.0,
+        "changeset_timestamp": "2022-12-04T13:27:35Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.083385557664656,
+          14.64135142904172
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 3421564361,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "733abdbfca874030a72b56eaf7098c43",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 114721319.0,
+        "changeset_timestamp": "2021-12-09T00:07:00Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -15.605200136460468,
+          13.573907175077323
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 5426422922,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Dispensaire Régional",
+        "#loc+amenity": "clinic",
+        "#meta +id": "8fa92ce504dd4b2dad266c71d3ba77d6",
+        "addr_city": "Diourbel",
+        "addr_street": "N3",
+        "changeset_id": 70143826.0,
+        "changeset_timestamp": "2019-05-11T18:01:56Z",
+        "changeset_user": "kiné diop",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.236367832387185,
+          14.65426832011982
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 423117105,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "0bc8fa79342a4466988fb75831fb2547",
+        "changeset_id": 173123931.0,
+        "changeset_timestamp": "2025-10-11T07:13:28Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.067032883668276,
+          14.671608758393603
+        ],
+        "type": "Point"
+      },
+      "completeness": 6.25,
+      "osm_id": 13208109386,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "1",
+        "#capacity +staff": "0",
+        "#contact +phone": "772492465",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "case de sante olol diaobé",
+        "#loc+amenity": "doctors",
+        "#meta +id": "46f0683a564e45dbb26c88d24e0616cc",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "no",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor",
+        "#meta+insurance": "public",
+        "#meta+water_source": "well",
+        "#meta+wheelchair": "no",
+        "#status+operational_status": "operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -14.196137337062169,
+          16.324171293219564
+        ],
+        "type": "Point"
+      },
+      "completeness": 56.25,
+      "osm_id": 9989552372,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Vital",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "e6bfa3daa18547da8337f3039c8702c8",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 161018729.0,
+        "changeset_timestamp": "2025-01-05T12:36:30Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.431268737530445,
+          14.667128882604459
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 12475521858,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "Mo-Fr 08:00-13:00, 15:00-17:00; Sa-Su off",
+        "#loc +name": "Keur Aida",
+        "#loc+amenity": "dentist",
+        "#meta +id": "66c72d6a8f08412e86f8bdb3804c494d",
+        "#meta+healthcare": "dentist",
+        "changeset_id": 78478439.0,
+        "changeset_timestamp": "2019-12-16T14:14:03Z",
+        "changeset_user": "CRCulver",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.922082704250982,
+          14.793154317217557
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 7060358159,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Djinkore Peul Poste de Santé",
+        "#loc+amenity": "doctors",
+        "#meta +id": "492998856236405785386185a8ad2b33",
+        "changeset_id": 85787016.0,
+        "changeset_timestamp": "2020-05-26T18:28:14Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -13.658686745442639,
+          13.704982115328313
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 439503025,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#access +hours": "Mo-Sa 08:00-22:00; Su,PH off",
+        "#capacity +staff": "2",
+        "#contact +phone": "339615211",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "pharmacie papa latsouck faye",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "98e84f333bd948c794261f577129f8b1",
+        "#meta +operator": "Docteur Djibril Sarr Faye",
+        "#meta +operator_type": "private",
+        "#meta+dispensing": "yes",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "pharmacy",
+        "#meta+insurance": "private",
+        "#meta+water_source": "water_works",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "changeset_id": 134223365.0,
+        "changeset_timestamp": "2023-03-28T14:29:18Z",
+        "changeset_user": "HubMiner",
+        "changeset_version": 6.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.493756974705434,
+          16.00901718213248
+        ],
+        "type": "Point"
+      },
+      "completeness": 53.125,
+      "osm_id": 6630803985,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "565ae033609f4eb2ae8664a173fd830c",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 136701837.0,
+        "changeset_timestamp": "2023-05-29T13:50:42Z",
+        "changeset_user": "Alioune Badara Gueye",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.361790220115836,
+          14.740296862338937
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 6072007585,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "Mo-Fr 09:00-18:00; PH off",
+        "#capacity +beds": "2",
+        "#capacity +staff": "1",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "poste de sante rao",
+        "#loc+amenity": "doctors",
+        "#meta +id": "c03992ae966841e48eec1a00e53bdf34",
+        "#meta +operator": "Ministère de la Santé et de l'Action Sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "pharmacy, doctor",
+        "#meta+insurance": "public",
+        "#meta+water_source": "well",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "changeset_id": 163434457.0,
+        "changeset_timestamp": "2025-03-10T10:02:58Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 7.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.397548903346603,
+          15.919936745956306
+        ],
+        "type": "Point"
+      },
+      "completeness": 53.125,
+      "osm_id": 6630810586,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "4",
+        "#capacity +staff": "1",
+        "#contact +phone": "339610204",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "suma urgences",
+        "#loc+amenity": "clinic",
+        "#meta +id": "d8c86e2d0e7c4b71a430d417a3c6c739",
+        "#meta +operator": "Clinique suma urgences",
+        "#meta +operator_type": "private",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "yes",
+        "#meta+healthcare": "Clinic, Doctor",
+        "#meta+insurance": "private",
+        "#meta+water_source": "water works",
+        "#meta+wheelchair": "limited",
+        "#status+operational_status": "operational",
+        "changeset_id": 119585914.0,
+        "changeset_timestamp": "2022-04-11T15:56:41Z",
+        "changeset_user": "younouss21",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.49936823978493,
+          16.018869522579735
+        ],
+        "type": "Point"
+      },
+      "completeness": 56.25,
+      "osm_id": 9658850216,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Ahmadiyya Hospital",
+        "#loc+amenity": "hospital",
+        "#meta +id": "a381d72c90c14c91a37a94c609634816",
+        "#meta+emergency": "yes",
+        "#meta+healthcare": "hospital",
+        "changeset_id": 137650099.0,
+        "changeset_timestamp": "2023-06-22T14:24:00Z",
+        "changeset_user": "Musa Bittaye",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.67336732957361,
+          13.420794698349624
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 10997434543,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "0",
+        "#capacity +staff": "0",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "case de maham",
+        "#loc+amenity": "doctors",
+        "#meta +id": "951bf59afc8e44dfb1cdbd452282ada9",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "no",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor",
+        "#meta+insurance": "public",
+        "#meta+water_source": "well",
+        "#meta+wheelchair": "no",
+        "#status+operational_status": "non_operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -14.38853436904057,
+          16.05274322405583
+        ],
+        "type": "Point"
+      },
+      "completeness": 53.125,
+      "osm_id": 9658850211,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pharmacie Mame Abdou Aziz SY Dabakh",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "fe1198192f064932a316b4fec3336c0e",
+        "#meta +operator": "Docteur SARR",
+        "#meta+dispensing": "yes",
+        "#meta+wheelchair": "yes",
+        "changeset_id": 76809841.0,
+        "changeset_timestamp": "2019-11-08T12:47:20Z",
+        "changeset_user": "El Hadji Mansour TALL",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.440441221811284,
+          14.750842469997679
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 6957557389,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "7",
+        "#capacity +staff": "1",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "Poste de santé de Démèt",
+        "#loc+amenity": "doctors",
+        "#meta +id": "8b3badf3de244bfaa157e871673788d1",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "yes",
+        "#meta+healthcare": "doctor, pharmacy, birthing center",
+        "#meta+insurance": "public",
+        "#meta+water_source": "water works",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "changeset_id": 137377424.0,
+        "changeset_timestamp": "2023-06-15T15:30:26Z",
+        "changeset_user": "user_18913526",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -14.278096424483095,
+          16.568589517596962
+        ],
+        "type": "Point"
+      },
+      "completeness": 50.0,
+      "osm_id": 9989554767,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pharmacie environnement",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "f08f8a5892f24d20b083a2829ebe75e9",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 129721313.0,
+        "changeset_timestamp": "2022-12-04T23:39:59Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.342170447900486,
+          14.790356437938243
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4936156578,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "unknown",
+        "#capacity +beds": "0",
+        "#capacity +staff": "0",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "case de sante thiakli",
+        "#loc+amenity": "doctors",
+        "#meta +id": "e97009945f0c4868965901398a0ca49e",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "no",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor",
+        "#meta+insurance": "public",
+        "#meta+water_source": "well",
+        "#meta+wheelchair": "no",
+        "#status+operational_status": "non_operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -14.72954405302795,
+          16.406523324261286
+        ],
+        "type": "Point"
+      },
+      "completeness": 53.125,
+      "osm_id": 9989554719,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "1",
+        "#capacity +staff": "1",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "case de sante de ndiaréme",
+        "#loc+amenity": "doctors",
+        "#meta +id": "b718a29be34b4e43bc281f913a6ef5c2",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor",
+        "#meta+insurance": "public",
+        "#meta+water_source": "well",
+        "#meta+wheelchair": "limited",
+        "#status+operational_status": "operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -15.436230775309127,
+          16.561339590447034
+        ],
+        "type": "Point"
+      },
+      "completeness": 50.0,
+      "osm_id": 9659613034,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Poste de Santé Sourah",
+        "#loc+amenity": "hospital",
+        "#meta +id": "beae286a3f6c41b182299d7eabb605fc",
+        "#meta+healthcare": "hospital",
+        "changeset_id": 86471996.0,
+        "changeset_timestamp": "2020-06-10T15:55:56Z",
+        "changeset_user": "Jcasas1",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -15.864556021169276,
+          14.869548522168392
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 806780374,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "clinic",
+        "#meta +id": "e66b9612fe3c44c2bca83e3674f3558f",
+        "#meta+healthcare": "clinic",
+        "changeset_id": 138352761.0,
+        "changeset_timestamp": "2023-07-10T20:17:37Z",
+        "changeset_user": "user_12507004",
+        "changeset_version": 5.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.484663774799834,
+          16.016395709625694
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 670992941,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Seydina Issa Laye",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "c818b68681934626a2de33d0f23cf4c0",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 70940288.0,
+        "changeset_timestamp": "2019-06-04T23:07:30Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.430273135071502,
+          14.766158973123737
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4241764939,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Case de santé Mousdalifa Usaid/sc",
+        "#loc+amenity": "clinic",
+        "#meta +id": "fd0ee0c865b343dfa4622af1cb1d3e77",
+        "#meta+healthcare": "clinic",
+        "changeset_id": 129721127.0,
+        "changeset_timestamp": "2022-12-04T23:27:13Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 4.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.385361053849095,
+          14.762732618744451
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4529421671,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "0",
+        "#capacity +staff": "0",
+        "#contact +phone": "775152543",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "case de sante de gneling mbao",
+        "#loc+amenity": "doctors",
+        "#meta +id": "abe58786050248cc91b82267586f9a53",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "no",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor",
+        "#meta+insurance": "public",
+        "#meta+water_source": "manual pump",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.521681452766046,
+          15.806284425350839
+        ],
+        "type": "Point"
+      },
+      "completeness": 56.25,
+      "osm_id": 9659613047,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "District sanitaire Cite Gendarmerie",
+        "#loc+amenity": "hospital",
+        "#meta +id": "2616c7b4d0fe4902b506bc1b605708c7",
+        "#meta +speciality": "general;vaccination",
+        "#meta+healthcare": "hospital",
+        "addr_city": "Commune de Jaxaay - Parcelles",
+        "addr_street": "Route jaxaay 2",
+        "changeset_id": 144705568.0,
+        "changeset_timestamp": "2023-12-02T22:11:41Z",
+        "changeset_user": "Kameikaa",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.280540662117794,
+          14.763133468689883
+        ],
+        "type": "Point"
+      },
+      "completeness": 21.875,
+      "osm_id": 1228320063,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pharmacie LES PARAS",
+        "#loc+amenity": "hospital",
+        "#meta +id": "784e423dfa86494392569d096893eb8b",
+        "#meta+healthcare": "hospital",
+        "changeset_id": 110866474.0,
+        "changeset_timestamp": "2021-09-07T15:21:48Z",
+        "changeset_user": "OulitaN",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.370330141738254,
+          14.755206743700176
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 980175730,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pharmacie Grand-Dakar",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "cacacb721de6470ea91633b404806233",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 85718050.0,
+        "changeset_timestamp": "2020-05-25T12:52:15Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.451767100836435,
+          14.705350193437624
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4076458081,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#geo+bounds+url": "survey",
+        "#loc +name": "pharmacie Maria",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "ead7924a947b4994b04635659dc0a49c",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 129721127.0,
+        "changeset_timestamp": "2022-12-04T23:27:13Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.41384644887009,
+          14.769933344122762
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 8100475320,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pakaliba Health Center",
+        "#meta +id": "e40e519a9f8c4db5b6895446f1306b1a",
+        "#meta +operator": "Ministry of Health",
+        "#meta+healthcare": "clinic",
+        "changeset_id": 154993842.0,
+        "changeset_timestamp": "2024-08-08T19:04:12Z",
+        "changeset_user": "MSDP",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -15.245841988796428,
+          13.517303992954359
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 1301265633,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Clinique La Conception",
+        "#loc+amenity": "clinic",
+        "#meta +id": "d7a69cc82af64693943be06f3afbbaea",
+        "#meta+healthcare": "clinic",
+        "addr_city": "Thiès",
+        "addr_street": "Rue Yacine Boubou",
+        "changeset_id": 78389026.0,
+        "changeset_timestamp": "2019-12-13T18:42:23Z",
+        "changeset_user": "CRCulver",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.92734838346263,
+          14.79579084486079
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 4502739890,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "7",
+        "#capacity +staff": "1",
+        "#contact +phone": "776464202",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "poste de sante de merry",
+        "#loc+amenity": "doctors",
+        "#meta +id": "81f93e519a30459ab8dc006bb766e3d6",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor, pharmacy, birthing center",
+        "#meta+insurance": "None",
+        "#meta+water_source": "water works",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -14.058464325980083,
+          16.212960788646598
+        ],
+        "type": "Point"
+      },
+      "completeness": 56.25,
+      "osm_id": 9989554727,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Somita Clinic",
+        "#loc+amenity": "hospital",
+        "#meta +id": "b7461acee3c6422e9797c9b0cf66b152",
+        "changeset_id": 36024570.0,
+        "changeset_timestamp": "2015-12-18T09:55:18Z",
+        "changeset_user": "cmsandquist",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.30331990087684,
+          13.203594576398046
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 385775093,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "hospital",
+        "#meta +id": "980598f158bb4ec8b46e9ecf202b8b1b",
+        "#meta+healthcare": "hospital",
+        "changeset_id": 146302683.0,
+        "changeset_timestamp": "2024-01-16T00:26:32Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -12.457897924779413,
+          14.915476297426787
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 517074222,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "2",
+        "#capacity +staff": "0",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "case de sante yoly",
+        "#loc+amenity": "doctors",
+        "#meta +id": "715fe54a139049d69b7cddd2981f7b68",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor",
+        "#meta+insurance": "public",
+        "#meta+wheelchair": "no",
+        "#status+operational_status": "operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -14.856842531095054,
+          15.940943555508795
+        ],
+        "type": "Point"
+      },
+      "completeness": 46.875,
+      "osm_id": 9989554760,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "3",
+        "#geo+bounds+url": "#senegal #Public Health #Sunu Wer Gye Yaram #WNAH #Healthsites",
+        "#loc +name": "Poste de sante Padalel",
+        "#loc+amenity": "clinic",
+        "#meta +id": "acf04eb3170e410bbf765425074d8071",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+insurance": "no",
+        "#meta+water_source": "water_works",
+        "#meta+wheelchair": "no",
+        "#status+operational_status": "operational",
+        "addr_city": "Padalel",
+        "changeset_id": 135580224.0,
+        "changeset_timestamp": "2023-05-01T15:54:55Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -12.93888245498161,
+          15.343702779544486
+        ],
+        "type": "Point"
+      },
+      "completeness": 40.625,
+      "osm_id": 10860572170,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "Mo-Su 08:00-22:00; PH off",
+        "#capacity +staff": "1",
+        "#contact +phone": "+221339613361",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "pharmacie darou salam",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "3146f54ca66842c0a0ffdb5a2b849d7e",
+        "#meta +operator": "Adji Seynabou Sow",
+        "#meta +operator_type": "private",
+        "#meta+dispensing": "yes",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "pharmacy;doctor",
+        "#meta+water_source": "powered_pump",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "changeset_id": 139453544.0,
+        "changeset_timestamp": "2023-08-04T18:37:47Z",
+        "changeset_user": "user_5359",
+        "changeset_version": 9.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.433208034017696,
+          16.047667730227175
+        ],
+        "type": "Point"
+      },
+      "completeness": 50.0,
+      "osm_id": 2901318251,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Inpatient/Hospitalization",
+        "#loc+amenity": "doctors",
+        "#meta +id": "1e7607db8871466c8bb62eed4b2248a2",
+        "#meta+healthcare": "doctor",
+        "changeset_id": 158547704.0,
+        "changeset_timestamp": "2024-10-30T15:45:13Z",
+        "changeset_user": "Flynn_",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.936597981252675,
+          14.795401924553545
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4138900114,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "Mo-Su 08:00-18:00",
+        "#capacity +beds": "0",
+        "#geo+bounds+url": "#senegal #Public Health #Sunu Wer Gye Yaram #WNAH #Healthsites",
+        "#loc +name": "Pharmacie Awa Barry",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "8f41b1f962ac454688da20edbe10a1bb",
+        "#meta +operator_type": "private",
+        "#meta+electricity": "grid",
+        "#meta+insurance": "yes",
+        "#meta+water_source": "tank",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "addr_city": "Kanel",
+        "changeset_id": 135580224.0,
+        "changeset_timestamp": "2023-05-01T15:54:55Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -13.177224134834347,
+          15.488297817724316
+        ],
+        "type": "Point"
+      },
+      "completeness": 40.625,
+      "osm_id": 10860572226,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pharmacie Fann Hock",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "3ed0de57d58145249ac383ae5169ca07",
+        "#meta+healthcare": "pharmacy",
+        "addr_street": "Route de la Corniche Ouest",
+        "changeset_id": 132011916.0,
+        "changeset_timestamp": "2023-02-02T17:10:06Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 4.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.46174567274545,
+          14.679778599416835
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 4076562291,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pharmacie Matlabouchif Ay",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "f89e634fe6d4416ea33f414d73214e45",
+        "changeset_id": 53998987.0,
+        "changeset_timestamp": "2017-11-22T11:34:09Z",
+        "changeset_user": "Badji Pape Moussa",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -15.878932642263692,
+          14.866868126486736
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 5242559929,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Cabinet de soin Cheikh Ahmadou Bamba",
+        "#loc+amenity": "clinic",
+        "#meta +id": "0516e28910b5462abd73489e0d5da4f3",
+        "changeset_id": 53998876.0,
+        "changeset_timestamp": "2017-11-22T11:29:20Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -15.873460600595905,
+          14.86108997771504
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 5242557511,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Cheikh Sidaty Fall \"Pacotille\"",
+        "#loc+amenity": "doctors",
+        "#meta +id": "53e9e7ec6cb94516b330008c664f7a93",
+        "#meta +speciality": "general",
+        "#meta+healthcare": "doctor",
+        "addr_city": "Pikine",
+        "addr_postcode": "17000",
+        "addr_street": "Avenue Thierno NDIAYE",
+        "changeset_id": 129721313.0,
+        "changeset_timestamp": "2022-12-04T23:39:59Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.35407241513076,
+          14.766638585623326
+        ],
+        "type": "Point"
+      },
+      "completeness": 25.0,
+      "osm_id": 5284799801,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#loc +name": "Centre médical 12/8",
+        "#loc+amenity": "doctors",
+        "#meta +id": "5d8fe71db8ae49dd8aa506a13c42f2f7",
+        "#meta+healthcare": "doctor",
+        "addr_street": "Avenue Birago Diop (PE-27)",
+        "changeset_id": 167416173.0,
+        "changeset_timestamp": "2025-06-09T19:56:50Z",
+        "changeset_user": "PharmaWP",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.457732082229853,
+          14.69738906180342
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 12484552202,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "Mo-Fr 08:00-17:30; Sa 08:00-12:00",
+        "#loc +name": "Clinique Bellevue",
+        "#loc+amenity": "clinic",
+        "#meta +id": "3209366e8f8944279955a92eb563b4fc",
+        "#meta+healthcare": "clinic",
+        "changeset_id": 156918208.0,
+        "changeset_timestamp": "2024-09-21T15:53:27Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 4.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.433938430979257,
+          14.650604921944824
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 814544151,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#access +hours": "unknown",
+        "#capacity +beds": "4",
+        "#capacity +staff": "2",
+        "#contact +phone": "775418217",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "poste de sante debi tiguette",
+        "#loc+amenity": "doctors",
+        "#meta +id": "0e59a3ab851f4324b6063cc3b262651b",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor",
+        "#meta+insurance": "public",
+        "#meta+water_source": "well",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.28007175268499,
+          16.4717537255095
+        ],
+        "type": "Point"
+      },
+      "completeness": 56.25,
+      "osm_id": 9656268979,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "5",
+        "#capacity +staff": "4",
+        "#contact +phone": "+221776507039",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "Poste de Goxu-mbacc",
+        "#loc+amenity": "doctors",
+        "#meta +health_amenity_type": "ultrasound;emergency_department",
+        "#meta +id": "045c52b256724cc7b5e82b2e6d473552",
+        "#meta +operator": "Ministère de la Santé et de l'Action Sociale",
+        "#meta +operator_type": "public",
+        "#meta +speciality": "pharmacy;hospital;birthing_center",
+        "#meta+dispensing": "no",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "yes",
+        "#meta+healthcare": "doctor",
+        "#meta+insurance": "public",
+        "#meta+water_source": "water_works",
+        "#meta+wheelchair": "no",
+        "#status+operational_status": "operational",
+        "changeset_id": 162026708.0,
+        "changeset_timestamp": "2025-02-01T21:29:40Z",
+        "changeset_user": "Flynn_",
+        "changeset_version": 7.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.506828720342583,
+          16.043647434189012
+        ],
+        "type": "Point"
+      },
+      "completeness": 62.5,
+      "osm_id": 6630806985,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pharmacie Abdourahmane",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "cb4f3a2486694a308e8871e264d01e78",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 71224078.0,
+        "changeset_timestamp": "2019-06-13T16:06:45Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.424418208066726,
+          14.737909277219956
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4075391722,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#geo+bounds+url": "Field survey",
+        "#loc +name": "Centre médical de Garnison Nord",
+        "#loc+amenity": "hospital",
+        "#meta +id": "3ffaa218edaf48308b67215d20c555a5",
+        "#meta+healthcare": "hospital",
+        "changeset_id": 137290817.0,
+        "changeset_timestamp": "2023-06-13T15:07:52Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 6.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.503225759263437,
+          16.03465218525078
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 200758626,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc +name": "S.O.S. Medecin",
+        "#loc+amenity": "clinic",
+        "#meta +id": "45a89a85ab364beea468eee0fb98f33a",
+        "#meta+healthcare": "clinic",
+        "addr_street": "Rue 64, Dakar, Senegal",
+        "changeset_id": 132011916.0,
+        "changeset_timestamp": "2023-02-02T17:10:06Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.458724164289464,
+          14.679020791550897
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 4389091892,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Dr Alakpo",
+        "#loc+amenity": "hospital",
+        "#meta +id": "32768dfa506646f780d61ff57dd5c879",
+        "changeset_id": 181344658.0,
+        "changeset_timestamp": "2026-04-14T23:36:50Z",
+        "changeset_user": "KingVik",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.46242142177931,
+          14.75450024872356
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 4816503104,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "clinic",
+        "#meta +id": "eb6de65b8a324fbabc546f9a97bbc7ce",
+        "#meta+healthcare": "clinic",
+        "changeset_id": 108063567.0,
+        "changeset_timestamp": "2021-07-15T16:06:00Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.06211955880409,
+          14.160067415435242
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 473622712,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Cabinet pharmacie vétérinaire",
+        "#loc+amenity": "doctors",
+        "#meta +id": "95704355a5ea460492ffc6a13bf6586e",
+        "#meta+healthcare": "doctor",
+        "addr_housenumber": "778807765",
+        "addr_street": "Route de Ngor",
+        "changeset_id": 107390677.0,
+        "changeset_timestamp": "2021-07-04T13:28:50Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 4.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.51357533865695,
+          14.7478775393881
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 4747525922,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "6",
+        "#capacity +staff": "1",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "poste de sante de diaglé",
+        "#loc+amenity": "doctors",
+        "#meta +id": "bab04509cdb84600b46f7f8f37491eb4",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor, pharmacy,birthing center",
+        "#meta+insurance": "None",
+        "#meta+water_source": "water works",
+        "#meta+wheelchair": "limited",
+        "#status+operational_status": "operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -15.69198342825294,
+          16.20887528140176
+        ],
+        "type": "Point"
+      },
+      "completeness": 53.125,
+      "osm_id": 9656492932,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Wari",
+        "#loc+amenity": "hospital",
+        "#meta +id": "ff7ace46010a486ea282fcc8bb8b7870",
+        "changeset_id": 181298142.0,
+        "changeset_timestamp": "2026-04-13T23:14:03Z",
+        "changeset_user": "KingVik",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.47247400589336,
+          14.70286269603281
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 2612353063,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "Mo-Sa 08:00-22:00; Su off; PH off",
+        "#capacity +beds": "0",
+        "#capacity +staff": "0",
+        "#contact +phone": "339614189",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "Mame Yacine Bop",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "db0703f77d0e4aa399c6259137e589cb",
+        "#meta +operator": "Dr Khadissatou diop",
+        "#meta +operator_type": "private",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "pharmacy",
+        "#meta+insurance": "no",
+        "#meta+water_source": "water works",
+        "#meta+wheelchair": "limited",
+        "#status+operational_status": "operational",
+        "changeset_id": 139453036.0,
+        "changeset_timestamp": "2023-08-04T18:22:33Z",
+        "changeset_user": "user_5359",
+        "changeset_version": 4.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.49684495165357,
+          16.019877278798276
+        ],
+        "type": "Point"
+      },
+      "completeness": 56.25,
+      "osm_id": 6283475755,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Kerjea",
+        "#loc+amenity": "dentist",
+        "#meta +id": "f5934300d5ad453e8cbf9c77aaecb984",
+        "changeset_id": 181709083.0,
+        "changeset_timestamp": "2026-04-23T09:44:08Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.479088165687585,
+          14.708520396855903
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 12247813717,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pharmacie Diamalaye",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "5d661e3936c3447d804653240dd7002e",
+        "#meta+dispensing": "yes",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 129721313.0,
+        "changeset_timestamp": "2022-12-04T23:39:59Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.376441703044094,
+          14.745704447171335
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 4528169042,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pharmacie Mohamed",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "4a12b0cf9b11405ba9cddd90eaccda94",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 71224527.0,
+        "changeset_timestamp": "2019-06-13T16:20:37Z",
+        "changeset_user": "mapman44",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.443739943122413,
+          14.700876368108187
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 353720893,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "doctors",
+        "#meta +id": "298645506a5c40baa9c48cd0a1b46aa0",
+        "#meta+healthcare": "doctor",
+        "changeset_id": 110427892.0,
+        "changeset_timestamp": "2021-08-29T21:33:56Z",
+        "changeset_user": "lluchtloper97",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.784573939505265,
+          13.351080752228972
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 936252174,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "8b51f676f0294995af0d3d064d111eee",
+        "changeset_id": 163207026.0,
+        "changeset_timestamp": "2025-03-04T15:42:22Z",
+        "changeset_user": "user_1556219",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.736724124005434,
+          12.386092086018692
+        ],
+        "type": "Point"
+      },
+      "completeness": 6.25,
+      "osm_id": 12636136132,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#geo+bounds+url": "survey",
+        "#loc +name": "Pharmacie Mach-allah",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "f8cb56acda3d4be5997c6f4c13bb222b",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 163774672.0,
+        "changeset_timestamp": "2025-03-18T13:12:51Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.447405409882037,
+          14.704925817679936
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 6905625263,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "clinic",
+        "#meta +id": "d708439b74b54efe892cbd7678546f78",
+        "#meta+healthcare": "clinic",
+        "changeset_id": 176865439.0,
+        "changeset_timestamp": "2026-01-05T14:52:37Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.796385756423206,
+          13.323333867742491
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 3686979501,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Poste de santé/Maternité de Tawfekh",
+        "#loc+amenity": "doctors",
+        "#meta +id": "bb9887708c9a4b7c9e44b6b68abb9128",
+        "changeset_id": 84281852.0,
+        "changeset_timestamp": "2020-04-28T17:16:03Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 4.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.26536623093125,
+          14.8182474722052
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 5122279285,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Pharmacie Birago Diop",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "4cd70439a3714a69a819f4f94495b5e0",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 85718050.0,
+        "changeset_timestamp": "2020-05-25T12:52:15Z",
+        "changeset_user": "Jean-Marc Liotier",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.46197785146336,
+          14.698885399157945
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 4076543885,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "Mo-Fr 09:00-18:00; PH off",
+        "#capacity +beds": "1",
+        "#capacity +staff": "0",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "case de sante ndiakhip",
+        "#loc+amenity": "doctors",
+        "#meta +id": "f0de7f48604e4afa9fd9d41eaf509ac6",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+dispensing": "no",
+        "#meta+electricity": "no",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor",
+        "#meta+insurance": "public",
+        "#meta+water_source": "water works",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 5.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.365243707411366,
+          15.922563131496702
+        ],
+        "type": "Point"
+      },
+      "completeness": 56.25,
+      "osm_id": 6630804890,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "24/7",
+        "#capacity +beds": "2",
+        "#capacity +staff": "0",
+        "#contact +phone": "779038353",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "case de sante de colonat",
+        "#loc+amenity": "doctors",
+        "#meta +id": "e426e02222d84888a03483368b4ea61e",
+        "#meta +operator": "Ministère de la santé et de l'action sociale",
+        "#meta +operator_type": "public",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "doctor;pharmacy",
+        "#meta+insurance": "public",
+        "#meta+water_source": "manual pump",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "changeset_id": 139453471.0,
+        "changeset_timestamp": "2023-08-04T18:35:16Z",
+        "changeset_user": "user_5359",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -15.85607116899601,
+          16.41605296143635
+        ],
+        "type": "Point"
+      },
+      "completeness": 56.25,
+      "osm_id": 9656492938,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Blaise Diagne",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "f955f6462c144063ad5ba8b48095b174",
+        "#meta+healthcare": "pharmacy",
+        "changeset_id": 84838920.0,
+        "changeset_timestamp": "2020-05-07T14:46:34Z",
+        "changeset_user": "Flow07",
+        "changeset_version": 2.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.449177008936772,
+          14.679662593876913
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 6973813121,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#access +hours": "Mo-Fr 00:00-24:00; PH off",
+        "#capacity +beds": "0",
+        "#capacity +staff": "0",
+        "#geo+bounds+url": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "#loc +name": "pharmacie abdoul aziz sy",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "6114bc3067ca4cb88fd9e1322503e9b1",
+        "#meta +operator": "Pharmacien",
+        "#meta +operator_type": "private",
+        "#meta+electricity": "grid",
+        "#meta+emergency": "no",
+        "#meta+healthcare": "pharmacy",
+        "#meta+insurance": "private",
+        "#meta+water_source": "well",
+        "#meta+wheelchair": "yes",
+        "#status+operational_status": "operational",
+        "changeset_id": 137971649.0,
+        "changeset_timestamp": "2023-06-30T19:30:01Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 4.0
+      },
+      "centroid": {
+        "coordinates": [
+          -15.708049441160767,
+          16.468128468567897
+        ],
+        "type": "Point"
+      },
+      "completeness": 53.125,
+      "osm_id": 9085128743,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#geo+bounds+url": "SIC-CKM",
+        "#loc +name": "Pharmacie Ainoumady",
+        "#loc+amenity": "pharmacy",
+        "#meta +id": "b36da1ee1d67402a9a0523ac175f8511",
+        "changeset_id": 29874199.0,
+        "changeset_timestamp": "2015-03-31T13:49:30Z",
+        "changeset_user": "kabirbaye",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -17.309605832062044,
+          14.773096883928021
+        ],
+        "type": "Point"
+      },
+      "completeness": 12.5,
+      "osm_id": 335750531,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Laboratoire national de santé publique",
+        "#meta +id": "69c73576185344cdbf3a3f68a20196fb",
+        "#meta +operator": "Ministère de la santé",
+        "#meta +operator_type": "public",
+        "#meta+healthcare": "laboratory",
+        "changeset_id": 78330986.0,
+        "changeset_timestamp": "2019-12-12T17:25:22Z",
+        "changeset_user": "CRCulver",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.93431491846627,
+          14.793821684348245
+        ],
+        "type": "Point"
+      },
+      "completeness": 15.625,
+      "osm_id": 7052620866,
+      "osm_type": "node"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Centre Hospitalier de Bignona",
+        "#loc+amenity": "hospital",
+        "#meta +id": "12f020a330674e8aa4e73557c3d4f630",
+        "changeset_id": 58238137.0,
+        "changeset_timestamp": "2018-04-19T16:25:57Z",
+        "changeset_user": "bdiscoe",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -16.232024019371963,
+          12.809574484826554
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 196706353,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc+amenity": "hospital",
+        "#meta +id": "5ca62e111b334a698f55a653d93d1357",
+        "#meta+healthcare": "hospital",
+        "changeset_id": 135904921.0,
+        "changeset_timestamp": "2023-05-09T17:16:40Z",
+        "changeset_user": "Catjacket",
+        "changeset_version": 1.0
+      },
+      "centroid": {
+        "coordinates": [
+          -12.661936346239603,
+          13.681123151938921
+        ],
+        "type": "Point"
+      },
+      "completeness": 9.375,
+      "osm_id": 1170962074,
+      "osm_type": "way"
+    },
+    {
+      "attributes": {
+        "#loc +name": "Dispensaire de Boghe مستوصف بوغي",
+        "#loc+amenity": "hospital",
+        "#meta +id": "e9383846ff97420990f1a58dbe0cc62d",
+        "#meta +operator": "بلدية بوغي",
+        "#meta+healthcare": "hospital",
+        "addr_city": "Boghé بوغي",
+        "changeset_id": 163855452.0,
+        "changeset_timestamp": "2025-03-20T10:38:27Z",
+        "changeset_user": "Nouakchott_Rover",
+        "changeset_version": 3.0
+      },
+      "centroid": {
+        "coordinates": [
+          -14.272506673073606,
+          16.583287644604017
+        ],
+        "type": "Point"
+      },
+      "completeness": 18.75,
+      "osm_id": 698251957,
+      "osm_type": "way"
+    }
+  ],
+  "media_type": "application/json",
+  "status": 200
+}

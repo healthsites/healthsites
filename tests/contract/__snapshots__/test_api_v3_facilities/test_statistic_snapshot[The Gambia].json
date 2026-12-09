@@ -1,0 +1,213 @@
+{
+  "body": {
+    "completeness": {
+      "basic": 1,
+      "complete": 0
+    },
+    "facilities": 132,
+    "last_update": [
+      {
+        "changeset_timestamp": "2026-09-08T14:07:01Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 1,
+        "healthcare": "pharmacy",
+        "name": "Prophetic Medicine Pharmacy",
+        "osm_id": 14162740315,
+        "osm_type": "node",
+        "uuid": "node/14162740315"
+      },
+      {
+        "changeset_timestamp": "2026-07-21T16:45:23Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 1,
+        "healthcare": "pharmacy",
+        "name": "City Pharmacy",
+        "osm_id": 14031517870,
+        "osm_type": "node",
+        "uuid": "node/14031517870"
+      },
+      {
+        "changeset_timestamp": "2026-06-20T21:09:41Z",
+        "changeset_user": "b-jazz-bot",
+        "changeset_version": 8,
+        "healthcare": "hospital",
+        "name": "MRC Unit The Gambia at LSHTM",
+        "osm_id": 370186566,
+        "osm_type": "way",
+        "uuid": "way/370186566"
+      },
+      {
+        "changeset_timestamp": "2026-06-19T17:57:44Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 1,
+        "healthcare": "clinic",
+        "name": "Clinica Dr. Rachid Sid Ahmed",
+        "osm_id": 13952634544,
+        "osm_type": "node",
+        "uuid": "node/13952634544"
+      },
+      {
+        "changeset_timestamp": "2026-06-08T17:10:05Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 2,
+        "healthcare": "hospital",
+        "name": "stop step pharmacy",
+        "osm_id": 784173159,
+        "osm_type": "way",
+        "uuid": "way/784173159"
+      },
+      {
+        "changeset_timestamp": "2026-06-08T17:08:25Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 2,
+        "healthcare": "pharmacy",
+        "name": "Stop Step pharmacy",
+        "osm_id": 1416289463,
+        "osm_type": "way",
+        "uuid": "way/1416289463"
+      },
+      {
+        "changeset_timestamp": "2026-05-08T19:03:18Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 6,
+        "healthcare": "clinic",
+        "name": "Jahaly Health Centre",
+        "osm_id": 255585110,
+        "osm_type": "way",
+        "uuid": "way/255585110"
+      },
+      {
+        "changeset_timestamp": "2026-05-05T20:47:18Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 4,
+        "healthcare": "clinic",
+        "name": "Gambia Family Planning Clinic",
+        "osm_id": 247124195,
+        "osm_type": "way",
+        "uuid": "way/247124195"
+      },
+      {
+        "changeset_timestamp": "2026-04-26T15:07:40Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 1,
+        "healthcare": "pharmacy",
+        "name": "Gamcare Pharmacy",
+        "osm_id": 13763944299,
+        "osm_type": "node",
+        "uuid": "node/13763944299"
+      },
+      {
+        "changeset_timestamp": "2026-04-19T14:28:19Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 2,
+        "healthcare": "hospital",
+        "name": "Direct-Aid",
+        "osm_id": 1489573884,
+        "osm_type": "way",
+        "uuid": "way/1489573884"
+      },
+      {
+        "changeset_timestamp": "2026-04-06T13:19:09Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 3,
+        "healthcare": "doctor",
+        "name": "Mara Gambia",
+        "osm_id": 9076961218,
+        "osm_type": "node",
+        "uuid": "node/9076961218"
+      },
+      {
+        "changeset_timestamp": "2026-04-02T20:25:14Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 5,
+        "healthcare": "hospital",
+        "name": "Dongoro Ba Community Health Clinic",
+        "osm_id": 678374463,
+        "osm_type": "way",
+        "uuid": "way/678374463"
+      },
+      {
+        "changeset_timestamp": "2026-03-07T15:17:38Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 2,
+        "healthcare": "pharmacy",
+        "name": "EMJ Pharmacy Retail",
+        "osm_id": 644780591,
+        "osm_type": "way",
+        "uuid": "way/644780591"
+      },
+      {
+        "changeset_timestamp": "2026-02-28T15:43:23Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 2,
+        "healthcare": "dentist",
+        "name": "<i>No Name</i>",
+        "osm_id": 991194108,
+        "osm_type": "way",
+        "uuid": "way/991194108"
+      },
+      {
+        "changeset_timestamp": "2026-02-28T15:43:23Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 1,
+        "healthcare": "hospital",
+        "name": "Tanka Tanka",
+        "osm_id": 1484077335,
+        "osm_type": "way",
+        "uuid": "way/1484077335"
+      },
+      {
+        "changeset_timestamp": "2026-01-05T14:52:37Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 3,
+        "healthcare": "clinic",
+        "name": "Tanji Premier Health Care",
+        "osm_id": 9001340429,
+        "osm_type": "node",
+        "uuid": "node/9001340429"
+      },
+      {
+        "changeset_timestamp": "2026-01-05T14:52:37Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 3,
+        "healthcare": "hospital",
+        "name": "Gunjur Mino Health Center",
+        "osm_id": 9001340425,
+        "osm_type": "node",
+        "uuid": "node/9001340425"
+      },
+      {
+        "changeset_timestamp": "2026-01-05T14:52:37Z",
+        "changeset_user": "K1RB1L1TY",
+        "changeset_version": 2,
+        "healthcare": "clinic",
+        "name": "<i>No Name</i>",
+        "osm_id": 3686979501,
+        "osm_type": "node",
+        "uuid": "node/3686979501"
+      },
+      {
+        "changeset_timestamp": "2025-10-27T16:51:01Z",
+        "changeset_user": "WalkerB",
+        "changeset_version": 2,
+        "healthcare": "hospital",
+        "name": "Dankunku Clinic",
+        "osm_id": 370003892,
+        "osm_type": "way",
+        "uuid": "way/370003892"
+      },
+      {
+        "count": 1,
+        "tied_at_cutoff": "2025-07-27T10:28:09Z"
+      }
+    ],
+    "numbers": {
+      "clinic": 38,
+      "doctors": 4,
+      "hospital": 66,
+      "pharmacy": 19
+    }
+  },
+  "media_type": "application/json",
+  "status": 200
+}

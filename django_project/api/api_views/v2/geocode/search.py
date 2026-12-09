@@ -3,6 +3,7 @@ __author__ = 'Irwan Fathurrahman <meomancer@gmail.com>'
 __date__ = '20/12/21'
 
 import requests
+from django.conf import settings
 from django.http.response import HttpResponseBadRequest
 from rest_framework.schemas import AutoSchema
 from rest_framework.views import APIView, Response
@@ -35,7 +36,9 @@ def search_by_geoname(geoname):
         }
         params = {'q': geoname, 'format': 'json', 'limit': 1}
         response = requests.get(
-            'https://nominatim.openstreetmap.org/search',
+            getattr(
+                settings, 'NOMINATIM_SEARCH_URL',
+                'https://nominatim.openstreetmap.org/search'),
             params, headers=headers, timeout=10
         )
         place = response.json()[0]

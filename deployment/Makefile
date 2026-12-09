@@ -151,3 +151,43 @@ help:
 	@echo "* **permissions** - Update the permissions of shared volumes. Note this will destroy any existing permissions you have in place."
 	@echo "* **rm** - remove all containers."
 	@echo "* **shell-frontend-mapstore** - open a bash shell in the frontend mapstore (where django runs) container."
+
+# --------------- tests (isolated stack, never touches the dev containers) ---
+# See tests/README.md. All targets delegate to tests/run.sh.
+
+TESTS_RUN = ../tests/run.sh
+
+test: test-all
+
+test-all:
+	@$(TESTS_RUN) all
+
+test-up:
+	@$(TESTS_RUN) up
+
+test-seed:
+	@$(TESTS_RUN) seed
+
+test-contract:
+	@$(TESTS_RUN) contract
+
+test-e2e:
+	@$(TESTS_RUN) e2e
+
+test-visual:
+	@$(TESTS_RUN) visual
+
+test-unit:
+	@$(TESTS_RUN) unit
+
+test-coverage:
+	@$(TESTS_RUN) coverage
+
+test-update-snapshots:
+	@$(TESTS_RUN) update-snapshots
+
+test-dev-readonly:
+	@$(TESTS_RUN) dev-readonly
+
+test-down:
+	@$(TESTS_RUN) down

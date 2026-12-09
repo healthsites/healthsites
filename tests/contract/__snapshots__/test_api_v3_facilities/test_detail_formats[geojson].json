@@ -1,0 +1,48 @@
+{
+  "body": {
+    "geometry": {
+      "coordinates": [
+        -14.961264448468768,
+        16.667808117118625
+      ],
+      "type": "Point"
+    },
+    "properties": {
+      "attributes": {
+        "amenity": "doctors",
+        "beds": "3",
+        "changeset_id": 125591076.0,
+        "changeset_timestamp": "2022-08-31T00:56:48Z",
+        "changeset_user": "Lamine Ndiaye",
+        "changeset_version": 1.0,
+        "electricity": "grid",
+        "emergency": "no",
+        "healthcare": "doctor",
+        "insurance": "public",
+        "name": "infirmerie camp militaire",
+        "opening_hours": "24/7",
+        "operational_status": "operational",
+        "operator": "Ministère des forces armées",
+        "operator_type": "public",
+        "source": "#senegal #covid-19 #emergency-health-data-validation #healthsites",
+        "staff_doctors": "1",
+        "uuid": "dfd38ce2dab443a792221e82301e2c36",
+        "water_source": "powered pump",
+        "wheelchair": "yes"
+      },
+      "centroid": {
+        "coordinates": [
+          -14.961264448468768,
+          16.667808117118625
+        ],
+        "type": "Point"
+      },
+      "completeness": 50.0,
+      "osm_id": 9989554771,
+      "osm_type": "node"
+    },
+    "type": "Feature"
+  },
+  "media_type": "application/json",
+  "status": 200
+}

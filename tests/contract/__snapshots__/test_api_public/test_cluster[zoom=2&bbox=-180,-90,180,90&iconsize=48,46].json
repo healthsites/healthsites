@@ -1,0 +1,13 @@
+{
+  "body": {
+    "item_keys": [
+      "count",
+      "geom",
+      "minbbox",
+      "uuid"
+    ],
+    "total": 2062
+  },
+  "media_type": "application/json",
+  "status": 200
+}
