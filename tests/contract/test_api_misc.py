@@ -63,23 +63,24 @@ def test_v3_user_requires_key(http):
     assert r.status_code == 403
 
 
-@pytest.mark.route(V3_USER)
-def test_v3_user_with_key_known_bug(http, api_keys):
-    """KNOWN BUG (baseline): UserSerializer fails for key holders ->
-    AttributeError "'function' object has no attribute 'provider'" -> 500.
-    When fixed, this test fails: replace it with a snapshot of the payload."""
-    r = http.get(f'/api/v3/user/?api-key={api_keys["read"]}')
-    assert r.status_code == 500
+USER_KEYS = ['email', 'first_name', 'is_active', 'is_default_provider', 'is_staff',
+             'is_superuser', 'last_login', 'last_name', 'username']
 
 
+@pytest.mark.seeded
 @pytest.mark.route(V3_USER)
-def test_v3_user_with_osm_linked_key(http, api_keys):
-    if 'write' not in api_keys:
-        pytest.skip('needs e2e stack actors')
-    r = http.get(f'/api/v3/user/?api-key={api_keys["write"]}')
-    assert r.status_code in (200, 500)  # characterised below once stable
-    if r.status_code == 200:
-        assert r.json()['username'] == 'e2e_osm_user'
+@pytest.mark.parametrize('key,username,osm_linked', [
+    ('read', 'e2e_user', False),        # no social account
+    ('write', 'e2e_osm_user', True),    # linked to the default OSM provider
+])
+def test_v3_user_with_key(http, api_keys, key, username, osm_linked):
+    r = http.get(f'/api/v3/user/?api-key={api_keys[key]}')
+    assert r.status_code == 200, r.text[:300]
+    body = r.json()
+    assert sorted(k for k in body if k != 'date_joined') == USER_KEYS
+    assert body['username'] == username
+    assert body['is_default_provider'] is osm_linked
+    assert 'password' not in body and 'id' not in body
 
 
 @pytest.mark.route(ENROLL_FORM)

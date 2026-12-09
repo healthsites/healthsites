@@ -12,7 +12,8 @@ class UserSerializer(serializers.ModelSerializer):
 
     def get_is_default_provider(self, user: User) -> bool:
         """Return provider is default one."""
-        return user.social_auth.get.provider == settings.DEFAULT_PROVIDER
+        return user.social_auth.filter(
+            provider=settings.DEFAULT_PROVIDER).exists()
 
     class Meta:  # noqa: D106
         model = User

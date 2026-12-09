@@ -85,11 +85,6 @@ unit + contract + browser. Reports go to `tests/reports/coverage/` (HTML) and
 When one of these gets fixed, its test fails. Update the test to the corrected
 behaviour on purpose.
 
-* `GET /api/v3/user/` with a valid key returns **500**. The cause is
-  `social_users/serializer/user.py:15`: `user.social_auth.get.provider` should be
-  `.get().provider`. The project's own unit tests
-  `api.tests.test_api_key.TestApiKey.test_api_v3_with_correct_api_key[_with_limit]`
-  hit the same bug, so `tests/run.sh unit` reports 2 errors until it's fixed.
 * `statistic?country=World` returns **400** (`'NoneType' object has no attribute
   'polygon_geometry'`).
 * `LOGIN_URL` is `/login`, which isn't a route, so login-gated pages redirect to a 404.
