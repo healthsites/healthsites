@@ -66,6 +66,7 @@ define([
             this.$searchbox.autocomplete({
                 messages: {noResults: ''}, // The visible status announces empty searches.
                 source: function (request, response) {
+                    clearSuggestions();
                     self.$searchbox.removeClass('error');
                     if (self.autocomplete_url) {
                         self.searchBoxSubmitted();
