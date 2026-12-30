@@ -514,6 +514,14 @@ input[type=text].transparent, input[type=text].transparent:active, input[type=te
     margin-left: 26px;
 }
 
+#search-status:not(:empty) {
+    clear: both;
+    background: #fff;
+    color: #333;
+    padding: 6px 15px;
+    text-align: left;
+}
+
 .nav-searchbar input[type="search"] {
     border: none;
     background: #fff;

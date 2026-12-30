@@ -15,6 +15,15 @@ define([
             this.$searchbox = $("#search-box");
             this.el = $('#search-form');
 
+            var $status = $('#search-status');
+            function clearSuggestions() {
+                if (self.autocompleteRequest) {
+                    self.autocompleteRequest.abort();
+                }
+                $status.empty();
+            }
+            this.$searchbox.on('input', clearSuggestions);
+
             this.el.submit(function () {
                 if (!self.autocomplete_url) {
                     self.sendToAnalytic(self.$searchbox.val())
@@ -24,6 +33,7 @@ define([
                 return false;
             });
             this.el.find('input:radio[name=option]').change(function () {
+                clearSuggestions();
                 self.searchBoxFinished();
                 self.$searchbox.val('');
                 // set data for autocomplete
@@ -54,24 +64,33 @@ define([
 
             // search autocomplete
             this.$searchbox.autocomplete({
+                messages: {noResults: ''}, // The visible status announces empty searches.
                 source: function (request, response) {
+                    clearSuggestions();
                     self.$searchbox.removeClass('error');
                     if (self.autocomplete_url) {
                         self.searchBoxSubmitted();
                         self.sendToAnalytic(request.term)
-                        self.searchAjax = $.ajax({
+                        self.autocompleteRequest = $.ajax({
                             url: self.autocomplete_url,
                             data: {
                                 q: request.term
                             },
                             success: function (data) {
                                 response(data);
+                                $status.text(data.length ? '' : 'No results found.');
                                 self.searchBoxFinished();
                             },
                             error: function (request, error) {
+                                response([]);
+                                if (error !== 'abort') {
+                                    $status.text('Search failed. Please try again.');
+                                }
                                 self.searchBoxFinished();
                             },
                         });
+                    } else {
+                        response([]);
                     }
                 },
                 minLength: 3,
