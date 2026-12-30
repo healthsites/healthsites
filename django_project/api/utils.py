@@ -260,6 +260,22 @@ def validate_osm_fields(osm_fields):
                 mandatory_field['key'])
             return False, message
 
+    if any(isinstance(osm_fields[key], bool) for key in ('lat', 'lon')):
+        return False, 'Latitude and longitude must be numbers.'
+
+    try:
+        lat = float(osm_fields['lat'])
+        lon = float(osm_fields['lon'])
+    except (TypeError, ValueError, OverflowError):
+        return False, 'Latitude and longitude must be numbers.'
+
+    if not (-90 <= lat <= 90 and -180 <= lon <= 180):
+        return False, 'Latitude or longitude is out of range.'
+
+    # The initial map center is not a selected health facility.
+    if lat == 0 and lon == 0:
+        return False, 'Select the health facility location on the map.'
+
     return True, 'OSM fields are valid.'
 
 

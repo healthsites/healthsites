@@ -1,15 +1,42 @@
 # -*- coding: utf-8 -*-
 
 import os
+from unittest.mock import patch
 
 from django.test import TestCase
 
 from api.osm_field_definitions import ALL_FIELDS
-from api.utils import validate_osm_tags, get_osm_schema, validate_duplication
+from api.utils import (validate_osm_tags, get_osm_schema, validate_duplication,
+                       validate_osm_data, validate_osm_fields)
 from ..utils import remap_dict, convert_to_osm_tag
 
 
 class TestUtils(TestCase):
+
+    def test_reject_unset_healthsite_coordinates(self):
+        for lat, lon in [(0, 0), ('0.0', '-0'), (None, 2), ('', 1),
+                         (91, 1), (1, -181), ('NaN', 1), (False, 5)]:
+            with self.subTest(lat=lat, lon=lon):
+                valid, _ = validate_osm_fields({'lat': lat, 'lon': lon, 'tag': {}})
+                self.assertFalse(valid)
+
+    @patch('api.utils.validate_duplication')
+    def test_default_map_center_rejected_before_duplication(self, check):
+        data = {
+            'lat': 0, 'lon': 0,
+            'tag': {'name': 'Test', 'source': 'test case', 'operator': 'test',
+                    'amenity': 'clinic', 'healthcare': ['clinic']}
+        }
+        for enabled in (True, False):
+            with self.assertRaisesRegex(Exception, 'Select the health facility'):
+                validate_osm_data(data, duplication_check=enabled)
+        check.assert_not_called()
+
+    def test_allow_equator_and_prime_meridian(self):
+        for lat, lon in [(0, 32), (5, 0), ('-6.2', '106.8'), (-90, 180)]:
+            with self.subTest(lat=lat, lon=lon):
+                valid, _ = validate_osm_fields({'lat': lat, 'lon': lon, 'tag': {}})
+                self.assertTrue(valid)
 
     def test_remap_dict(self):
         old_dict = {'a': 1, 'b': 1}
